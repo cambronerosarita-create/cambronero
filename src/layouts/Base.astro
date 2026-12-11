@@ -23,6 +23,13 @@ const noIndexar = (process.env.URL ?? '').includes('.netlify.app');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Google Tag Manager (contenedor GTM-PWJRZBNT) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-PWJRZBNT"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <title>{titulo}</title>
     <meta name="description" content={descripcion} />
     <link rel="canonical" href={canonica} />
