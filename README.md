@@ -1,1 +1,55 @@
-# cambronero
+# Web de Cambronero Grúas
+
+Web hecha con [Astro](https://astro.build). Astro convierte los archivos de `src/` en páginas HTML estáticas: rápidas, fáciles de alojar y buenas para el posicionamiento.
+
+## Cómo verla en tu ordenador
+
+Necesitas [Node.js](https://nodejs.org) 22 o superior. La primera vez, instala las dependencias:
+
+```bash
+npm install
+```
+
+Para arrancar la web en modo desarrollo (se recarga sola cuando cambias algo):
+
+```bash
+npm run dev
+```
+
+y abre http://localhost:4321.
+
+Para generar la versión final que se sube al servidor (queda en la carpeta `dist/`):
+
+```bash
+npm run build
+```
+
+## Dónde está cada cosa
+
+| Carpeta / archivo | Qué contiene |
+| --- | --- |
+| `src/pages/` | Una página por archivo. El nombre del archivo es la URL: `contacto.astro` → `/contacto`. |
+| `src/layouts/Base.astro` | La plantilla común: `<head>`, fuentes, metadatos para buscadores. Aquí irán la cabecera y el pie. |
+| `src/components/` | Piezas reutilizables (botones, tarjetas, secciones…). |
+| `src/data/empresa.ts` | Teléfonos, correo y dirección. Si cambian, se cambian solo aquí. |
+| `src/data/navegacion.ts` | Menú y listado de maquinaria. |
+| `src/styles/tokens.css` | Colores, tipografías y medidas del sistema de diseño. |
+| `public/` | Archivos que se sirven tal cual: imágenes, logos, favicon. |
+
+## URLs
+
+Se mantienen las mismas URLs y el mismo dominio que la web actual (`https://gruascambronero.com`, sin www) para no perder posicionamiento:
+
+| URL | Archivo |
+| --- | --- |
+| `/` | `src/pages/index.astro` |
+| `/servicios` | `src/pages/servicios.astro` |
+| `/maquinaria` | `src/pages/maquinaria/index.astro` |
+| `/maquinaria/gruas-autopropulsadas`, `/maquinaria/gruas-de-celosia`, `/maquinaria/camiones-pluma`, `/maquinaria/trailers-y-gondolas`, `/maquinaria/plataformas-elevadoras` | `src/pages/maquinaria/[slug].astro` (una plantilla para las cinco) |
+| `/proyectos` | `src/pages/proyectos.astro` |
+| `/trabajos-realizados` | `src/pages/trabajos-realizados/index.astro` |
+| `/clientes` | `src/pages/clientes.astro` |
+| `/contacto` | `src/pages/contacto.astro` |
+| `/inicio` | Redirige a `/` (era un duplicado de la portada). |
+
+Si alguna vez cambias una URL, añade una redirección de la antigua a la nueva en `astro.config.mjs`.

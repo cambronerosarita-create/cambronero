@@ -1,0 +1,49 @@
+/* Cambronero Grúas — generated from tokens.json */
+:root, [data-theme="light"] {
+  --green-900: #0d3b25;
+  --green-950: #0a2f1d;
+  --orange-500: #f47b06;
+  --orange-text: #c45f00;
+  --paper: #f4f4f0;
+  --surface: #ffffff;
+  --white: #ffffff;
+  --sage-700: #3f5a4c;
+  --sage-500: #5f7a6c;
+  --sage-600: #4f685b;
+  --sage-200: #c9d6cf;
+  --ghost-light: #e2e7e2;
+  --ghost-line-dark: #0d3b2524;
+  --ghost-line-light: #f6efe32e;
+  --rule-dark: #0d3b252e;
+  --rule-light: #ffffff40;
+  --map-ground: #e9e6dd;
+  --shadow-card: 0 14px 32px rgba(13, 59, 37, 0.14), 0 2px 6px rgba(13, 59, 37, 0.06);
+  --shadow-float: 0 30px 60px rgba(0, 0, 0, 0.25);
+  --shadow-sign: 0 26px 50px rgba(13, 59, 37, 0.28);
+}
+:root {
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-64: 64px;
+  --space-120: 120px;
+  --header-h: 88px;
+  --content-max: 1312px;
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --skew: -8deg;
+  --font-display: "Saira", "Archivo", sans-serif;
+  --font-sans: "Archivo", system-ui, sans-serif;
+}
+.display-xl { font-family: var(--font-display); font-size: 96px; line-height: 0.9; font-weight: 900; font-style: italic; letter-spacing: -0.01em; }
+.display-l { font-family: var(--font-display); font-size: 80px; line-height: 0.9; font-weight: 900; font-style: italic; letter-spacing: -0.01em; }
+.display-m { font-family: var(--font-display); font-size: 44px; line-height: 1; font-weight: 900; font-style: italic; }
+.card-title { font-family: var(--font-display); font-size: 26px; line-height: 1; font-weight: 900; font-style: italic; }
+.button { font-family: var(--font-display); font-size: 16px; line-height: 20px; font-weight: 800; font-style: italic; }
+.number { font-family: var(--font-display); font-size: 22px; line-height: 1; font-weight: 900; font-style: italic; }
+.eyebrow { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.14em; }
+.nav { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: 0.06em; }
+.body-lg { font-family: var(--font-sans); font-size: 18px; line-height: 28px; font-weight: 400; }
+.body { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 400; }
+.small { font-family: var(--font-sans); font-size: 13px; line-height: 20px; font-weight: 400; }

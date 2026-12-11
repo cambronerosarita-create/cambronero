@@ -1,0 +1,9 @@
+---
+// Marcador temporal mientras se cierra el diseño de cada página.
+interface Props { titulo: string }
+const { titulo } = Astro.props;
+---
+<section class="wrap" style="padding-block: var(--space-120)">
+  <p class="eyebrow" style="color: var(--sage-500)">EN CONSTRUCCIÓN</p>
+  <h1 class="display-l" style="color: var(--green-900); text-transform: uppercase; margin: 0">{titulo}</h1>
+</section>

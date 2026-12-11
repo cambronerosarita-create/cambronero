@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import Pendiente from '../../components/Pendiente.astro';
+import { maquinaria } from '../../data/navegacion';
+
+export function getStaticPaths() {
+  return maquinaria.map((m) => ({ params: { slug: m.slug }, props: { nombre: m.nombre } }));
+}
+const { nombre } = Astro.props;
+---
+<Base titulo={nombre} descripcion={`${nombre} de Cambronero Grúas.`}>
+  <Pendiente titulo={nombre} />
+</Base>
