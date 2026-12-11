@@ -4,8 +4,8 @@ Cómo queda todo:
 
 | Qué | Dónde |
 | --- | --- |
-| Dominio gruascambronero.com (alquiler anual) | Dinahosting (no cambia) |
-| Correo (trafico@…) | Dinahosting (no cambia) |
+| Dominio gruascambronero.com (alquiler anual) | Dinahosting, gestionado por la agencia (no cambia) |
+| Correo (trafico@…) | Dinahosting, gestionado por la agencia (no cambia) |
 | DNS (la «agenda» del dominio) | Pasa de dinahosting a Cloudflare |
 | Web | Un Worker de Cloudflare (`web-gruascambronero`), publicado desde GitHub |
 | Formulario de presupuesto | El mismo Worker (`worker/presupuesto.js`) envía el correo con Resend |
@@ -14,7 +14,7 @@ Las fases 0 a 3 no tocan la web actual ni el correo: se pueden hacer ya. La fase
 
 ## Fase 0 · Apuntar el DNS actual (5 minutos, antes de nada)
 
-En el panel de dinahosting, entra en el dominio → **Zona DNS** y haz capturas de pantalla de **todos** los registros. Sobre todo de los de correo:
+Pide a la agencia que gestiona dinahosting una captura o exportación de **todos** los registros de la zona DNS del dominio. Sobre todo de los de correo:
 
 - **MX**: dicen a qué servidor se entrega el correo.
 - **TXT**: SPF (`v=spf1 …`), DKIM (`…_domainkey`) y DMARC (`_dmarc`), que evitan que vuestros correos acaben en spam.
@@ -35,8 +35,8 @@ Cada cambio que llega a `main` se publica solo. El estado de cada publicación e
 
 1. Crea una cuenta gratuita en https://resend.com (3.000 correos al mes y 100 al día).
 2. **Domains → Add domain** → `gruascambronero.com`. Resend te dará 2 o 3 registros (un MX y un TXT en el subdominio `send`, y un TXT `resend._domainkey`). **No sustituyen a los del correo de dinahosting**: van en nombres distintos y conviven con ellos.
-   - Si haces esto antes de la fase 4, añádelos en la zona DNS de dinahosting y pasarán a Cloudflare con los demás.
-   - Si lo haces después, Resend puede añadirlos solo en Cloudflare con un botón.
+   - Lo más sencillo es hacer esto después de la fase 4: Resend puede añadirlos solo en Cloudflare con un botón, sin pedir nada a la agencia.
+   - Si se hace antes, hay que pedir a la agencia que los añada en la zona DNS de dinahosting (pasarán a Cloudflare con los demás).
 3. Cuando el dominio salga como **Verified**, ve a **API Keys → Create API key** (permiso: *Sending access*). Copia la clave: solo se ve una vez.
 
 ## Fase 3 · Variables del formulario en Cloudflare
@@ -58,7 +58,7 @@ Prueba el formulario en la dirección `….workers.dev`. Si no llega el correo:
 
 1. En Cloudflare: **Añadir un dominio** → `gruascambronero.com` → plan **Free**. Cloudflare copia solo la zona DNS de dinahosting.
 2. **Revisa la copia contra las capturas de la fase 0, registro por registro.** Todos los MX, TXT y los nombres de correo (`mail`, `webmail`, `autodiscover`…) tienen que estar y con el mismo valor. Los registros de correo deben quedar en **DNS only** (nube gris), nunca con proxy (nube naranja).
-3. Cloudflare te dará dos **servidores de nombres** (algo como `ana.ns.cloudflare.com`). En dinahosting → el dominio → **Servidores DNS**, sustituye los de dinahosting por esos dos.
+3. Cloudflare te dará dos **servidores de nombres** (algo como `ana.ns.cloudflare.com`). Pásaselos a la agencia para que, en dinahosting → el dominio → **Servidores DNS**, sustituya los de dinahosting por esos dos.
 4. Espera a que Cloudflare diga que el dominio está **Activo** (de minutos a unas horas).
 5. En **Workers y Pages → web-gruascambronero → Dominios**, añade `gruascambronero.com` y también `www.gruascambronero.com` como dominios personalizados.
 6. Redirección de www a la versión sin www: en el dominio → **Rules → Redirect Rules → plantilla «Redirect from WWW to root»** (301).
