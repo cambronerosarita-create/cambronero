@@ -1,7 +1,63 @@
 ---
+// Página generada a partir del diseño «Cookies». Los datos (listas, textos repetidos)
+// están en src/data/diseno/Cookies.json.
 import Base from '../layouts/Base.astro';
-import Pendiente from '../components/Pendiente.astro';
+import '../styles/paginas/cookies.css';
+import d from '../data/diseno/Cookies.json';
 ---
-<Base titulo="Política de cookies" descripcion="Política de cookies de Cambronero Grúas.">
-  <Pendiente titulo="Política de cookies" />
+<Base titulo={"Política de cookies | Grúas Cambronero"} descripcion={"Política de cookies de Grúas Cambronero: qué cookies usa la web, para qué sirven y cómo aceptarlas, rechazarlas o configurarlas."}>
+  <!-- CABECERA DE PÁGINA -->
+  <section class="pag-hero lg-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0;">
+    <div aria-hidden="true" class="disp pag-ghost" style="position: absolute; left: -1vw; bottom: -2vw; white-space: nowrap; font-size: 19vw; line-height: 0.8; font-weight: 900; color: #e2e7e2;">Legal</div>
+    <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end;">
+      <div style="flex: 1 1 480px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding-bottom: 72px;">
+        <nav aria-label="Ruta" style="font-size: 13px; color: #5f7a6c;"><a href="/" style="color: inherit;">Inicio</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <span aria-current="page">Política de cookies</span></nav>
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Información legal</p>
+        <h1 class="disp" style="margin: 0; font-size: clamp(40px, 4.6vw, 76px); line-height: 0.88; font-weight: 900;">Política de <span style="color: #f47b06;">cookies.</span></h1>
+        <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;">Qué cookies usa esta web, para qué sirven y cómo puedes configurarlas.</p>
+        <p class="lg-upd">Última actualización: <mark class="lg-ph">[fecha de publicación]</mark></p>
+        <ul class="lg-tabs" aria-label="Documentos legales"><li><a href="/aviso-legal" class="disp lg-tab"><span>Aviso legal</span></a></li><li><a href="/politica-de-privacidad" class="disp lg-tab"><span>Política de privacidad</span></a></li><li><a href="/cookies" class="disp lg-tab" aria-current="page"><span>Política de cookies</span></a></li></ul>
+      </div>
+      
+    </div>
+    <div style="position: relative; height: 10px; background: #0d3b25;"></div>
+  </section>
+
+
+  <!-- TEXTO LEGAL -->
+  <div class="lg-body">
+    <div class="wrap lg-grid">
+      <nav class="lg-idx" aria-label="En esta página">
+        <p class="srv-cat">En esta página</p>
+        <ol><li><a href="#que-son"><span class="disp">01</span><span>Qué son las cookies</span></a></li><li><a href="#tipos"><span class="disp">02</span><span>Tipos de cookies</span></a></li><li><a href="#cookies-web"><span class="disp">03</span><span>Cookies que usamos en esta web</span></a></li><li><a href="#consentimiento"><span class="disp">04</span><span>Cómo aceptarlas, rechazarlas o cambiar de opinión</span></a></li><li><a href="#navegador"><span class="disp">05</span><span>Cómo desactivarlas en tu navegador</span></a></li><li><a href="#actualizacion"><span class="disp">06</span><span>Actualizaciones</span></a></li></ol>
+      </nav>
+      <article class="lg-art">
+          <section id="que-son" class="lg-sec" aria-labelledby="que-son-t">
+            <h2 id="que-son-t" class="disp lg-h"><span class="lg-n">01</span><span>Qué son las cookies</span></h2>
+            <p>Las cookies son pequeños archivos que una web guarda en tu navegador cuando la visitas. Sirven, por ejemplo, para que la web funcione correctamente, para recordar tus preferencias o para saber cómo se usa.</p><p>Esta política se aplica conforme al artículo 22.2 de la LSSI-CE, al RGPD y a la Guía sobre el uso de las cookies de la Agencia Española de Protección de Datos.</p>
+          </section>
+          <section id="tipos" class="lg-sec" aria-labelledby="tipos-t">
+            <h2 id="tipos-t" class="disp lg-h"><span class="lg-n">02</span><span>Tipos de cookies</span></h2>
+            <ul class="lg-der lg-tipos"><li><span class="lg-der-i"><span class="disp lg-der-k">Técnicas</span><span>Necesarias para que la web funcione y para recordar tus preferencias de cookies. No requieren consentimiento.</span></span></li><li><span class="lg-der-i"><span class="disp lg-der-k">Analíticas</span><span>Nos permiten medir de forma agregada cómo se usa la web para mejorarla. Solo se instalan si las aceptas.</span></span></li><li><span class="lg-der-i"><span class="disp lg-der-k">Propias y de terceros</span><span>Las propias las gestiona Grúas Cambronero; las de terceros, otra empresa, como Google.</span></span></li><li><span class="lg-der-i"><span class="disp lg-der-k">De sesión y persistentes</span><span>Las de sesión se borran al cerrar el navegador; las persistentes duran el plazo indicado en la tabla.</span></span></li></ul>
+          </section>
+          <section id="cookies-web" class="lg-sec" aria-labelledby="cookies-web-t">
+            <h2 id="cookies-web-t" class="disp lg-h"><span class="lg-n">03</span><span>Cookies que usamos en esta web</span></h2>
+            <p>Esta es la lista de cookies de gruascambronero.com:</p><div class="lg-tw lg-tw-c"><table class="lg-t"><thead><tr><th scope="col">Cookie</th><th scope="col">Titular</th><th scope="col">Finalidad</th><th scope="col">Duración</th></tr></thead><tbody><tr><td data-k="Cookie"><code>CookieScriptConsent</code></td><td data-k="Titular">Propia (CookieScript)</td><td data-k="Finalidad">Técnica: guarda tus preferencias de cookies.</td><td data-k="Duración"><mark class="lg-ph">[según configuración]</mark></td></tr><tr><td data-k="Cookie"><code>_ga</code></td><td data-k="Titular">Google (Analytics)</td><td data-k="Finalidad">Analítica: distingue usuarios de forma anónima.</td><td data-k="Duración">2 años</td></tr><tr><td data-k="Cookie"><code>_ga_&lt;ID&gt;</code></td><td data-k="Titular">Google (Analytics)</td><td data-k="Finalidad">Analítica: mantiene el estado de la sesión.</td><td data-k="Duración">2 años</td></tr></tbody></table></div><p>Esta lista se mantiene actualizada con los análisis periódicos de nuestra herramienta de gestión de cookies, CookieScript.</p><p><mark class="lg-ph">[Lista provisional: al publicar, el desarrollador puede sustituir esta tabla por la declaración de cookies automática de CookieScript, que se actualiza sola con cada escaneo.]</mark></p>
+          </section>
+          <section id="consentimiento" class="lg-sec" aria-labelledby="consentimiento-t">
+            <h2 id="consentimiento-t" class="disp lg-h"><span class="lg-n">04</span><span>Cómo aceptarlas, rechazarlas o cambiar de opinión</span></h2>
+            <p>La primera vez que entras en la web te mostramos un aviso, gestionado con la plataforma CookieScript, para que aceptes todas las cookies, las rechaces o elijas por categorías cuáles permites. Las cookies analíticas solo se activan si las aceptas. CookieScript está integrado con el Modo de consentimiento de Google, de forma que Google Analytics respeta tu elección.</p><p>Puedes cambiar tu decisión cuando quieras desde el botón «Configurar cookies», que encontrarás aquí y en el pie de todas las páginas.</p><p><a href="#configurar-cookies" class="disp srv-pedir lg-cfg"><span>Configurar cookies</span></a></p>
+          </section>
+          <section id="navegador" class="lg-sec" aria-labelledby="navegador-t">
+            <h2 id="navegador-t" class="disp lg-h"><span class="lg-n">05</span><span>Cómo desactivarlas en tu navegador</span></h2>
+            <p>También puedes bloquear o borrar las cookies desde la configuración de tu navegador. Si bloqueas las técnicas, puede que algunas partes de la web no funcionen bien.</p><ul class="lg-nav"><li><a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener" class="lg-nav-a"><span class="lg-nav-i">Google Chrome <span aria-hidden="true">→</span></span></a></li><li><a href="https://support.mozilla.org/es/kb/Borrar%20cookies" target="_blank" rel="noopener" class="lg-nav-a"><span class="lg-nav-i">Mozilla Firefox <span aria-hidden="true">→</span></span></a></li><li><a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac" target="_blank" rel="noopener" class="lg-nav-a"><span class="lg-nav-i">Safari <span aria-hidden="true">→</span></span></a></li><li><a href="https://support.microsoft.com/es-es/microsoft-edge/eliminar-las-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank" rel="noopener" class="lg-nav-a"><span class="lg-nav-i">Microsoft Edge <span aria-hidden="true">→</span></span></a></li></ul>
+          </section>
+          <section id="actualizacion" class="lg-sec" aria-labelledby="actualizacion-t">
+            <h2 id="actualizacion-t" class="disp lg-h"><span class="lg-n">06</span><span>Actualizaciones</span></h2>
+            <p>Podemos modificar esta política si cambian las cookies que usamos o la normativa. La fecha de la última actualización figura al principio de la página. Para cualquier duda, escríbenos a <a href="mailto:trafico@gruascambronero.com">trafico@gruascambronero.com</a>.</p>
+          </section>
+        <div class="lg-fin"><div class="lg-fin-i"><p><strong>¿Alguna duda?</strong>Escríbenos y te respondemos.</p><a href="mailto:trafico@gruascambronero.com" class="disp srv-pedir"><span>Escribir un email →</span></a></div></div>
+      </article>
+    </div>
+  </div>
 </Base>

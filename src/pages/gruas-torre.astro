@@ -1,7 +1,181 @@
 ---
+// Página generada a partir del diseño «GruasTorre». Los datos (listas, textos repetidos)
+// están en src/data/diseno/GruasTorre.json.
 import Base from '../layouts/Base.astro';
-import Pendiente from '../components/Pendiente.astro';
+import '../styles/paginas/gruas-torre.css';
+import d from '../data/diseno/GruasTorre.json';
 ---
-<Base titulo="Grúas torre" descripcion="Grúas torre de Cambronero Grúas.">
-  <Pendiente titulo="Grúas torre" />
+<Base titulo={"Montaje, desmontaje y mantenimiento de grúas torre | Grúas Cambronero"} descripcion={"Montaje, desmontaje y mantenimiento de grúas torre. Proyecto, legalización y puesta en marcha. Empresa instaladora y mantenedora autorizada (RD 836/2003). Ciudad Real y toda España."}>
+  <!-- CABECERA DE PÁGINA -->
+  <section class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0;">
+    <div aria-hidden="true" class="disp pag-ghost" style="position: absolute; left: -1vw; bottom: -2vw; white-space: nowrap; font-size: 19vw; line-height: 0.8; font-weight: 900; color: #e2e7e2;">Torre</div>
+    <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end;">
+      <div style="flex: 1 1 480px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding-bottom: 72px;">
+        <nav aria-label="Ruta" style="font-size: 13px; color: #5f7a6c;"><a href="/" style="color: inherit;">Inicio</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <a href="/servicios" style="color: inherit;">Servicios</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <span aria-current="page">Grúas torre</span></nav>
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Siempre a tu lado</p>
+        <h1 class="disp" style="margin: 0; font-size: clamp(40px, 4.6vw, 76px); line-height: 0.88; font-weight: 900;"><span style="color: #f47b06;">Grúas torre:</span> montaje, desmontaje y mantenimiento.</h1>
+        <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;"><strong style="color: #0d3b25;">No alquilamos grúas torre: montamos, desmontamos y mantenemos la tuya.</strong> Grúas Cambronero ofrece los servicios de montaje de grúas torre y asesoría técnica, con un servicio integral que cubre desde la elección de la máquina más adecuada para tu proyecto hasta su legalización y puesta en marcha. Montamos y desmontamos con nuestras propias grúas, y trabajamos con grúas torre de cualquier marca.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin-top: 6px;">
+          <button type="button" data-presupuesto="Grúas torre: montaje, desmontaje y mantenimiento" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 54px; padding: 0 28px; background: #f47b06; color: #0d3b25; font-size: 17px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto</span></button>
+          <a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a>
+        </div>
+      </div>
+      <div class="pag-hero-img torre-wrap"><svg class="torre-hero" xmlns="http://www.w3.org/2000/svg" viewBox="100 20 540 590" role="img" aria-label="Ilustración de una grúa torre montada por Cambronero Grúas"><path d="M120 598 L480 598" fill="none" stroke="#9fb3a8" stroke-width="2" stroke-linejoin="round"/><rect x="232.0" y="566.0" width="136.0" height="32.0" rx="0" fill="#c9d6cf" stroke="#1b2a22" stroke-width="2.2"/><line x1="238.0" y1="576.0" x2="362.0" y2="576.0" stroke="#9fb3a8" stroke-width="1.5" stroke-linecap="round"/><line x1="272.0" y1="566.0" x2="328.0" y2="531.3" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="272.0" y1="566.0" x2="328.0" y2="531.3" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="328.0" y1="531.3" x2="272.0" y2="496.7" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="328.0" y1="531.3" x2="272.0" y2="496.7" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="272.0" y1="496.7" x2="328.0" y2="462.0" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="272.0" y1="496.7" x2="328.0" y2="462.0" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="328.0" y1="462.0" x2="272.0" y2="427.3" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="328.0" y1="462.0" x2="272.0" y2="427.3" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="272.0" y1="427.3" x2="328.0" y2="392.7" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="272.0" y1="427.3" x2="328.0" y2="392.7" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="328.0" y1="392.7" x2="272.0" y2="358.0" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="328.0" y1="392.7" x2="272.0" y2="358.0" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="272.0" y1="358.0" x2="328.0" y2="323.3" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="272.0" y1="358.0" x2="328.0" y2="323.3" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="328.0" y1="323.3" x2="272.0" y2="288.7" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="328.0" y1="323.3" x2="272.0" y2="288.7" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="272.0" y1="288.7" x2="328.0" y2="254.0" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="272.0" y1="288.7" x2="328.0" y2="254.0" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="328.0" y1="254.0" x2="272.0" y2="219.3" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="328.0" y1="254.0" x2="272.0" y2="219.3" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="272.0" y1="219.3" x2="328.0" y2="184.7" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="272.0" y1="219.3" x2="328.0" y2="184.7" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="328.0" y1="184.7" x2="272.0" y2="150.0" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="328.0" y1="184.7" x2="272.0" y2="150.0" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="272.0" y1="566.0" x2="328.0" y2="566.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="566.0" x2="328.0" y2="566.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="531.3" x2="328.0" y2="531.3" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="531.3" x2="328.0" y2="531.3" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="496.7" x2="328.0" y2="496.7" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="496.7" x2="328.0" y2="496.7" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="462.0" x2="328.0" y2="462.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="462.0" x2="328.0" y2="462.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="427.3" x2="328.0" y2="427.3" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="427.3" x2="328.0" y2="427.3" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="392.7" x2="328.0" y2="392.7" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="392.7" x2="328.0" y2="392.7" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="358.0" x2="328.0" y2="358.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="358.0" x2="328.0" y2="358.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="323.3" x2="328.0" y2="323.3" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="323.3" x2="328.0" y2="323.3" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="288.7" x2="328.0" y2="288.7" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="288.7" x2="328.0" y2="288.7" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="254.0" x2="328.0" y2="254.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="254.0" x2="328.0" y2="254.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="219.3" x2="328.0" y2="219.3" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="219.3" x2="328.0" y2="219.3" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="184.7" x2="328.0" y2="184.7" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="272.0" y1="184.7" x2="328.0" y2="184.7" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="272.0" y1="566.0" x2="272.0" y2="150.0" stroke="#1b2a22" stroke-width="11.2" stroke-linecap="round"/><line x1="272.0" y1="566.0" x2="272.0" y2="150.0" stroke="#f47b06" stroke-width="8" stroke-linecap="round"/><line x1="328.0" y1="566.0" x2="328.0" y2="150.0" stroke="#1b2a22" stroke-width="11.2" stroke-linecap="round"/><line x1="328.0" y1="566.0" x2="328.0" y2="150.0" stroke="#f47b06" stroke-width="8" stroke-linecap="round"/><line x1="320.0" y1="564.0" x2="280.0" y2="533.3" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="280.0" y1="529.3" x2="320.0" y2="498.7" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="320.0" y1="494.7" x2="280.0" y2="464.0" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="280.0" y1="460.0" x2="320.0" y2="429.3" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="320.0" y1="425.3" x2="280.0" y2="394.7" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="280.0" y1="390.7" x2="320.0" y2="360.0" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="320.0" y1="356.0" x2="280.0" y2="325.3" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="280.0" y1="321.3" x2="320.0" y2="290.7" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="320.0" y1="286.7" x2="280.0" y2="256.0" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="280.0" y1="252.0" x2="320.0" y2="221.3" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="320.0" y1="217.3" x2="280.0" y2="186.7" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><line x1="280.0" y1="182.7" x2="320.0" y2="152.0" stroke="#c45f00" stroke-width="1.6" opacity="0.55"/><rect x="262.0" y="128.0" width="76.0" height="22.0" rx="2" fill="#0d3b25" stroke="#1b2a22" stroke-width="2.4"/><line x1="268.0" y1="139.0" x2="332.0" y2="139.0" stroke="#2f5a44" stroke-width="2" stroke-linecap="round"/><line x1="278.0" y1="128.0" x2="300.0" y2="36.0" stroke="#1b2a22" stroke-width="9.2" stroke-linecap="round"/><line x1="278.0" y1="128.0" x2="300.0" y2="36.0" stroke="#f47b06" stroke-width="6" stroke-linecap="round"/><line x1="322.0" y1="128.0" x2="300.0" y2="36.0" stroke="#1b2a22" stroke-width="9.2" stroke-linecap="round"/><line x1="322.0" y1="128.0" x2="300.0" y2="36.0" stroke="#f47b06" stroke-width="6" stroke-linecap="round"/><line x1="284.0" y1="104.0" x2="316.0" y2="104.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="284.0" y1="104.0" x2="316.0" y2="104.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="290.0" y1="78.0" x2="310.0" y2="78.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="290.0" y1="78.0" x2="310.0" y2="78.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="284.0" y1="104.0" x2="310.0" y2="78.0" stroke="#1b2a22" stroke-width="5.800000000000001" stroke-linecap="round"/><line x1="284.0" y1="104.0" x2="310.0" y2="78.0" stroke="#f47b06" stroke-width="2.6" stroke-linecap="round"/><line x1="316.0" y1="104.0" x2="290.0" y2="78.0" stroke="#1b2a22" stroke-width="5.800000000000001" stroke-linecap="round"/><line x1="316.0" y1="104.0" x2="290.0" y2="78.0" stroke="#f47b06" stroke-width="2.6" stroke-linecap="round"/><line x1="338.0" y1="142.0" x2="357.6" y2="116.6" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="338.0" y1="142.0" x2="357.6" y2="116.6" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="357.6" y1="116.6" x2="377.1" y2="141.1" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="357.6" y1="116.6" x2="377.1" y2="141.1" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="377.1" y1="141.1" x2="396.7" y2="117.7" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="377.1" y1="141.1" x2="396.7" y2="117.7" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="396.7" y1="117.7" x2="416.3" y2="140.3" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="396.7" y1="117.7" x2="416.3" y2="140.3" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="416.3" y1="140.3" x2="435.9" y2="118.9" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="416.3" y1="140.3" x2="435.9" y2="118.9" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="435.9" y1="118.9" x2="455.4" y2="139.4" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="435.9" y1="118.9" x2="455.4" y2="139.4" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="455.4" y1="139.4" x2="475.0" y2="120.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="455.4" y1="139.4" x2="475.0" y2="120.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="475.0" y1="120.0" x2="494.6" y2="138.6" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="475.0" y1="120.0" x2="494.6" y2="138.6" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="494.6" y1="138.6" x2="514.1" y2="121.1" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="494.6" y1="138.6" x2="514.1" y2="121.1" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="514.1" y1="121.1" x2="533.7" y2="137.7" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="514.1" y1="121.1" x2="533.7" y2="137.7" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="533.7" y1="137.7" x2="553.3" y2="122.3" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="533.7" y1="137.7" x2="553.3" y2="122.3" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="553.3" y1="122.3" x2="572.9" y2="136.9" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="553.3" y1="122.3" x2="572.9" y2="136.9" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="572.9" y1="136.9" x2="592.4" y2="123.4" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="572.9" y1="136.9" x2="592.4" y2="123.4" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="592.4" y1="123.4" x2="612.0" y2="136.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="592.4" y1="123.4" x2="612.0" y2="136.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="338.0" y1="116.0" x2="612.0" y2="124.0" stroke="#1b2a22" stroke-width="9.2" stroke-linecap="round"/><line x1="338.0" y1="116.0" x2="612.0" y2="124.0" stroke="#f47b06" stroke-width="6" stroke-linecap="round"/><line x1="338.0" y1="142.0" x2="612.0" y2="136.0" stroke="#1b2a22" stroke-width="9.2" stroke-linecap="round"/><line x1="338.0" y1="142.0" x2="612.0" y2="136.0" stroke="#f47b06" stroke-width="6" stroke-linecap="round"/><line x1="612.0" y1="124.0" x2="612.0" y2="136.0" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="612.0" y1="124.0" x2="612.0" y2="136.0" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><line x1="132.0" y1="142.0" x2="153.7" y2="118.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="132.0" y1="142.0" x2="153.7" y2="118.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="153.7" y1="118.0" x2="175.3" y2="142.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="153.7" y1="118.0" x2="175.3" y2="142.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="175.3" y1="142.0" x2="197.0" y2="118.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="175.3" y1="142.0" x2="197.0" y2="118.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="197.0" y1="118.0" x2="218.7" y2="142.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="197.0" y1="118.0" x2="218.7" y2="142.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="218.7" y1="142.0" x2="240.3" y2="118.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="218.7" y1="142.0" x2="240.3" y2="118.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="240.3" y1="118.0" x2="262.0" y2="142.0" stroke="#1b2a22" stroke-width="6.2" stroke-linecap="round"/><line x1="240.3" y1="118.0" x2="262.0" y2="142.0" stroke="#f47b06" stroke-width="3" stroke-linecap="round"/><line x1="132.0" y1="120.0" x2="262.0" y2="116.0" stroke="#1b2a22" stroke-width="9.2" stroke-linecap="round"/><line x1="132.0" y1="120.0" x2="262.0" y2="116.0" stroke="#f47b06" stroke-width="6" stroke-linecap="round"/><line x1="132.0" y1="142.0" x2="262.0" y2="142.0" stroke="#1b2a22" stroke-width="9.2" stroke-linecap="round"/><line x1="132.0" y1="142.0" x2="262.0" y2="142.0" stroke="#f47b06" stroke-width="6" stroke-linecap="round"/><line x1="132.0" y1="120.0" x2="132.0" y2="142.0" stroke="#1b2a22" stroke-width="7.2" stroke-linecap="round"/><line x1="132.0" y1="120.0" x2="132.0" y2="142.0" stroke="#f47b06" stroke-width="4" stroke-linecap="round"/><rect x="140.0" y="142.0" width="20.0" height="46.0" rx="1" fill="#0d3b25" stroke="#1b2a22" stroke-width="2.2"/><line x1="144.0" y1="150.0" x2="156.0" y2="150.0" stroke="#2f5a44" stroke-width="1.5" stroke-linecap="round"/><rect x="162.0" y="142.0" width="20.0" height="46.0" rx="1" fill="#0d3b25" stroke="#1b2a22" stroke-width="2.2"/><line x1="166.0" y1="150.0" x2="178.0" y2="150.0" stroke="#2f5a44" stroke-width="1.5" stroke-linecap="round"/><rect x="184.0" y="142.0" width="20.0" height="46.0" rx="1" fill="#0d3b25" stroke="#1b2a22" stroke-width="2.2"/><line x1="188.0" y1="150.0" x2="200.0" y2="150.0" stroke="#2f5a44" stroke-width="1.5" stroke-linecap="round"/><rect x="206.0" y="142.0" width="20.0" height="46.0" rx="1" fill="#0d3b25" stroke="#1b2a22" stroke-width="2.2"/><line x1="210.0" y1="150.0" x2="222.0" y2="150.0" stroke="#2f5a44" stroke-width="1.5" stroke-linecap="round"/><line x1="300.0" y1="36.0" x2="560.0" y2="120.0" stroke="#1b2a22" stroke-width="1.8" stroke-linecap="round"/><line x1="300.0" y1="36.0" x2="420.0" y2="118.0" stroke="#1b2a22" stroke-width="1.6" stroke-linecap="round"/><line x1="300.0" y1="36.0" x2="140.0" y2="121.0" stroke="#1b2a22" stroke-width="1.8" stroke-linecap="round"/><path d="M338 142 L378 142 L382 176 L338 176 Z" fill="#ffffff" stroke="#1b2a22" stroke-width="2.4" stroke-linejoin="round"/><path d="M344 148 L372 148 L375 166 L344 166 Z" fill="#cfe6f2" stroke="#1b2a22" stroke-width="1.6" stroke-linejoin="round"/><rect x="338.0" y="170.0" width="44.0" height="6.0" rx="0" fill="#0d3b25" stroke="#1b2a22" stroke-width="1.6"/><rect x="486.0" y="140.0" width="30.0" height="10.0" rx="1" fill="#0d3b25" stroke="#1b2a22" stroke-width="2"/><line x1="495.0" y1="150.0" x2="495.0" y2="404.0" stroke="#1b2a22" stroke-width="1.6" stroke-linecap="round"/><line x1="507.0" y1="150.0" x2="507.0" y2="404.0" stroke="#1b2a22" stroke-width="1.6" stroke-linecap="round"/><path d="M486 404 L516 404 L520 446 L482 446 Z" fill="#e23a2e" stroke="#1b2a22" stroke-width="2.2" stroke-linejoin="round"/><path d="M487 405 L493 405 L487 445 L483 445 Z" fill="#ffffff" stroke="none" stroke-width="0" stroke-linejoin="round"/><path d="M498 405 L504 405 L498 445 L494 445 Z" fill="#ffffff" stroke="none" stroke-width="0" stroke-linejoin="round"/><path d="M509 405 L515 405 L509 445 L505 445 Z" fill="#ffffff" stroke="none" stroke-width="0" stroke-linejoin="round"/><path d="M482 404 L520 404 L520 446 L482 446" fill="none" stroke="#1b2a22" stroke-width="2.2" stroke-linejoin="round"/><path d="M501 446 L501 458 C501 470 488 474 486 462 M501 458 C501 474 518 474 516 460" fill="none" stroke="#1b2a22" stroke-width="4" stroke-linejoin="round"/><line x1="501.0" y1="470.0" x2="466.0" y2="500.0" stroke="#1b2a22" stroke-width="1.6" stroke-linecap="round"/><line x1="501.0" y1="470.0" x2="536.0" y2="500.0" stroke="#1b2a22" stroke-width="1.6" stroke-linecap="round"/><rect x="420.0" y="500.0" width="162.0" height="26.0" rx="1" fill="#c9d6cf" stroke="#1b2a22" stroke-width="2.4"/><line x1="428.0" y1="513.0" x2="574.0" y2="513.0" stroke="#9fb3a8" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    </div>
+    <div style="position: relative; height: 10px; background: #0d3b25;"></div>
+  </section>
+
+  <!-- EMPRESA AUTORIZADA -->
+  <section id="autorizada" aria-labelledby="autorizada-t" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 104px 0 112px;">
+    <div aria-hidden="true" class="disp ghost-w pag-ghost" style="position: absolute; right: -3vw; top: 36px; white-space: nowrap; font-size: 14vw; line-height: 0.8; font-weight: 900;">Autorizada</div>
+    <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 56px;">
+      <div class="dif-head">
+        <div style="display: flex; flex-direction: column; gap: 18px;">
+          
+          <h2 id="autorizada-t" class="disp" style="margin: 0; font-size: clamp(40px, 5vw, 80px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #f47b06;">Empresa instaladora y mantenedora de grúas torre autorizada</span>Instaladora y <span style="color: #f47b06;">mantenedora oficial.</span></h2>
+        </div>
+        <p class="dif-lead">Como garantía de nuestra profesionalidad y en cumplimiento del Real Decreto 836/2003, estamos inscritos en los registros oficiales de empresas instaladoras y mantenedoras de grúas torre.</p>
+      </div>
+      <ul class="aut">
+        <li class="sesgo idx-c aut-c"><span class="sesgo-in aut-ci"><span class="aut-k">Empresa instaladora</span><span class="disp aut-v">Nº 13411700048</span></span></li>
+        <li class="sesgo idx-c aut-c"><span class="sesgo-in aut-ci"><span class="aut-k">Empresa mantenedora</span><span class="disp aut-v">Nº 13420600048</span></span></li>
+        <li class="sesgo idx-c aut-c"><span class="sesgo-in aut-ci"><span class="aut-k">Normativa</span><span class="disp aut-v">Real Decreto 836/2003</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section id="proceso" aria-labelledby="proceso-t" style="background: #ffffff; color: #0d3b25; padding: 112px 0;">
+    <div class="wrap proc">
+      <div class="proc-head">
+        
+        <h2 id="proceso-t" class="disp srv-h"><span class="h-eb srv-cat">Montaje de grúas torre paso a paso</span>De la elección de la grúa <span>a su desmontaje.</span></h2>
+        <p class="srv-p">Nos ocupamos de todas las etapas, para que tú solo tengas que pensar en tu obra.</p>
+        <button type="button" data-presupuesto="Grúas torre: montaje, desmontaje y mantenimiento" class="disp srv-pedir" style="align-self: flex-start; margin-top: 10px;"><span>Pedir presupuesto</span></button>
+      </div>
+      <ol class="pasos">
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">01</span>
+            <div class="paso-t">
+              <h3 class="disp">Asesoramiento</h3>
+              <p>Te ayudamos a elegir la grúa torre más adecuada para la ejecución de tu proyecto: alcance, carga y ubicación en obra.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">02</span>
+            <div class="paso-t">
+              <h3 class="disp">Proyecto</h3>
+              <p>Realizamos el proyecto de instalación de la grúa, adaptado a las condiciones de la obra.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">03</span>
+            <div class="paso-t">
+              <h3 class="disp">Tramitación</h3>
+              <p>Presentamos el proyecto ante los organismos competentes y nos ocupamos del papeleo.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">04</span>
+            <div class="paso-t">
+              <h3 class="disp">Montaje y dirección de obra</h3>
+              <p>Montamos la grúa en obra con nuestras propias grúas autopropulsadas y dirigimos todo el proceso de montaje.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">05</span>
+            <div class="paso-t">
+              <h3 class="disp">Legalización y puesta en marcha</h3>
+              <p>Realizamos los trámites necesarios para la legalización de la grúa y la dejamos lista para trabajar.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">06</span>
+            <div class="paso-t">
+              <h3 class="disp">Mantenimiento</h3>
+              <p>Como empresa mantenedora autorizada, mantenemos la grúa durante toda la obra. También nos ocupamos del mantenimiento de grúas que no hemos montado nosotros.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">07</span>
+            <div class="paso-t">
+              <h3 class="disp">Desmontaje</h3>
+              <p>Al terminar la obra, desmontamos la grúa con nuestras propias grúas y la misma planificación que en el montaje.</p>
+            </div>
+          </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section id="faq" aria-labelledby="faq-t" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 112px 0;">
+    <div aria-hidden="true" class="disp pag-ghost faq-ghost">Preguntas</div>
+    <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 56px;">
+      <div class="dif-head">
+        <div style="display: flex; flex-direction: column; gap: 18px;">
+          
+          <h2 id="faq-t" class="disp srv-h"><span class="h-eb srv-cat">Preguntas frecuentes sobre grúas torre</span>Lo que más nos <span>preguntáis.</span></h2>
+        </div>
+        <p class="dif-lead" style="color: #3f5a4c;">Resolvemos las dudas más habituales sobre el montaje, el desmontaje y el mantenimiento de grúas torre. ¿Tienes otra? Llámanos al <a href="tel:+34926252208" style="color: #0d3b25; font-weight: 700;">926 252 208</a>.</p>
+      </div>
+      <div class="faq">
+        <div class="faq-col">
+          <details class="faq-i" open>
+            <summary><span class="faq-n disp" aria-hidden="true"><span>01</span></span><h3 class="disp faq-q">¿Alquiláis grúas torre?</h3><span class="faq-x" aria-hidden="true"><span>+</span></span></summary>
+            <p>No. Nuestro servicio es el montaje, el desmontaje y el mantenimiento de grúas torre. Si ya tienes la grúa, propia o alquilada, nosotros nos encargamos de todo lo demás.</p>
+          </details>
+          <details class="faq-i">
+            <summary><span class="faq-n disp" aria-hidden="true"><span>02</span></span><h3 class="disp faq-q">¿Os encargáis de la legalización de la grúa?</h3><span class="faq-x" aria-hidden="true"><span>+</span></span></summary>
+            <p>Sí. Realizamos el proyecto, lo presentamos ante los organismos competentes y hacemos los trámites necesarios para la legalización y la puesta en marcha.</p>
+          </details>
+          <details class="faq-i">
+            <summary><span class="faq-n disp" aria-hidden="true"><span>03</span></span><h3 class="disp faq-q">¿Estáis autorizados para montar y mantener grúas torre?</h3><span class="faq-x" aria-hidden="true"><span>+</span></span></summary>
+            <p>Sí. En cumplimiento del Real Decreto 836/2003, estamos inscritos en el registro de empresas instaladoras con el número 13411700048 y en el de empresas mantenedoras con el número 13420600048.</p>
+          </details>
+          <details class="faq-i">
+            <summary><span class="faq-n disp" aria-hidden="true"><span>04</span></span><h3 class="disp faq-q">¿Hacéis también el desmontaje?</h3><span class="faq-x" aria-hidden="true"><span>+</span></span></summary>
+            <p>Sí. Al finalizar la obra desmontamos la grúa con nuestras propias grúas autopropulsadas.</p>
+          </details>
+          <details class="faq-i">
+            <summary><span class="faq-n disp" aria-hidden="true"><span>05</span></span><h3 class="disp faq-q">¿Hacéis el mantenimiento de una grúa que no habéis montado vosotros?</h3><span class="faq-x" aria-hidden="true"><span>+</span></span></summary>
+            <p>Sí, si nos lo pides. Como empresa mantenedora autorizada podemos encargarnos del mantenimiento de grúas torre montadas por otras empresas.</p>
+          </details>
+        </div>
+        <div class="faq-col">
+          <details class="faq-i">
+            <summary><span class="faq-n disp" aria-hidden="true"><span>06</span></span><h3 class="disp faq-q">¿Con qué marcas de grúa torre trabajáis?</h3><span class="faq-x" aria-hidden="true"><span>+</span></span></summary>
+            <p>Con cualquier marca. Montamos, desmontamos y mantenemos grúas torre de todos los fabricantes.</p>
+          </details>
+          <details class="faq-i">
+            <summary><span class="faq-n disp" aria-hidden="true"><span>07</span></span><h3 class="disp faq-q">¿Usáis grúas propias para el montaje?</h3><span class="faq-x" aria-hidden="true"><span>+</span></span></summary>
+            <p>Sí. Montamos y desmontamos las grúas torre con nuestras propias grúas autopropulsadas, sin depender de terceros.</p>
+          </details>
+          <details class="faq-i">
+            <summary><span class="faq-n disp" aria-hidden="true"><span>08</span></span><h3 class="disp faq-q">¿Podéis asesorarme sobre qué grúa torre necesito?</h3><span class="faq-x" aria-hidden="true"><span>+</span></span></summary>
+            <p>Sí. El asesoramiento para elegir la máquina más adecuada para cada proyecto es la primera fase de nuestro servicio.</p>
+          </details>
+          <details class="faq-i">
+            <summary><span class="faq-n disp" aria-hidden="true"><span>09</span></span><h3 class="disp faq-q">¿En qué zona trabajáis?</h3><span class="faq-x" aria-hidden="true"><span>+</span></span></summary>
+            <p>Trabajamos desde Ciudad Real y en proyectos de toda España.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+    <script type="application/ld+json">{'{'}"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{'{'}"@type": "Question", "name": "¿Alquiláis grúas torre?", "acceptedAnswer": {'{'}"@type": "Answer", "text": "No. Nuestro servicio es el montaje, el desmontaje y el mantenimiento de grúas torre. Si ya tienes la grúa, propia o alquilada, nosotros nos encargamos de todo lo demás."{'}'}{'}'}, {'{'}"@type": "Question", "name": "¿Os encargáis de la legalización de la grúa?", "acceptedAnswer": {'{'}"@type": "Answer", "text": "Sí. Realizamos el proyecto, lo presentamos ante los organismos competentes y hacemos los trámites necesarios para la legalización y la puesta en marcha."{'}'}{'}'}, {'{'}"@type": "Question", "name": "¿Estáis autorizados para montar y mantener grúas torre?", "acceptedAnswer": {'{'}"@type": "Answer", "text": "Sí. En cumplimiento del Real Decreto 836/2003, estamos inscritos en el registro de empresas instaladoras con el número 13411700048 y en el de empresas mantenedoras con el número 13420600048."{'}'}{'}'}, {'{'}"@type": "Question", "name": "¿Hacéis también el desmontaje?", "acceptedAnswer": {'{'}"@type": "Answer", "text": "Sí. Al finalizar la obra desmontamos la grúa con nuestras propias grúas autopropulsadas."{'}'}{'}'}, {'{'}"@type": "Question", "name": "¿Hacéis el mantenimiento de una grúa que no habéis montado vosotros?", "acceptedAnswer": {'{'}"@type": "Answer", "text": "Sí, si nos lo pides. Como empresa mantenedora autorizada podemos encargarnos del mantenimiento de grúas torre montadas por otras empresas."{'}'}{'}'}, {'{'}"@type": "Question", "name": "¿Con qué marcas de grúa torre trabajáis?", "acceptedAnswer": {'{'}"@type": "Answer", "text": "Con cualquier marca. Montamos, desmontamos y mantenemos grúas torre de todos los fabricantes."{'}'}{'}'}, {'{'}"@type": "Question", "name": "¿Usáis grúas propias para el montaje?", "acceptedAnswer": {'{'}"@type": "Answer", "text": "Sí. Montamos y desmontamos las grúas torre con nuestras propias grúas autopropulsadas, sin depender de terceros."{'}'}{'}'}, {'{'}"@type": "Question", "name": "¿Podéis asesorarme sobre qué grúa torre necesito?", "acceptedAnswer": {'{'}"@type": "Answer", "text": "Sí. El asesoramiento para elegir la máquina más adecuada para cada proyecto es la primera fase de nuestro servicio."{'}'}{'}'}, {'{'}"@type": "Question", "name": "¿En qué zona trabajáis?", "acceptedAnswer": {'{'}"@type": "Answer", "text": "Trabajamos desde Ciudad Real y en proyectos de toda España."{'}'}{'}'}]{'}'}</script>
+  </section>
+
+  <!-- LLAMADA A LA ACCIÓN -->
+  <section id="cta" style="background: #0d3b25; color: #0d3b25; padding: 112px 0;">
+    <div class="wrap">
+      <div class="sesgo" style="background: #f47b06; transform: skewX(-8deg); margin: 0 14px;">
+        <div class="sesgo-in" style="transform: skewX(8deg); padding: clamp(36px, 5vw, 64px) clamp(28px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between;">
+          <h2 class="disp" style="margin: 0; font-size: clamp(34px, 4.2vw, 64px); line-height: 0.92; font-weight: 900; max-width: 720px;">¿Tienes una grúa torre que montar? <span style="color: #ffffff;">Te asesoramos.</span></h2>
+          <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+            <button type="button" data-presupuesto="Grúas torre: montaje, desmontaje y mantenimiento" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 30px; background: #0d3b25; color: #ffffff; font-size: 18px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto →</span></button>
+            <a href="tel:+34926252208" class="disp" style="color: #0d3b25; text-decoration: none; font-size: 22px; font-weight: 900;">o llama al 926 252 208</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </Base>

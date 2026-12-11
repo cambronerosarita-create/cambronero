@@ -1,15 +1,17 @@
 ---
-import '../styles/global.css';
-import { empresa } from '../data/empresa';
+import Cabecera from '../components/Cabecera.astro';
+import Pie from '../components/Pie.astro';
+import Presupuesto from '../components/Presupuesto.astro';
 
 interface Props {
   titulo: string;
   descripcion: string;
+  /** Clase opcional en <body> para retoques de una página concreta. */
+  clase?: string;
 }
-const { titulo, descripcion } = Astro.props;
+const { titulo, descripcion, clase } = Astro.props;
 // Ruta limpia, sin «.html» ni «/index», tal como la ve el visitante.
 const ruta = Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/';
-const tituloCompleto = ruta === '/' ? titulo : `${titulo} · ${empresa.nombre}`;
 const canonica = new URL(ruta, Astro.site);
 // Mientras la web solo esté en la dirección provisional de Netlify (….netlify.app),
 // se pide a los buscadores que no la indexen. Netlify pone en URL el dominio principal:
@@ -21,27 +23,34 @@ const noIndexar = (process.env.URL ?? '').includes('.netlify.app');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{tituloCompleto}</title>
+    <title>{titulo}</title>
     <meta name="description" content={descripcion} />
     <link rel="canonical" href={canonica} />
     {noIndexar && <meta name="robots" content="noindex, nofollow" />}
-    <meta property="og:title" content={tituloCompleto} />
+    <meta property="og:title" content={titulo} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:url" content={canonica} />
     <meta property="og:locale" content="es_ES" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0d3b25" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@1,600;1,800;1,900&family=Archivo:wght@400;500;600&display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,500;0,700;1,600;1,800;1,900&family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" />
     <slot name="head" />
   </head>
-  <body>
-    <!-- Aquí irán la cabecera y el pie cuando el diseño esté cerrado. -->
-    <main>
-      <slot />
-    </main>
+  <body class={clase}>
+    <div style="font-family: Archivo, system-ui, sans-serif; color: #1a1d1b; background: #f4f4f0;">
+      <Cabecera actual={ruta} />
+      <main>
+        <slot />
+      </main>
+      <Pie />
+      <Presupuesto />
+    </div>
+    <script>
+      import '../scripts/comun';
+    </script>
   </body>
 </html>

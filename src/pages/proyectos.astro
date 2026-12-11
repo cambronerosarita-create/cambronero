@@ -1,7 +1,127 @@
 ---
+// Página generada a partir del diseño «Proyectos». Los datos (listas, textos repetidos)
+// están en src/data/diseno/Proyectos.json.
 import Base from '../layouts/Base.astro';
-import Pendiente from '../components/Pendiente.astro';
+import '../styles/paginas/proyectos.css';
+import d from '../data/diseno/Proyectos.json';
 ---
-<Base titulo="Proyectos" descripcion="Ingeniería y planificación de maniobras de elevación.">
-  <Pendiente titulo="Proyectos" />
+<Base titulo={"Ingeniería de izados y estudio de maniobras en 3D | Grúas Cambronero"} descripcion={"Estudio de maniobras con grúa y plan de izado en 3D: configuración del izado, eslingas, capacidad de la grúa y coordinación de equipos. Menos plazo, menos coste y más seguridad."}>
+  <!-- CABECERA DE PÁGINA -->
+  <section class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0;">
+    <div aria-hidden="true" class="disp pag-ghost" style="position: absolute; left: -1vw; bottom: -2vw; white-space: nowrap; font-size: 19vw; line-height: 0.8; font-weight: 900; color: #e2e7e2;">Proyectos</div>
+    <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end;">
+      <div style="flex: 1 1 480px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding-bottom: 72px;">
+        <nav aria-label="Ruta" style="font-size: 13px; color: #5f7a6c;"><a href="/" style="color: inherit;">Inicio</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <span aria-current="page">Ingeniería</span></nav>
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Proyectos · Ingeniería de montajes</p>
+        <h1 class="disp" style="margin: 0; font-size: clamp(40px, 4.6vw, 76px); line-height: 0.88; font-weight: 900;">Ingeniería de izados y <span style="color: #f47b06;">estudio de maniobras con grúa.</span></h1>
+        <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;">Actualmente se requiere eficacia y rapidez a la hora de planificar y diseñar los trabajos con grúas, teniendo en cuenta lo importante que es la fase de diseño y planificación para garantizar la seguridad y el control de costes. Por eso estudiamos cada maniobra en 3D antes de llegar a obra.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin-top: 6px;">
+          <button type="button" data-presupuesto="Ingeniería de montajes: estudio de una maniobra" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 54px; padding: 0 28px; background: #f47b06; color: #0d3b25; font-size: 17px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto</span></button>
+          <a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a>
+        </div>
+      </div>
+      <div class="pag-hero-img" style="flex: 1 1 560px; min-width: 0; align-self: flex-end; display: flex; justify-content: flex-end; margin-right: calc(-1 * clamp(20px, 4.5vw, 64px));">
+        <img class="pry-img" src="/img/simulacion-3d-maniobra.webp" alt="Simulación 3D de una maniobra de izado con grúa planificada por Cambronero Grúas">
+      </div>
+    </div>
+    <div style="position: relative; height: 10px; background: #0d3b25;"></div>
+  </section>
+
+  <!-- MÉTODO -->
+  <section id="metodo" aria-labelledby="metodo-t" style="background: #ffffff; color: #0d3b25; padding: 112px 0;">
+    <div class="wrap proc">
+      <div class="proc-head">
+        
+        <h2 id="metodo-t" class="disp srv-h"><span class="h-eb srv-cat">Plan de izado · software 3D</span>Cada maniobra, <span>calculada en 3D.</span></h2>
+        <p class="srv-p">Los métodos tradicionales para calcular las capacidades de elevación, las presiones sobre el terreno y las alturas e interferencias de las grúas con otros elementos son muy limitados y aproximados. Cada vez son menos eficientes para definir maniobras complejas.</p>
+        <p class="srv-p">Grúas Cambronero utiliza un avanzado sistema de software 3D que ofrece rapidez y precisión en el diseño y la planificación de sus maniobras. Este programa nos permite:</p>
+        <button type="button" data-presupuesto="Ingeniería de montajes: estudio de una maniobra" class="disp srv-pedir" style="align-self: flex-start; margin-top: 10px;"><span>Pedir presupuesto</span></button>
+      </div>
+      <ol class="pasos">
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">01</span>
+            <div class="paso-t">
+              <h3 class="disp">Construir la obra en 3D</h3>
+              <p>Construimos los sitios de trabajo y las cargas en 3D.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">02</span>
+            <div class="paso-t">
+              <h3 class="disp">Diseñar el izado</h3>
+              <p>Creamos diseños detallados de las configuraciones de izado y de los útiles: ganchos, grilletes, eslingas…</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">03</span>
+            <div class="paso-t">
+              <h3 class="disp">Calcular las eslingas</h3>
+              <p>Determinamos longitudes, alturas y ángulos de las eslingas.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">04</span>
+            <div class="paso-t">
+              <h3 class="disp">Simular la maniobra</h3>
+              <p>Simulamos el alzado de las cargas mientras supervisamos la capacidad de la grúa.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">05</span>
+            <div class="paso-t">
+              <h3 class="disp">Revisarla desde cualquier ángulo</h3>
+              <p>Vemos el izado en 3D desde cualquier ángulo antes de ejecutarlo.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">06</span>
+            <div class="paso-t">
+              <h3 class="disp">Elegir la grúa óptima</h3>
+              <p>Seleccionamos de manera automática, entre todas las grúas de nuestra flota, la óptima para el trabajo.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <span class="disp paso-n" aria-hidden="true">07</span>
+            <div class="paso-t">
+              <h3 class="disp">Coordinar varios equipos</h3>
+              <p>Planificamos maniobras con varias grúas y equipos a la vez, incluidas grúas torre, grúas móviles y elevadores.</p>
+            </div>
+          </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- RESULTADOS -->
+  <section id="resultados" aria-labelledby="resultados-t" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 104px 0 112px;">
+    <div aria-hidden="true" class="disp ghost-w pag-ghost" style="position: absolute; right: -3vw; top: 36px; white-space: nowrap; font-size: 14vw; line-height: 0.8; font-weight: 900;">Resultados</div>
+    <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 56px;">
+      <div class="dif-head">
+        <div style="display: flex; flex-direction: column; gap: 18px;">
+          
+          <h2 id="resultados-t" class="disp" style="margin: 0; font-size: clamp(40px, 5vw, 80px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #f47b06;">Ventajas de planificar el izado</span>Lo que consigue <span style="color: #f47b06;">tu obra.</span></h2>
+        </div>
+        <p class="dif-lead">Planificar la maniobra antes de mover la grúa tiene efectos directos en el plazo, en el coste y en la seguridad de cada trabajo.</p>
+      </div>
+      <ul class="res">
+        <li class="sesgo res-c"><div class="res-ci"><span class="res-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2.5M9 2h6M12 2v3"></path></svg></span><span class="res-k">Plazo · Coste</span><h3 class="disp res-t">Menos plazo y menos coste</h3><p class="res-d">Reducción de los plazos de ejecución y de los costes de la obra.</p></div></li>
+        <li class="sesgo res-c"><div class="res-ci"><span class="res-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z"></path><path d="m8.5 12 2.5 2.5 4.5-5"></path></svg></span><span class="res-k">Seguridad</span><h3 class="disp res-t">Más seguridad</h3><p class="res-d">Aumento de la seguridad y de la fiabilidad del planning, reduciendo las contingencias imprevistas.</p></div></li>
+        <li class="sesgo res-c"><div class="res-ci"><span class="res-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.3c.6-.2 1.3-.3 2-.3 2.8 0 4.5 2 4.5 5"></path></svg></span><span class="res-k">Coordinación</span><h3 class="disp res-t">Todos saben qué hacer</h3><p class="res-d">Todos los participantes en la maniobra conocen los pasos a dar y los puntos críticos.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LLAMADA A LA ACCIÓN -->
+  <section id="cta" style="background: #0d3b25; color: #0d3b25; padding: 0 0 112px;">
+    <div class="wrap">
+      <div class="sesgo" style="background: #f47b06; transform: skewX(-8deg); margin: 0 14px;">
+        <div class="sesgo-in" style="transform: skewX(8deg); padding: clamp(36px, 5vw, 64px) clamp(28px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between;">
+          <h2 class="disp" style="margin: 0; font-size: clamp(34px, 4.2vw, 64px); line-height: 0.92; font-weight: 900; max-width: 720px;">¿Tienes una maniobra compleja? <span style="color: #ffffff;">La estudiamos contigo.</span></h2>
+          <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+            <button type="button" data-presupuesto="Ingeniería de montajes: estudio de una maniobra" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 30px; background: #0d3b25; color: #ffffff; font-size: 18px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto →</span></button>
+            <a href="tel:+34926252208" class="disp" style="color: #0d3b25; text-decoration: none; font-size: 22px; font-weight: 900;">o llama al 926 252 208</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </Base>

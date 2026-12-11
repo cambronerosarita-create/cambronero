@@ -26,15 +26,19 @@ npm run build
 
 ## Dónde está cada cosa
 
+Las páginas están maquetadas a partir del diseño de claude.ai («Web Cambronero»): cada página del diseño es una página de Astro con el mismo HTML y los mismos estilos.
+
 | Carpeta / archivo | Qué contiene |
 | --- | --- |
 | `src/pages/` | Una página por archivo. El nombre del archivo es la URL: `contacto.astro` → `/contacto`. |
-| `src/layouts/Base.astro` | La plantilla común: `<head>`, fuentes, metadatos para buscadores. Aquí irán la cabecera y el pie. |
-| `src/components/` | Piezas reutilizables (botones, tarjetas, secciones…). |
-| `src/data/empresa.ts` | Teléfonos, correo y dirección. Si cambian, se cambian solo aquí. |
-| `src/data/navegacion.ts` | Menú y listado de maquinaria. |
-| `src/styles/tokens.css` | Colores, tipografías y medidas del sistema de diseño. |
-| `public/` | Archivos que se sirven tal cual: imágenes, logos, favicon. |
+| `src/layouts/Base.astro` | La plantilla común: `<head>`, fuentes, metadatos para buscadores, cabecera, pie y ventana de presupuesto. |
+| `src/components/Cabecera.astro` | Menú principal y menú del móvil. |
+| `src/components/Pie.astro` | Pie de página y barra fija de «Llamar / Presupuesto» en el móvil. |
+| `src/components/Presupuesto.astro` | La ventana «Pedir presupuesto» colgada del gancho. |
+| `src/data/diseno/` | Las listas del diseño (servicios, flota, clientes, sectores, trabajos…), una por página. |
+| `src/styles/paginas/` | Los estilos del diseño, uno por página. |
+| `src/scripts/` | Lo que se mueve: menú del móvil, ventana de presupuesto y animaciones de la portada. |
+| `public/img/` | Ilustraciones, logos y fotos. |
 
 ## Publicación
 
@@ -43,7 +47,7 @@ La web se publica en Netlify cada vez que hay cambios en la rama `main`, y el fo
 | Archivo | Para qué |
 | --- | --- |
 | `netlify.toml` | Cómo compila y publica Netlify la web. |
-| `src/components/FormularioPresupuesto.astro` | El formulario de presupuesto (lo recoge Netlify Forms). |
+| Formularios | Todos se llaman «presupuesto» y los recoge Netlify Forms; el campo oculto «servicio» dice desde qué botón se pidió. |
 | `public/_redirects` | Redirecciones permanentes (por ejemplo, `/inicio` → `/`). |
 
 ## Textos de la web actual
@@ -58,10 +62,11 @@ Se mantienen las mismas URLs y el mismo dominio que la web actual (`https://grua
 | --- | --- |
 | `/` | `src/pages/index.astro` |
 | `/servicios` | `src/pages/servicios.astro` |
-| `/maquinaria` | `src/pages/maquinaria/index.astro` |
-| `/maquinaria/gruas-autopropulsadas`, `/maquinaria/gruas-de-celosia`, `/maquinaria/camiones-pluma`, `/maquinaria/trailers-y-gondolas`, `/maquinaria/plataformas-elevadoras` | `src/pages/maquinaria/[slug].astro` (una plantilla para las cinco) |
+| `/maquinaria` | Redirige a `/servicios` (el diseño no tiene página general de maquinaria). |
+| `/maquinaria/gruas-autopropulsadas`, `/maquinaria/gruas-de-celosia`, `/maquinaria/camiones-pluma`, `/maquinaria/trailers-y-gondolas`, `/maquinaria/plataformas-elevadoras` | `src/pages/maquinaria/…astro` (una por máquina) |
 | `/proyectos` | `src/pages/proyectos.astro` |
 | `/trabajos-realizados` | `src/pages/trabajos-realizados/index.astro` |
+| `/trabajos-realizados/trabajo-de-ejemplo` | Plantilla de un trabajo, con textos provisionales. |
 | `/clientes` | `src/pages/clientes.astro` |
 | `/contacto` | `src/pages/contacto.astro` |
 | `/gruas-torre` | `src/pages/gruas-torre.astro` |
@@ -74,4 +79,4 @@ Se mantienen las mismas URLs y el mismo dominio que la web actual (`https://grua
 
 La página `/pruebas` de la web actual no se pasa a la nueva.
 
-Si alguna vez cambias una URL, añade una redirección de la antigua a la nueva en `astro.config.mjs`.
+Si alguna vez cambias una URL, añade una redirección de la antigua a la nueva en `public/_redirects` (y en `astro.config.mjs` para verla en local).

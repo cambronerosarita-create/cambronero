@@ -1,7 +1,127 @@
 ---
+// Página generada a partir del diseño «Trabajos». Los datos (listas, textos repetidos)
+// están en src/data/diseno/Trabajos.json.
 import Base from '../../layouts/Base.astro';
-import Pendiente from '../../components/Pendiente.astro';
+import '../../styles/paginas/trabajos-realizados.css';
+import d from '../../data/diseno/Trabajos.json';
 ---
-<Base titulo="Trabajos realizados" descripcion="Trabajos realizados por Cambronero Grúas.">
-  <Pendiente titulo="Trabajos realizados" />
+<Base titulo={"Trabajos realizados con grúa | Grúas Cambronero"} descripcion={"Trabajos realizados por Grúas Cambronero: maniobras con grúas autopropulsadas y de celosía, camiones pluma, transporte especial y montaje de grúas torre en toda España."}>
+  <!-- CABECERA DE PÁGINA -->
+  <section id="trab-hero" class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0;">
+    <div aria-hidden="true" class="disp pag-ghost" style="position: absolute; left: -1vw; bottom: -2vw; white-space: nowrap; font-size: 19vw; line-height: 0.8; font-weight: 900; color: #e2e7e2;">Trabajos</div>
+    <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end;">
+      <div style="flex: 1 1 480px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding-bottom: 72px;">
+        <nav aria-label="Ruta" style="font-size: 13px; color: #5f7a6c;"><a href="/" style="color: inherit;">Inicio</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <span aria-current="page">Trabajos realizados</span></nav>
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Obras y maniobras</p>
+        <h1 class="disp" style="margin: 0; font-size: clamp(40px, 4.6vw, 76px); line-height: 0.88; font-weight: 900;">Trabajos realizados <span style="color: #f47b06;">con grúa.</span></h1>
+        <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin-top: 6px;">
+          <button type="button" data-presupuesto="" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 54px; padding: 0 28px; background: #f47b06; color: #0d3b25; font-size: 17px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto</span></button>
+          <a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a>
+        </div>
+      </div>
+      <div class="pag-hero-img" style="flex: 1 1 560px; min-width: 0; align-self: flex-end; display: flex; justify-content: flex-end; margin-right: calc(-1 * clamp(20px, 4.5vw, 64px));">
+        <img class="maq-img" src="/img/grua-telescopica.webp" alt="Ilustración de una grúa autopropulsada de Cambronero Grúas">
+      </div>
+    </div>
+    <div style="position: relative; height: 10px; background: #0d3b25;"></div>
+  </section>
+
+  <!-- TRABAJO DESTACADO -->
+  <section id="destacado" aria-labelledby="destacado-t" style="background: #ffffff; color: #0d3b25; padding: 112px 0;">
+    <div class="wrap dst">
+      <div class="dst-vis">
+        <div class="dst-panel" aria-hidden="true"></div>
+        <figure class="sesgo dst-fig"><img src="/img/trabajo-1.webp" alt="Trabajo destacado de Grúas Cambronero (imagen provisional)"></figure>
+      </div>
+      <div class="dst-tx">
+        
+        <div class="tags"><span class="sesgo tag tag-o"><span>Grúas autopropulsadas</span></span><span class="sesgo tag"><span>Industria</span></span></div>
+        <h2 id="destacado-t" class="disp srv-h"><span class="h-eb srv-cat">Trabajo destacado</span>Lorem ipsum dolor <span>sit amet.</span></h2>
+        <p class="srv-p">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <p class="srv-p">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+        <dl class="dst-ficha">
+          <div><dt>Cliente</dt><dd>Lorem ipsum</dd></div>
+          <div><dt>Ubicación</dt><dd>Lorem ipsum</dd></div>
+          <div><dt>Equipo</dt><dd>Lorem ipsum</dd></div>
+          <div><dt>Año</dt><dd>20XX</dd></div>
+        </dl>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center;">
+          <a href="/trabajos-realizados/trabajo-de-ejemplo" class="disp srv-link"><span>Ver trabajo →</span></a>
+          <button type="button" data-presupuesto="" class="disp srv-pedir"><span>Pedir presupuesto</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTADO DE TRABAJOS -->
+  <section id="trabajos" aria-labelledby="trabajos-t" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 112px 0;">
+    <div aria-hidden="true" class="disp pag-ghost sec-ghost">Obras</div>
+    <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 48px;">
+      <div class="dif-head">
+        <div style="display: flex; flex-direction: column; gap: 18px;">
+          
+          <h2 id="trabajos-t" class="disp srv-h"><span class="h-eb srv-cat">Obras y maniobras realizadas</span>Lorem ipsum <span>dolor sit.</span></h2>
+        </div>
+        <p class="dif-lead" style="color: #3f5a4c;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+      <div class="tfs" role="group" aria-label="Filtrar trabajos por servicio">
+        {d.tfiltros.map((f, i_f) => (<Fragment><button type="button" class={`disp ${f.cls}`} data-filtro={f.pick.__fn.tf} aria-pressed={f.cls.includes('tf-on') ? 'true' : 'false'}><span>{f.t}</span></button></Fragment>))}
+      </div>
+      <ul class="trs">
+        {d.trabajos.map((w, i_w) => (<Fragment>
+          <li class="tr" data-tipo={w.k}>
+            <a href="/trabajos-realizados/trabajo-de-ejemplo" class="tr-a">
+              <span class="tr-im"><img src={w.src} alt={w.alt}></span>
+              <span class="tr-tx">
+                <span class="tags"><span class="sesgo tag tag-o"><span>{w.s}</span></span><span class="sesgo tag"><span>{w.sec}</span></span></span>
+                <span class="disp tr-t">{w.t}</span>
+                <span class="tr-l">{w.lugar}</span>
+                <span class="tr-d">{w.d}</span>
+                <span class="disp tr-v">Ver trabajo →</span>
+              </span>
+            </a>
+          </li>
+        </Fragment>))}
+      </ul>
+      <p class="tr-vacio" id="trabajos-vacio" hidden>Pronto publicaremos trabajos de este servicio. Mientras tanto, llámanos al <a href="tel:+34926252208">926 252 208</a> y te contamos.</p>
+    </div>
+  </section>
+
+  <!-- LLAMADA A LA ACCIÓN -->
+  <section id="cta" style="background: #0d3b25; color: #0d3b25; padding: 112px 0;">
+    <div class="wrap">
+      <div class="sesgo" style="background: #f47b06; transform: skewX(-8deg); margin: 0 14px;">
+        <div class="sesgo-in" style="transform: skewX(8deg); padding: clamp(36px, 5vw, 64px) clamp(28px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between;">
+          <h2 class="disp" style="margin: 0; font-size: clamp(34px, 4.2vw, 64px); line-height: 0.92; font-weight: 900; max-width: 720px;">¿Tu obra será la próxima? <span style="color: #ffffff;">Hablemos.</span></h2>
+          <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+            <button type="button" data-presupuesto="" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 30px; background: #0d3b25; color: #ffffff; font-size: 18px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto →</span></button>
+            <a href="tel:+34926252208" class="disp" style="color: #0d3b25; text-decoration: none; font-size: 22px; font-weight: 900;">o llama al 926 252 208</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </Base>
+
+<script>
+  // Filtro de trabajos por servicio.
+  const botones = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-filtro]'));
+  const trabajos = Array.from(document.querySelectorAll<HTMLElement>('.trs [data-tipo]'));
+  const vacio = document.getElementById('trabajos-vacio');
+  botones.forEach((b) => b.addEventListener('click', () => {
+    const f = b.dataset.filtro;
+    botones.forEach((x) => {
+      x.classList.toggle('tf-on', x === b);
+      x.setAttribute('aria-pressed', String(x === b));
+    });
+    let visibles = 0;
+    trabajos.forEach((t) => {
+      const ver = f === 'todos' || t.dataset.tipo === f;
+      t.hidden = !ver;
+      if (ver) visibles++;
+    });
+    if (vacio) vacio.hidden = visibles > 0;
+  }));
+</script>
+

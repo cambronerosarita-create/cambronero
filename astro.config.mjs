@@ -10,10 +10,11 @@ export default defineConfig({
   trailingSlash: 'never',
   build: { format: 'file' },
   integrations: [
-    sitemap({ filter: (pagina) => !/\/(gracias|404)$/.test(pagina) }),
+    sitemap({ filter: (pagina) => !/\/(gracias|404|trabajo-de-ejemplo)$/.test(pagina) }),
   ],
   // Las redirecciones de producción están en public/_redirects (las aplica Netlify).
   redirects: {
     '/inicio': '/',
+    '/maquinaria': '/servicios',
   },
 });

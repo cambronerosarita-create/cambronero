@@ -1,7 +1,306 @@
 ---
+// Página generada a partir del diseño «WebNueva». Los datos (listas, textos repetidos)
+// están en src/data/diseno/WebNueva.json.
 import Base from '../layouts/Base.astro';
-import Pendiente from '../components/Pendiente.astro';
+import '../styles/paginas/index.css';
+import d from '../data/diseno/WebNueva.json';
 ---
-<Base titulo="Grúas Cambronero" descripcion="Alquiler de grúas autopropulsadas y de celosía, camiones pluma, transporte especial y plataformas elevadoras desde Ciudad Real.">
-  <Pendiente titulo="Grúas Cambronero" />
+<Base titulo={"Alquiler de grúas con operador en Ciudad Real | Grúas Cambronero"} descripcion={"Alquiler de grúas con operador en Ciudad Real, Puertollano y toda España: grúas autopropulsadas y de celosía hasta 750 t, camiones pluma, transporte especial y plataformas elevadoras."}>
+  <!-- HERO -->
+  <section class="hero" style="position: relative; height: calc(100vh - 88px); min-height: 560px; overflow: hidden; background: #f4f4f0; display: flex; flex-direction: column;">
+    <div aria-hidden="true" id="hero-ghost" class="disp hero-ghost" style="position: absolute; left: 0; top: 38%; white-space: nowrap; font-size: 21vw; line-height: 0.8; font-weight: 900; color: #e2e7e2; transform: translateX(2%);">Cambronero</div>
+
+    <div class="wrap" style="flex: none; width: calc(100% - 2 * clamp(20px, 4.5vw, 64px)); position: relative; z-index: 2; padding-top: clamp(20px, 5vh, 56px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px 48px;">
+      <h1 class="in-texto" style="margin: 0; color: #0d3b25;"><span class="h-eb" style="color: #5f7a6c;">Grúas Cambronero · Alquiler de grúas con operador en Ciudad Real y toda España</span><span class="disp" style="display: block; font-size: clamp(44px, 6.2vw, 96px); line-height: 0.9; font-weight: 900;">Tu obra,<br>a la <span style="color: #f47b06;">altura</span><br>que necesites.</span></h1>
+      <div class="in-texto2" style="max-width: 510px; display: flex; flex-direction: column; gap: 18px; padding-top: 8px;">
+        <p style="margin: 0; font-size: 18px; line-height: 27px; color: #3f5a4c;">Grúas autopropulsadas y de celosía, camiones pluma, transporte especial y plataformas elevadoras. Más de 50 años en Ciudad Real y en toda España.</p>
+        <div class="hb-row"><button type="button" data-presupuesto="" class="disp hb-p"><span>Pedir presupuesto</span></button><a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a></div>
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5f7a6c;">Ciudad Real · Proyectos en toda España</span>
+      </div>
+    </div>
+
+    <div class="hero-grua" style="position: relative; z-index: 3; flex: 1 1 auto; min-height: 180px; margin-top: clamp(8px, 2vh, 24px);">
+      <img class="in-grua" src="/img/grua-movil-pluma-extendida.webp" alt="Grúa móvil de Cambronero Grúas con la pluma extendida" style="position: absolute; right: -2vw; bottom: -6px; height: 100%; width: auto; max-width: 104vw; object-fit: contain; object-position: right bottom;">
+    </div>
+
+    <div style="position: relative; z-index: 4; flex: none; height: 9vh; min-height: 60px; background: #0d3b25; color: #ffffff; display: flex; align-items: center;">
+      <div class="wrap disp" style="width: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 8px clamp(20px, 3.5vw, 56px); font-size: clamp(16px, 1.6vw, 24px); font-weight: 800;">
+        <span>+50 años</span><span style="color: #f47b06;">/</span><span>Hasta 750 t</span><span style="color: #f47b06;">/</span><span>Proyectos en toda España</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTES · CARRUSEL -->
+  <section aria-label="Empresas que confían en nosotros" style="background: #ffffff; color: #0d3b25; border-bottom: 1px solid rgba(13, 59, 37, 0.12); padding: 30px 0;">
+    <div class="marquee" style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);">
+      <ul class="marquee-track" style="list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 64px; width: max-content;">
+        {d.clientes.map((c, i_c) => (<Fragment>
+          <li style="flex: none; height: 52px; display: flex; align-items: center;"><img src={c.src} alt={c.nombre} style={`display: block; height: ${c.h}px; width: auto; max-width: 180px; object-fit: contain; opacity: 0.72;`}></li>
+        </Fragment>))}
+        {d.clientes.map((c, i_c) => (<Fragment>
+          <li class="marquee-dup" aria-hidden="true" style="flex: none; height: 52px; display: flex; align-items: center;"><img src={c.src} alt="" style={`display: block; height: ${c.h}px; width: auto; max-width: 180px; object-fit: contain; opacity: 0.72;`}></li>
+        </Fragment>))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- CARTEL COLGADO DEL GANCHO -->
+  <section id="cartel" style="position: relative; color: #0d3b25;">
+    <div style="position: relative; overflow: hidden; background: #f4f4f0; padding-bottom: clamp(56px, 9vh, 104px);">
+      <svg viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;">
+        <path d="M0 0V720M40 0V720M80 0V720M120 0V720M160 0V720M200 0V720M240 0V720M280 0V720M320 0V720M360 0V720M400 0V720M440 0V720M480 0V720M520 0V720M560 0V720M600 0V720M640 0V720M680 0V720M720 0V720M760 0V720M800 0V720M840 0V720M880 0V720M920 0V720M960 0V720M1000 0V720M1040 0V720M1080 0V720M1120 0V720M1160 0V720M1200 0V720M1240 0V720M1280 0V720M1320 0V720M1360 0V720M1400 0V720M1440 0V720M0 0H1440M0 40H1440M0 80H1440M0 120H1440M0 160H1440M0 200H1440M0 240H1440M0 280H1440M0 320H1440M0 360H1440M0 400H1440M0 440H1440M0 480H1440M0 520H1440M0 560H1440M0 600H1440M0 640H1440M0 680H1440M0 720H1440" stroke="#0d3b25" stroke-opacity="0.07" stroke-width="1" fill="none"></path>
+        <g stroke="#0d3b25" stroke-opacity="0.16" fill="none" stroke-width="1.4"><path d="M206 471L215 472L224 474L233 476L242 478L250 480L259 482L267 485L276 488L284 491L292 494L300 497L308 501L316 504L323 508L331 512L338 516L345 520L352 525L359 529L365 534L372 539L378 544L384 549L390 554L395 560L401 565L406 571L411 576L416 582L420 588L424 594L428 600L432 606L436 612L439 619L442 625L445 632L447 638L450 645L452 651M234 376L246 378L259 381L271 383L284 386L296 389L308 393L320 396L332 400L343 405L355 409L366 414L377 419L388 424L399 429L409 435L420 440L430 446L439 453L449 459L458 466L467 473L476 480L484 487L493 494L501 502L508 510L515 517L522 525L529 534L535 542L541 550L547 559L553 568L558 576L562 585L566 594L570 603L574 613L577 622L580 631M261 282L277 284L293 287L309 291L325 295L341 299L357 303L372 308L387 313L403 318L417 324L432 330L446 336L460 343L474 350L488 357L501 365L514 373L527 381L539 389L551 397L563 406L574 415L585 425L596 434L606 444L616 454L625 464L634 475L643 485L651 496L659 507L666 518L673 529L679 540L685 552L691 564L696 575L701 587L705 599L709 611M288 187L308 190L328 194L348 198L367 203L387 208L406 213L425 219L443 226L462 232L480 239L498 247L515 254L533 262L550 271L566 280L583 289L598 299L614 308L629 319L644 329L658 340L672 351L685 363L698 374L711 386L723 398L734 411L746 424L756 437L766 450L776 463L785 477L793 490L801 504L808 518L815 533L822 547L827 562L832 576L837 591M315 93L339 97L363 101L386 106L409 111L432 117L455 124L477 131L499 138L521 146L543 154L564 163L585 172L605 182L625 192L645 202L664 213L683 225L701 236L719 248L737 261L754 274L770 287L786 300L801 314L816 328L830 343L844 358L857 373L870 388L882 404L893 420L903 436L913 452L923 468L932 485L940 502L947 519L954 536L960 553L965 571M343 -2L370 3L397 8L424 14L451 20L477 27L504 34L530 42L555 51L580 60L605 69L630 79L654 90L677 101L701 113L723 125L746 138L767 151L789 164L809 178L829 193L849 207L868 223L886 238L904 254L921 271L938 287L954 304L969 322L983 340L997 358L1010 376L1022 394L1034 413L1045 432L1055 452L1064 471L1073 491L1080 511L1087 531L1094 551M370 -96L401 -91L432 -85L463 -79L493 -72L523 -64L553 -55L582 -46L611 -37L640 -26L668 -16L696 -4L723 8L750 21L776 34L802 48L827 62L852 77L876 92L899 108L922 124L944 141L966 158L987 176L1007 194L1026 213L1045 232L1063 251L1080 271L1097 291L1112 311L1127 332L1141 353L1154 375L1166 396L1178 418L1188 440L1198 463L1207 485L1215 508L1222 531M563 -156L588 -149L612 -142L635 -135L659 -127L682 -119L706 -110L729 -101L751 -92L774 -82L796 -72L818 -62L839 -52L860 -41L881 -29L902 -18L922 -6L942 6L962 19L981 32L1000 45L1018 58L1036 72L1054 86L1071 100L1088 115L1104 129L1120 144L1136 160L1151 175L1166 191L1180 207L1194 223L1207 239L1220 256L1233 272L1245 289L1256 306L1267 324L1277 341L1287 359M608 -247L635 -239L662 -231L688 -223L714 -214L740 -205L766 -196L791 -186L816 -176L841 -165L865 -154L889 -143L913 -131L937 -119L960 -107L983 -94L1005 -81L1027 -67L1049 -53L1070 -39L1091 -25L1111 -10L1131 5L1151 21L1170 36L1189 52L1207 69L1224 85L1242 102L1258 119L1275 137L1291 154L1306 172L1321 190L1335 209L1349 227L1362 246L1374 265L1386 284L1398 303L1409 323M653 -337L682 -329L712 -321L741 -312L769 -302L798 -292L826 -282L853 -271L881 -260L908 -248L935 -236L961 -224L987 -211L1013 -198L1039 -184L1063 -170L1088 -156L1112 -141L1136 -126L1159 -110L1182 -94L1204 -78L1226 -61L1248 -44L1269 -27L1289 -10L1309 8L1328 26L1347 45L1366 64L1384 83L1401 102L1418 122L1434 141L1449 161L1464 182L1479 202L1493 223L1506 244L1519 265L1531 286"></path><path d="M644 -320L673 -312L702 -304L731 -295L759 -285L787 -276L814 -266L842 -255L869 -244L895 -232L922 -221L948 -208L973 -196L999 -183L1024 -169L1048 -155L1072 -141L1096 -127L1119 -112L1142 -97L1165 -81L1187 -65L1208 -49L1229 -32L1250 -15L1270 2L1290 20L1309 38L1327 56L1345 74L1363 93L1380 112L1396 131L1412 151L1428 170L1442 190L1457 211L1470 231L1483 252L1496 272L1508 293M679 -389L710 -381L740 -372L771 -362L801 -352L830 -342L860 -331L889 -320L918 -308L946 -296L975 -283L1002 -270L1030 -256L1057 -243L1083 -228L1110 -213L1135 -198L1161 -183L1186 -167L1210 -151L1234 -134L1258 -117L1281 -99L1303 -82L1325 -64L1347 -45L1367 -26L1388 -7L1408 12L1427 32L1446 52L1464 72L1481 93L1498 113L1515 134L1531 156L1546 177L1560 199L1574 221L1588 243L1600 266" stroke-dasharray="8 7"></path><path d="M202 471a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M246 480a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M288 494a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M327 512a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M361 534a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M391 560a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M416 588a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M435 619a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M448 651a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M230 376a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M292 389a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M351 409a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M405 435a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M454 466a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M497 502a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M531 542a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M558 585a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M576 631a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M257 282a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M337 299a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M413 324a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M484 357a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M547 397a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M602 444a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M647 496a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M681 552a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M705 611a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M284 187a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M383 208a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M476 239a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M562 280a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M640 329a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M707 386a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M762 450a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M804 518a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M833 591a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M311 93a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M428 117a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M539 154a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M641 202a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M733 261a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M812 328a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M878 404a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M928 485a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M961 571a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M473 27a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M601 69a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M719 125a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M825 193a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M917 271a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M993 358a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1051 452a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1090 551a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M798 48a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M918 124a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1022 213a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1108 311a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1174 418a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1218 531a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M996 45a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1084 115a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1162 191a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1229 272a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1283 359a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1185 52a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1271 137a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1345 227a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1405 323a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M1380 83a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" fill="#f4f4f0"></path><path d="M130 700L180 40M148 700L196 44M180 40L196 44M172 139h22M165 238h22M158 337h22M150 436h22M142 535h22" stroke-width="1.8"></path></g>
+        <g font-family="'IBM Plex Mono', monospace" font-size="13" fill="#0d3b25" fill-opacity="0.22" text-anchor="middle"><text x="140" y="708">0</text><text x="260" y="708">5</text><text x="380" y="708">10</text><text x="500" y="708">15</text><text x="620" y="708">20</text><text x="740" y="708">25</text><text x="860" y="708">30</text><text x="980" y="708">35</text><text x="1100" y="708">40</text><text x="1220" y="708">45</text><text x="1340" y="708">50</text></g>
+      </svg>
+      <div style="position: relative; width: min(900px, 90vw); margin: 0 auto;">
+      <div id="cartel-colgado" class="cartel-espera" style="transform-origin: 50% -60vh; display: flex; flex-direction: column; align-items: center; padding-top: clamp(16px, 4vh, 48px);">
+        <div style="position: relative; height: 150px; width: 73px; transform: translateX(9%);">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; bottom: 100%; width: 100%; height: 140vh;">
+            <path d="M14 0V100M26 0V100M59 0V100M74 0V100" stroke="#262626" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"></path>
+          </svg>
+          <img src="/img/gancho.png" alt="" style="display: block; height: 150px; width: 73px;">
+        </div>
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" style="display: block; width: 100%; height: 40px; margin-top: -9px;">
+          <path d="M50 0L5 100M50 0L95 100" stroke="#f47b06" stroke-width="3" fill="none" vector-effect="non-scaling-stroke"></path>
+        </svg>
+        <div style="width: 100%; box-sizing: border-box; background: #0d3b25; color: #ffffff; padding: clamp(22px, 3vw, 40px) clamp(24px, 4vw, 52px); box-shadow: 0 26px 50px rgba(13, 59, 37, 0.28);">
+          <h2 class="disp" style="margin: 0; font-size: clamp(30px, 5vw, 74px); line-height: 0.92; font-weight: 900;"><span class="h-eb" style="color: #5f7a6c;">Empresa de grúas en Ciudad Real · más de 50 años</span>Movemos lo que<br><span style="color: #f47b06;">haga falta.</span></h2>
+        </div>
+      </div>
+      </div>
+
+      <dl id="cartel-datos" style="position: relative; margin: clamp(36px, 6vh, 64px) 0 0; opacity: 0; transition: opacity .4s ease;">
+        <div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 24px clamp(32px, 6vw, 96px);">
+          <div style="text-align: center;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5f7a6c;">Años de experiencia</dt><dd class="disp" style="margin: 4px 0 0; font-size: clamp(48px, 6vw, 92px); line-height: 1; font-weight: 900;">+<span data-cuenta="50">50</span></dd></div>
+          <div style="text-align: center;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5f7a6c;">Grúa de mayor capacidad</dt><dd class="disp" style="margin: 4px 0 0; font-size: clamp(48px, 6vw, 92px); line-height: 1; font-weight: 900; color: #f47b06;"><span data-cuenta="750">750</span> t</dd></div>
+          <div style="text-align: center;"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5f7a6c;">Proyectos</dt><dd class="disp" style="margin: 4px 0 0; font-size: clamp(48px, 6vw, 92px); line-height: 1; font-weight: 900;">Nacionales</dd></div>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 120px 0;">
+    <div aria-hidden="true" class="disp ghost-w" style="position: absolute; right: -4vw; top: 40px; white-space: nowrap; font-size: 16vw; line-height: 0.8; font-weight: 900;">Servicios</div>
+    <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 64px;">
+      <h2 class="disp" style="margin: 0; max-width: 1000px; font-size: clamp(48px, 7vw, 108px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #f47b06;">Servicios de grúas</span>Todo el movimiento de cargas, <span style="color: #f47b06;">en una sola empresa.</span></h2>
+      <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0; border-top: 1px solid rgba(255, 255, 255, 0.25);">
+        <li style="padding: 28px 24px 28px 0; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/gruas-autopropulsadas"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">01</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Grúas autopropulsadas y de celosía</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Autopropulsadas de 7 a 700 t y de celosía hasta 750 t.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+        <li style="padding: 28px 24px; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/camiones-pluma"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">02</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Camiones pluma</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Camiones y tráileres pluma hasta PK 74.000.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+        <li style="padding: 28px 24px; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/trailers-y-gondolas"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">03</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Transporte especial</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Tráileres y góndolas hasta 16,25 m y 60 t.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+        <li style="padding: 28px 24px; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/plataformas-elevadoras"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">04</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Plataformas elevadoras</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Plataformas elevadoras de personal JLG.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+        <li style="padding: 28px 0 28px 24px;"><a class="hs-a" href="/gruas-torre"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">05</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Montaje de grúas torre</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Proyecto, montaje, legalización y puesta en marcha. Empresa instaladora y mantenedora inscrita (RD 836/2003).</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+      </ol>
+      <div class="hm-more"><a class="hm-btn hm-btn-w" href="/servicios"><span>Ver todos los servicios</span></a></div>
+    </div>
+  </section>
+
+  <!-- FLOTA -->
+  <section id="flota" style="position: relative; overflow: hidden; color: #0d3b25; background: #f4f4f0; padding: 112px 0;">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: end; justify-content: space-between;">
+        <div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 16px;">
+          <h2 class="disp" style="margin: 0; font-size: clamp(40px, 5vw, 80px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #5f7a6c;">Flota de grúas y maquinaria</span>Una flota para <span style="color: #f47b06;">cada maniobra.</span></h2>
+        </div>
+        <p style="margin: 0; flex: 1 1 340px; max-width: 440px; font-size: 18px; line-height: 28px; color: #3f5a4c;">De la grúa industrial de 7 t a la grúa de celosía de 750 t, con un parque cuidado y un servicio técnico rápido y eficaz.</p>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: stretch;">
+        <div role="tablist" aria-label="Tipos de maquinaria" class="flota-tabs" id="flota-tabs" data-maqs={JSON.stringify(d.maqs.map(({ nombre, href, ghost, dato, src, alt }) => ({ nombre, href, ghost, dato, src, alt })))} style="flex: 0 1 430px; min-width: 0; display: flex; flex-direction: column; border-top: 2px solid #0d3b25;">
+          {d.maqs.map((m, i_m) => (
+            <button type="button" role="tab" id={`flota-tab-${i_m}`} aria-controls="flota-panel" aria-selected={m.sel ? 'true' : 'false'} tabindex={m.sel ? 0 : -1} data-pick={i_m} style="display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; gap: 12px; padding: 20px 20px; border: 0; border-bottom: 1px solid; text-align: left; cursor: pointer;">
+              <span aria-hidden="true" class="disp flota-flecha" style="font-size: 30px; line-height: 1; font-weight: 900;">→</span>
+              <span class="disp" style="font-size: 21px; line-height: 1.05; font-weight: 800;">{m.nombre}</span>
+            </button>
+          ))}
+        </div>
+
+        <div role="tabpanel" id="flota-panel" aria-labelledby="flota-tab-0" aria-live="polite" style="flex: 1 1 560px; min-width: 0; position: relative; height: clamp(340px, 38vw, 540px); container-type: inline-size;">
+          <div aria-hidden="true" data-flota="ghost" class="disp ghost-g" style={`position: absolute; left: 0; top: 0; white-space: nowrap; font-size: ${d.maq.ghostFs}; line-height: 0.85; font-weight: 900;`}>{d.maq.ghost}</div>
+          <div aria-hidden="true" style="position: absolute; left: 6%; right: 6%; bottom: 58px; height: 24px; border-radius: 50%; background: radial-gradient(closest-side, rgba(13, 59, 37, 0.22), transparent);"></div>
+          <img data-flota="img" class="maq-a" src={d.maq.src} alt={d.maq.alt} style="position: absolute; left: 0; bottom: 64px; width: 100%; height: calc(100% - 96px); object-fit: contain; object-position: center bottom; mix-blend-mode: multiply;">
+          <div style="position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; border-top: 2px solid #0d3b25; padding-top: 12px;">
+            <span data-flota="dato" class="disp" style="font-size: clamp(22px, 2.2vw, 32px); line-height: 1; font-weight: 900;">{d.maq.dato}</span>
+            <a data-flota="enlace" href={d.maq.href} class="disp hm-ver">Ver {d.maq.nombre} →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARQUÍMEDES · LA PALANCA -->
+  <section id="palanca" style="color: #0d3b25; background: #f4f4f0; padding: 16px 0 40px;">
+    <div class="wrap">
+    <div class="sesgo" style="position: relative; overflow: hidden; background: #ffffff; border: 1px solid rgba(13, 59, 37, 0.16); padding: clamp(40px, 6vw, 88px) clamp(40px, 6vw, 96px); transform: skewX(-8deg);">
+    <div aria-hidden="true" class="disp ghost-g sesgo-in palanca-ghost" style="position: absolute; left: 2vw; top: 28px; white-space: nowrap; font-size: 10.5vw; line-height: 0.8; font-weight: 900; transform: skewX(8deg);">Punto de apoyo</div>
+    <div class="sesgo-in" style="position: relative; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: center; transform: skewX(8deg);">
+      <div style="flex: 1 1 420px; max-width: 520px; display: flex; flex-direction: column; gap: 22px;">
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">La ley de la palanca</p>
+        <p class="disp" style="margin: 0; font-size: clamp(40px, 4.4vw, 70px); line-height: 0.92; font-weight: 900;">«Dadme un <span style="color: #f47b06;">punto de apoyo</span> y moveré el mundo.»</p>
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Arquímedes de Siracusa · siglo III a. C.</p>
+        <p style="margin: 0; font-size: 18px; line-height: 28px; color: #3f5a4c;">Una grúa es una palanca: la carga, por su distancia al eje, se compensa con el contrapeso. Es la misma cuenta que hacemos antes de cada maniobra.</p>
+      </div>
+      <div style="flex: 1.5 1 560px; min-width: 0;">
+        <img src="/img/arquimedes.webp" alt="Ilustración de Arquímedes moviendo el mundo con una palanca verde apoyada en una roca" style="display: block; width: 100%; height: auto;">
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- SEGURIDAD Y EQUIPO HUMANO -->
+  <section id="seguridad" style="position: relative; overflow: hidden; color: #0d3b25; background: #f4f4f0; padding: 120px 0;">
+    <div aria-hidden="true" class="disp ghost-g" style="position: absolute; right: -2vw; bottom: -2vw; white-space: nowrap; font-size: 15vw; line-height: 0.8; font-weight: 900;">Seguridad</div>
+    <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center;">
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center;">
+        <img class="casco" src="/img/casco.webp" alt="Casco de seguridad naranja con el logotipo de Cambronero Grúas" style="display: block; width: 100%; max-width: 560px; height: auto; filter: drop-shadow(0 24px 30px rgba(13, 59, 37, 0.16));">
+      </div>
+      <div style="flex: 1.1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px;">
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Seguridad y equipo humano</p>
+        <h2 class="disp" style="margin: 0; font-size: clamp(40px, 4.6vw, 74px); line-height: 0.9; font-weight: 900;">Personas cualificadas. <span style="color: #f47b06;">Maniobras seguras.</span></h2>
+        <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;">Detrás de cada izado hay un equipo de profesionales cualificados que se forma de manera continua. La prevención de riesgos laborales está en el centro de cada trabajo, con un objetivo claro: 0 accidentes.</p>
+        <ul style="list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 32px; border-top: 2px solid #0d3b25;">
+          <li style="display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 4px 12px; padding: 20px 0; border-bottom: 1px solid rgba(13, 59, 37, 0.18);"><span aria-hidden="true" class="disp" style="grid-row: span 2; font-size: 22px; font-weight: 900; color: #f47b06;">→</span><span class="disp" style="font-size: 22px; line-height: 1.05; font-weight: 900;">Profesionales cualificados</span><span style="font-size: 15px; line-height: 22px; color: #3f5a4c;">Un equipo con experiencia en elevación y transporte.</span></li>
+          <li style="display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 4px 12px; padding: 20px 0; border-bottom: 1px solid rgba(13, 59, 37, 0.18);"><span aria-hidden="true" class="disp" style="grid-row: span 2; font-size: 22px; font-weight: 900; color: #f47b06;">→</span><span class="disp" style="font-size: 22px; line-height: 1.05; font-weight: 900;">Formación continua</span><span style="font-size: 15px; line-height: 22px; color: #3f5a4c;">Formación específica y siempre al día.</span></li>
+          <li style="display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 4px 12px; padding: 20px 0; border-bottom: 1px solid rgba(13, 59, 37, 0.18);"><span aria-hidden="true" class="disp" style="grid-row: span 2; font-size: 22px; font-weight: 900; color: #f47b06;">→</span><span class="disp" style="font-size: 22px; line-height: 1.05; font-weight: 900;">Prevención de riesgos</span><span style="font-size: 15px; line-height: 22px; color: #3f5a4c;">Cada maniobra se estudia antes de ejecutarla.</span></li>
+          <li style="display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 4px 12px; padding: 20px 0; border-bottom: 1px solid rgba(13, 59, 37, 0.18);"><span aria-hidden="true" class="disp" style="grid-row: span 2; font-size: 22px; font-weight: 900; color: #f47b06;">→</span><span class="disp" style="font-size: 22px; line-height: 1.05; font-weight: 900;">Objetivo 0 accidentes</span><span style="font-size: 15px; line-height: 22px; color: #3f5a4c;">Nuestro compromiso en cada obra.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGENIERÍA -->
+  <section id="ingenieria" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 120px 0;">
+    <div aria-hidden="true" class="disp ghost-w" style="position: absolute; right: -2vw; top: 40px; white-space: nowrap; font-size: 15vw; line-height: 0.8; font-weight: 900;">Ingeniería</div>
+    <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 64px;">
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 72px; align-items: end; justify-content: space-between;">
+        <div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 18px;">
+          <h2 class="disp" style="margin: 0; font-size: clamp(40px, 5vw, 82px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #f47b06;">Ingeniería de izados</span>Cada izado, <span style="color: #f47b06;">planificado en 3D</span> antes de llegar a obra.</h2>
+        </div>
+        <div style="flex: 1 1 340px; max-width: 460px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start;"><p style="margin: 0; font-size: 18px; line-height: 28px; color: #c9d6cf;">Los métodos tradicionales para calcular capacidades, presiones sobre el terreno, alturas e interferencias son aproximados. Por eso diseñamos cada maniobra con un avanzado software 3D: más rápido, más preciso y más seguro.</p><a class="hm-btn hm-btn-o" href="/proyectos"><span>Ingeniería de proyectos →</span></a></div>
+      </div>
+
+      <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 40px; border-top: 1px solid rgba(255, 255, 255, 0.25);">
+        {d.software.map((p, i_p) => (<Fragment>
+          <li style="display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.25);">
+            <span class="disp" style="font-size: 24px; font-weight: 900; color: #f47b06;">{p.n}</span>
+            <span style="font-size: 17px; line-height: 25px; color: #ffffff;">{p.t}</span>
+          </li>
+        </Fragment>))}
+      </ol>
+
+      <div style="display: flex; flex-direction: column; gap: 24px;">
+        <h3 class="disp" style="margin: 0; font-size: clamp(28px, 2.8vw, 44px); line-height: 1; font-weight: 900;">Lo que <span style="color: #f47b06;">consigues</span></h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px 32px; padding: 0 12px;">
+          {d.resultados.map((r, i_r) => (<Fragment>
+            <div class="sesgo" style="background: #ffffff; color: #0d3b25; transform: skewX(-8deg);">
+              <div class="sesgo-in" style="transform: skewX(8deg); padding: 28px 30px 30px; display: flex; flex-direction: column; gap: 6px;">
+                <span aria-hidden="true" style="display: block; width: 48px; height: 48px; color: #f47b06; margin-bottom: 6px;">
+                  {r.i1 && (<Fragment><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2.5M9 2h6M12 2v3"></path></svg></Fragment>)}
+                  {r.i2 && (<Fragment><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z"></path><path d="m8.5 12 2.5 2.5 4.5-5"></path></svg></Fragment>)}
+                  {r.i3 && (<Fragment><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.3c.6-.2 1.3-.3 2-.3 2.8 0 4.5 2 4.5 5"></path></svg></Fragment>)}
+                </span>
+                <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">{r.k}</span>
+                <h4 class="disp" style="margin: 0; font-size: 26px; line-height: 1; font-weight: 900;">{r.t}</h4>
+                <p style="margin: 4px 0 0; font-size: 15px; line-height: 22px; color: #3f5a4c;">{r.d}</p>
+              </div>
+            </div>
+          </Fragment>))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTES -->
+  <section id="clientes" style="color: #0d3b25; background: #ffffff; padding: 120px 0;">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 56px;">
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 72px; align-items: end; justify-content: space-between;">
+        <div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 18px;">
+          <h2 class="disp" style="margin: 0; font-size: clamp(40px, 5vw, 80px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #5f7a6c;">Clientes · empresas que confían en nuestras grúas</span>Confían en <span style="color: #f47b06;">nuestro trabajo.</span></h2>
+        </div>
+        <div style="flex: 1 1 340px; max-width: 440px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start;"><p style="margin: 0; font-size: 18px; line-height: 28px; color: #3f5a4c;">Estamos presentes en las principales obras de ingeniería civil y refinerías realizadas en España.</p><a class="hm-btn hm-btn-g" href="/clientes"><span>Ver clientes por sector →</span></a></div>
+      </div>
+      <ul class="sectores" style="list-style: none; margin: 0; padding: 0 14px 24px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px;">
+        {d.sectores.map((x, i_x) => (<Fragment>
+          <li class="sector"><a class="sec-a" href={`/clientes#${x.id}`} aria-label={`Clientes del sector ${x.t}`}>
+            <div class="sesgo" style="height: 100%; overflow: hidden; background: #ffffff; box-shadow: 0 14px 32px rgba(13, 59, 37, 0.14), 0 2px 6px rgba(13, 59, 37, 0.06); transform: skewX(-8deg);">
+              <div class="sesgo-in" style="height: 100%; display: flex; flex-direction: column; margin: 0 -18%; transform: skewX(8deg);">
+                <div style="height: clamp(220px, 21vw, 300px); overflow: hidden; border-bottom: 2px solid #0d3b25;">
+                  <img class="sector-img" src={x.src} alt={x.alt} style="display: block; width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div style="padding: 18px 22% 24px; display: flex; flex-direction: column; gap: 6px;">
+                  <span class="disp" style="font-size: 16px; font-weight: 900; color: #f47b06;">{x.n}</span>
+                  <span class="disp" style="font-size: clamp(19px, 1.5vw, 24px); line-height: 1; font-weight: 900;">{x.t}</span>
+                </div>
+              </div>
+            </div>
+          </a></li>
+        </Fragment>))}
+      </ul>
+    </div>
+    <div style="margin-top: 72px;">
+    <div class="marquee" style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);">
+      <ul class="marquee-track" style="list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 64px; width: max-content;">
+        {d.clientes.map((c, i_c) => (<Fragment>
+          <li style="flex: none; height: 52px; display: flex; align-items: center;"><img src={c.src} alt={c.nombre} style={`display: block; height: ${c.h}px; width: auto; max-width: 180px; object-fit: contain; opacity: 0.72;`}></li>
+        </Fragment>))}
+        {d.clientes.map((c, i_c) => (<Fragment>
+          <li class="marquee-dup" aria-hidden="true" style="flex: none; height: 52px; display: flex; align-items: center;"><img src={c.src} alt="" style={`display: block; height: ${c.h}px; width: auto; max-width: 180px; object-fit: contain; opacity: 0.72;`}></li>
+        </Fragment>))}
+      </ul>
+    </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; min-height: calc(100vh - 88px); box-sizing: border-box; padding: clamp(28px, 5vh, 72px) 0; display: flex; align-items: center; scroll-margin-top: 88px;">
+    <div aria-hidden="true" class="disp ghost-w" style="position: absolute; left: -2vw; bottom: -2.5vw; white-space: nowrap; font-size: 15vw; line-height: 0.8; font-weight: 900;">Contacto</div>
+    <div class="wrap" style="position: relative; width: calc(100% - 2 * clamp(20px, 4.5vw, 64px)); display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center;">
+      <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: clamp(12px, 2.2vh, 24px);">
+        <h2 class="disp" style="margin: 0; font-size: clamp(38px, min(4.6vw, 8.5vh), 78px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #f47b06;">Pide presupuesto de grúa</span>Cuéntanos <span style="color: #f47b06;">tu maniobra.</span></h2>
+        <p style="margin: 0; max-width: 440px; font-size: 18px; line-height: 28px; color: #c9d6cf;">Te respondemos con la mayor brevedad posible. Trabajamos desde Ciudad Real en proyectos por toda España.</p>
+        <div style="display: flex; flex-direction: column; gap: 2px; padding-top: clamp(12px, 2vh, 22px); ">
+          <span class="disp" style="align-self: flex-start; margin-bottom: 8px; padding: 4px 12px; background: #f47b06; color: #0d3b25; font-size: 14px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Llámanos</span></span>
+          <a href="tel:+34926252208" class="disp" style="font-size: clamp(30px, min(3.2vw, 5.6vh), 50px); line-height: 1.02; font-weight: 900; text-decoration: none;">926 252 208</a>
+          <a href="tel:+34926252212" class="disp" style="font-size: clamp(30px, min(3.2vw, 5.6vh), 50px); line-height: 1.02; font-weight: 900; text-decoration: none;">926 252 212</a>
+          <a href="mailto:trafico@gruascambronero.com" style="margin-top: 8px; font-size: 17px; color: #c9d6cf; text-underline-offset: 4px;">trafico@gruascambronero.com</a>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px 32px; padding-top: clamp(12px, 2vh, 22px); ">
+          <div><p class="disp" style="margin: 0 0 6px; font-size: 20px; font-weight: 900; color: #f47b06;">Ciudad Real</p><p style="margin: 0; font-size: 16px; line-height: 24px; color: #c9d6cf;">Pol. Ind. Ctra. de Carrión, 45<br>13005 Ciudad Real</p></div>
+          <div><p class="disp" style="margin: 0 0 6px; font-size: 20px; font-weight: 900; color: #f47b06;">Toda España</p><p style="margin: 0; font-size: 16px; line-height: 24px; color: #c9d6cf;">Proyectos nacionales: llevamos nuestra flota allí donde esté la obra.</p></div>
+        </div>
+      </div>
+
+      <div style="flex: 1.1 1 480px; min-width: 0; padding: 0 16px;">
+        <div class="sesgo" style="background: #ffffff; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25); transform: skewX(-8deg);">
+          <form name="presupuesto" method="POST" action="/gracias" data-netlify="true" netlify-honeypot="web" class="sesgo-in light" style="transform: skewX(8deg); color: #0d3b25; padding: clamp(24px, 4vh, 48px) clamp(32px, 5vw, 64px); display: flex; flex-direction: column; gap: clamp(14px, 2.4vh, 22px);"><input type="hidden" name="form-name" value="presupuesto"><input type="hidden" name="servicio" value=""><p hidden><label>No rellenar: <input name="web"></label></p>
+            <h3 class="disp" style="margin: 0; font-size: clamp(28px, 2.6vw, 38px); line-height: 1; font-weight: 900;">Solicitar <span style="color: #f47b06;">presupuesto</span></h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: clamp(14px, 2.4vh, 22px) 28px;">
+              <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Nombre<input type="text" name="nombre" required autocomplete="name" style="height: 44px; padding: 0 2px; border: 0; border-bottom: 2px solid rgba(13, 59, 37, 0.25); border-radius: 0; background: transparent; font: inherit; font-size: 17px; font-weight: 400; color: #0d3b25; outline-offset: 4px;"></label>
+              <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Empresa<input type="text" name="empresa" autocomplete="organization" style="height: 44px; padding: 0 2px; border: 0; border-bottom: 2px solid rgba(13, 59, 37, 0.25); border-radius: 0; background: transparent; font: inherit; font-size: 17px; font-weight: 400; color: #0d3b25; outline-offset: 4px;"></label>
+              <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Email<input type="email" name="email" required autocomplete="email" style="height: 44px; padding: 0 2px; border: 0; border-bottom: 2px solid rgba(13, 59, 37, 0.25); border-radius: 0; background: transparent; font: inherit; font-size: 17px; font-weight: 400; color: #0d3b25; outline-offset: 4px;"></label>
+              <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Teléfono<input type="tel" name="telefono" autocomplete="tel" style="height: 44px; padding: 0 2px; border: 0; border-bottom: 2px solid rgba(13, 59, 37, 0.25); border-radius: 0; background: transparent; font: inherit; font-size: 17px; font-weight: 400; color: #0d3b25; outline-offset: 4px;"></label>
+            </div>
+            <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Cuéntanos la maniobra<textarea name="mensaje" rows="2" placeholder="Carga, peso aproximado, altura, ubicación y fecha" style="height: 44px; padding: 0 2px; border: 0; border-bottom: 2px solid rgba(13, 59, 37, 0.25); border-radius: 0; background: transparent; font: inherit; font-size: 17px; font-weight: 400; color: #0d3b25; outline-offset: 4px; height: auto; padding: 10px 2px; resize: vertical; letter-spacing: 0; text-transform: none;"></textarea></label>
+            <div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; margin-top: 6px;">
+              <label style="flex: 1 1 220px; display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 20px; color: #3f5a4c;"><input type="checkbox" name="privacidad" required style="width: 18px; height: 18px; margin: 1px 0 0; accent-color: #0d3b25;"><span>He leído y acepto la <a href="/politica-de-privacidad" target="_blank" style="color: #0d3b25;">política de privacidad</a>.</span></label>
+              <button type="submit" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 32px; background: #f47b06; color: #0d3b25; font-size: 18px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Enviar solicitud →</span></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
 </Base>
+
+<style is:global>
+  .flota-tabs [role='tab'] { background: transparent; color: #0d3b25; border-bottom-color: rgba(13, 59, 37, 0.18); }
+  .flota-tabs [role='tab'] .flota-flecha { color: rgba(13, 59, 37, 0.35); }
+  .flota-tabs [role='tab'][aria-selected='true'] { background: #0d3b25; color: #ffffff; border-bottom-color: #0d3b25; }
+  .flota-tabs [role='tab'][aria-selected='true'] .flota-flecha { color: #f47b06; }
+</style>
+
+<script>
+  import '../scripts/portada';
+</script>
+

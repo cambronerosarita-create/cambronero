@@ -1,0 +1,569 @@
+{
+ "servicios": [
+  {
+   "titulo": "Movimiento de cargas",
+   "texto": "Alquiler de grúas autopropulsadas, de celosía sobre cadenas y camiones con grúa hidráulica, para trabajos de pequeña y gran envergadura.",
+   "dibujo": "Alzado de una grúa móvil izando una carga, con su radio de trabajo",
+   "datos": [
+    {
+     "k": "AUTOPROPULSADAS",
+     "v": "De 7 a 700 t"
+    },
+    {
+     "k": "CELOSÍA",
+     "v": "400 y 750 t"
+    },
+    {
+     "k": "CAMIONES PLUMA",
+     "v": "Hasta PK 74.000"
+    }
+   ],
+   "n": "01",
+   "sel": true,
+   "notSel": false,
+   "pick": {
+    "__fn": {
+     "sel": 0
+    }
+   }
+  },
+  {
+   "titulo": "Transportes",
+   "texto": "Tráileres y góndolas, también extensibles, para transporte especial de maquinaria y cargas pesadas.",
+   "dibujo": "Alzado de un tráiler góndola transportando maquinaria",
+   "datos": [
+    {
+     "k": "TRÁILERES",
+     "v": "Hasta 16,25 m · 60 t"
+    },
+    {
+     "k": "GÓNDOLAS",
+     "v": "Hasta 13,3 m · 50 t"
+    },
+    {
+     "k": "EXTENSIBLES",
+     "v": "Tráiler y góndola"
+    }
+   ],
+   "n": "02",
+   "sel": false,
+   "notSel": true,
+   "pick": {
+    "__fn": {
+     "sel": 1
+    }
+   }
+  },
+  {
+   "titulo": "Plataformas elevadoras",
+   "texto": "Plataformas elevadoras de personal JLG para trabajar en altura con seguridad.",
+   "dibujo": "Alzado de una plataforma elevadora articulada con su cesta",
+   "datos": [
+    {
+     "k": "ARTICULADAS",
+     "v": "JLG 450AJ · 510AJ"
+    },
+    {
+     "k": "TELESCÓPICA",
+     "v": "JLG 660SJ"
+    }
+   ],
+   "n": "03",
+   "sel": false,
+   "notSel": true,
+   "pick": {
+    "__fn": {
+     "sel": 2
+    }
+   }
+  },
+  {
+   "titulo": "Montaje de prefabricados",
+   "texto": "Izado y colocación de prefabricados de hormigón en obra, con la maniobra estudiada de antemano.",
+   "dibujo": "Viga prefabricada suspendida de eslingas sobre dos pilares",
+   "datos": [
+    {
+     "k": "ELEMENTOS",
+     "v": "Prefabricados de hormigón"
+    },
+    {
+     "k": "MANIOBRA",
+     "v": "Diseñada en 3D"
+    }
+   ],
+   "n": "04",
+   "sel": false,
+   "notSel": true,
+   "pick": {
+    "__fn": {
+     "sel": 3
+    }
+   }
+  },
+  {
+   "titulo": "Ingeniería de montajes",
+   "texto": "Estudio y diseño de cada maniobra en 3D antes de entrar en obra: capacidades, presiones sobre el terreno, alturas e interferencias.",
+   "dibujo": "Planta de una grúa con estabilizadores, área de trabajo e interferencia",
+   "datos": [
+    {
+     "k": "HERRAMIENTA",
+     "v": "Software 3D"
+    },
+    {
+     "k": "RESULTADO",
+     "v": "Menos plazo y más seguridad"
+    }
+   ],
+   "n": "05",
+   "sel": false,
+   "notSel": true,
+   "pick": {
+    "__fn": {
+     "sel": 4
+    }
+   }
+  },
+  {
+   "titulo": "Formación específica",
+   "texto": "Formación continua y prevención de riesgos laborales, con el objetivo de 0 accidentes.",
+   "dibujo": "Casco de seguridad junto a una lista de comprobación",
+   "datos": [
+    {
+     "k": "PREVENCIÓN",
+     "v": "Objetivo 0 accidentes"
+    },
+    {
+     "k": "FORMACIÓN",
+     "v": "Continua"
+    }
+   ],
+   "n": "06",
+   "sel": false,
+   "notSel": true,
+   "pick": {
+    "__fn": {
+     "sel": 5
+    }
+   }
+  }
+ ],
+ "actual": {
+  "titulo": "Movimiento de cargas",
+  "texto": "Alquiler de grúas autopropulsadas, de celosía sobre cadenas y camiones con grúa hidráulica, para trabajos de pequeña y gran envergadura.",
+  "dibujo": "Alzado de una grúa móvil izando una carga, con su radio de trabajo",
+  "datos": [
+   {
+    "k": "AUTOPROPULSADAS",
+    "v": "De 7 a 700 t"
+   },
+   {
+    "k": "CELOSÍA",
+    "v": "400 y 750 t"
+   },
+   {
+    "k": "CAMIONES PLUMA",
+    "v": "Hasta PK 74.000"
+   }
+  ],
+  "n": "01"
+ },
+ "d1": true,
+ "d2": false,
+ "d3": false,
+ "d4": false,
+ "d5": false,
+ "d6": false,
+ "apuestas": [
+  {
+   "t": "La prestación de servicio",
+   "n": "01"
+  },
+  {
+   "t": "El estudio de las maniobras con diseño",
+   "n": "02"
+  },
+  {
+   "t": "La prevención de riesgos laborales con el objetivo de 0 accidentes",
+   "n": "03"
+  },
+  {
+   "t": "La formación continua",
+   "n": "04"
+  }
+ ],
+ "pedir": {
+  "proyecto": {
+   "__fn": {
+    "formOpen": true,
+    "formServicio": "Ingeniería de montajes: estudio de una maniobra",
+    "menu": false
+   }
+  }
+ },
+ "clientes": [
+  {
+   "nombre": "Lafarge",
+   "src": "/img/cliente-lafarge.png",
+   "h": 26
+  },
+  {
+   "nombre": "Cemex",
+   "src": "/img/cliente-cemex.png",
+   "h": 24
+  },
+  {
+   "nombre": "Holcim",
+   "src": "/img/cliente-holcim.png",
+   "h": 29
+  },
+  {
+   "nombre": "Coperfil Group",
+   "src": "/img/cliente-coperfil.png",
+   "h": 24
+  },
+  {
+   "nombre": "Foster Wheeler",
+   "src": "/img/cliente-foster-wheeler.png",
+   "h": 20
+  },
+  {
+   "nombre": "Fluor",
+   "src": "/img/cliente-fluor.png",
+   "h": 22
+  },
+  {
+   "nombre": "Técnicas Reunidas",
+   "src": "/img/cliente-tecnicas-reunidas.png",
+   "h": 32
+  },
+  {
+   "nombre": "Iberinco",
+   "src": "/img/cliente-iberinco.png",
+   "h": 23
+  },
+  {
+   "nombre": "FCC",
+   "src": "/img/cliente-fcc.png",
+   "h": 37
+  },
+  {
+   "nombre": "OHL",
+   "src": "/img/cliente-ohl.png",
+   "h": 26
+  },
+  {
+   "nombre": "Acciona",
+   "src": "/img/cliente-acciona.png",
+   "h": 28
+  },
+  {
+   "nombre": "Dragados",
+   "src": "/img/cliente-dragados.png",
+   "h": 24
+  },
+  {
+   "nombre": "ACS",
+   "src": "/img/cliente-acs.png",
+   "h": 30
+  },
+  {
+   "nombre": "Ferrovial",
+   "src": "/img/cliente-ferrovial.png",
+   "h": 22
+  },
+  {
+   "nombre": "Necso",
+   "src": "/img/cliente-necso.png",
+   "h": 34
+  },
+  {
+   "nombre": "Cobra",
+   "src": "/img/cliente-cobra.png",
+   "h": 33
+  },
+  {
+   "nombre": "Grupo Isolux Corsán",
+   "src": "/img/cliente-isolux-corsan.png",
+   "h": 20
+  },
+  {
+   "nombre": "Unión Fenosa",
+   "src": "/img/cliente-union-fenosa.png",
+   "h": 20
+  },
+  {
+   "nombre": "Enel Unión Fenosa Renovables",
+   "src": "/img/cliente-enel-renovables.png",
+   "h": 20
+  },
+  {
+   "nombre": "Repsol YPF",
+   "src": "/img/cliente-repsol.png",
+   "h": 25
+  },
+  {
+   "nombre": "Elecnor",
+   "src": "/img/cliente-elecnor.png",
+   "h": 24
+  },
+  {
+   "nombre": "Iberdrola",
+   "src": "/img/cliente-iberdrola.png",
+   "h": 29
+  },
+  {
+   "nombre": "BP",
+   "src": "/img/cliente-bp.png",
+   "h": 45
+  },
+  {
+   "nombre": "Gas Natural",
+   "src": "/img/cliente-gas-natural.png",
+   "h": 28
+  },
+  {
+   "nombre": "Red Eléctrica de España",
+   "src": "/img/cliente-ree.png",
+   "h": 25
+  },
+  {
+   "nombre": "Gamesa",
+   "src": "/img/cliente-gamesa.png",
+   "h": 26
+  }
+ ],
+ "maq": {
+  "nombre": "Grúas autopropulsadas",
+  "ghost": "Autopropulsadas",
+  "total": 16,
+  "dato": "De 7 a 700 t",
+  "src": "/img/grua-autopropulsada.webp",
+  "alt": "Ilustración de una grúa autopropulsada de Cambronero Grúas con la pluma recogida",
+  "ghostFs": "min(150px, calc(100cqw / 10.20))"
+ },
+ "maqCls": "maq-a",
+ "maqs": [
+  {
+   "nombre": "Grúas autopropulsadas",
+   "ghost": "Autopropulsadas",
+   "total": 16,
+   "dato": "De 7 a 700 t",
+   "src": "/img/grua-autopropulsada.webp",
+   "alt": "Ilustración de una grúa autopropulsada de Cambronero Grúas con la pluma recogida",
+   "sel": true,
+   "notSel": false,
+   "pick": {
+    "__fn": {
+     "fi": 0,
+     "fk": 1
+    }
+   }
+  },
+  {
+   "nombre": "Grúas de celosía",
+   "ghost": "Celosía",
+   "total": 2,
+   "dato": "400 y 750 t · sobre cadenas",
+   "src": "/img/grua-celosia.webp",
+   "alt": "Ilustración de una grúa de celosía sobre cadenas de Cambronero Grúas",
+   "sel": false,
+   "notSel": true,
+   "pick": {
+    "__fn": {
+     "fi": 1,
+     "fk": 1
+    }
+   }
+  },
+  {
+   "nombre": "Camiones pluma",
+   "ghost": "Camiones pluma",
+   "total": 8,
+   "dato": "Hasta PK 74.000",
+   "src": "/img/camion-pluma.webp",
+   "alt": "Ilustración de un camión pluma de Cambronero Grúas con los estabilizadores desplegados",
+   "sel": false,
+   "notSel": true,
+   "pick": {
+    "__fn": {
+     "fi": 2,
+     "fk": 1
+    }
+   }
+  },
+  {
+   "nombre": "Tráileres y góndolas",
+   "ghost": "Transporte",
+   "total": 7,
+   "dato": "Hasta 16,25 m y 60 t",
+   "src": "/img/cabeza-tractora.webp",
+   "alt": "Ilustración de una cabeza tractora de Cambronero Grúas",
+   "sel": false,
+   "notSel": true,
+   "pick": {
+    "__fn": {
+     "fi": 3,
+     "fk": 1
+    }
+   }
+  },
+  {
+   "nombre": "Plataformas elevadoras",
+   "ghost": "Plataformas",
+   "total": 3,
+   "dato": "JLG 450AJ · 510AJ · 660SJ",
+   "src": "/img/plataforma-elevadora.webp",
+   "alt": "Ilustración de una plataforma elevadora articulada de Cambronero Grúas",
+   "sel": false,
+   "notSel": true,
+   "pick": {
+    "__fn": {
+     "fi": 4,
+     "fk": 1
+    }
+   }
+  }
+ ],
+ "palFx": 300,
+ "palTri": "M300 312L266 380H334Z",
+ "palFlecha": "M740 282.4V353M730 337L740 353L750 337",
+ "palGrosor": 2.2818181818181817,
+ "palCotas": "M150 416H300M150 410V422M300 410V422 M300 434H740M300 428V440M740 428V440",
+ "palD1x": 225,
+ "palD2x": 520,
+ "palFy": 272,
+ "palFuerza": "34 % del peso",
+ "palVentaja": "×2,9",
+ "palMover": {
+  "__fn": {
+   "palFx": 0
+  }
+ },
+ "heroGhostX": 2,
+ "cartelCls": "cartel-espera",
+ "statsOp": 0,
+ "anios": 0,
+ "tons": "0 t",
+ "categorias": [
+  {
+   "nombre": "Grúas autopropulsadas",
+   "total": 16
+  },
+  {
+   "nombre": "Grúas de celosía",
+   "total": 2
+  },
+  {
+   "nombre": "Camiones pluma",
+   "total": 8
+  },
+  {
+   "nombre": "Tráileres y góndolas",
+   "total": 7
+  },
+  {
+   "nombre": "Plataformas elevadoras",
+   "total": 3
+  }
+ ],
+ "software": [
+  {
+   "t": "Construir en 3D el lugar de trabajo y las cargas.",
+   "n": "01"
+  },
+  {
+   "t": "Diseñar la configuración de izado y los útiles: ganchos, grilletes y eslingas.",
+   "n": "02"
+  },
+  {
+   "t": "Calcular longitudes, alturas y ángulos de las eslingas.",
+   "n": "03"
+  },
+  {
+   "t": "Simular el izado mientras se supervisa la capacidad de la grúa.",
+   "n": "04"
+  },
+  {
+   "t": "Elegir automáticamente la grúa óptima de toda nuestra flota.",
+   "n": "05"
+  },
+  {
+   "t": "Planificar maniobras con varias grúas y equipos a la vez.",
+   "n": "06"
+  }
+ ],
+ "resultados": [
+  {
+   "i1": true,
+   "k": "PLAZO · COSTE",
+   "t": "Menos plazo y menos coste",
+   "d": "Reducción de los plazos de ejecución y de los costes de la obra."
+  },
+  {
+   "i2": true,
+   "k": "SEGURIDAD",
+   "t": "Más seguridad",
+   "d": "Un planning más fiable, con menos contingencias imprevistas."
+  },
+  {
+   "i3": true,
+   "k": "COORDINACIÓN",
+   "t": "Todos saben qué hacer",
+   "d": "Cada participante conoce los pasos y los puntos críticos de la maniobra."
+  }
+ ],
+ "compromisos": [
+  {
+   "t": "Servicio",
+   "d": "La mejora continua del servicio al cliente guía cada trabajo.",
+   "n": "01"
+  },
+  {
+   "t": "Estudio de maniobras",
+   "d": "Diseñamos cada maniobra antes de ejecutarla.",
+   "n": "02"
+  },
+  {
+   "t": "Objetivo 0 accidentes",
+   "d": "Prevención de riesgos laborales en cada izado.",
+   "n": "03"
+  },
+  {
+   "t": "Formación continua",
+   "d": "Profesionales cualificados y al día.",
+   "n": "04"
+  }
+ ],
+ "sectores": [
+  {
+   "t": "Cementeras",
+   "src": "/img/sector-cementeras.webp",
+   "alt": "Dibujo de una planta cementera rodeada de campos",
+   "n": "01"
+  },
+  {
+   "t": "Ingenierías",
+   "src": "/img/sector-ingenierias.webp",
+   "alt": "Dibujo de una estructura industrial con tuberías y chimenea",
+   "n": "02"
+  },
+  {
+   "t": "Construcción y obra civil",
+   "src": "/img/sector-obra-civil.webp",
+   "alt": "Dibujo de un puente sobre una autovía",
+   "n": "03"
+  },
+  {
+   "t": "Energías renovables",
+   "src": "/img/sector-renovables.webp",
+   "alt": "Dibujo de aerogeneradores y placas solares",
+   "n": "04"
+  },
+  {
+   "t": "Industria eléctrica, petrolífera y química",
+   "src": "/img/sector-industria.webp",
+   "alt": "Dibujo de una refinería con tanques de almacenamiento",
+   "n": "05"
+  }
+ ]
+}

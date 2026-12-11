@@ -1,0 +1,113 @@
+---
+// Página generada a partir del diseño «TrabajoDetalle». Los datos (listas, textos repetidos)
+// están en src/data/diseno/TrabajoDetalle.json.
+import Base from '../../layouts/Base.astro';
+import '../../styles/paginas/trabajos-realizados-trabajo-de-ejemplo.css';
+import d from '../../data/diseno/TrabajoDetalle.json';
+---
+<Base titulo={"Lorem ipsum dolor sit amet en Lorem ipsum | Grúas Cambronero"} descripcion={"Lorem ipsum: descripción provisional del trabajo, con el servicio, la máquina utilizada, el lugar y el resultado."}>
+  <!-- CABECERA DEL TRABAJO -->
+  <section class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 88px;">
+    <div class="wrap tjh">
+      <div class="tjh-tx">
+        <nav aria-label="Ruta" style="font-size: 13px; color: #5f7a6c;"><a href="/" style="color: inherit;">Inicio</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <a href="/trabajos-realizados" style="color: inherit;">Trabajos realizados</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <span aria-current="page">Lorem ipsum dolor sit amet</span></nav>
+        <div class="tags"><span class="sesgo tag tag-o"><span>Grúas autopropulsadas</span></span><span class="sesgo tag"><span>Industria</span></span></div>
+        <h1 class="disp" style="margin: 0; font-size: clamp(40px, 4.6vw, 76px); line-height: 0.9; font-weight: 900;">Lorem ipsum dolor <span style="color: #f47b06;">sit amet consectetur.</span></h1>
+        <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin-top: 6px;">
+          <button type="button" data-presupuesto="" class="disp srv-pedir"><span>Pedir presupuesto</span></button>
+          <a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a>
+        </div>
+      </div>
+      <div class="dst-vis tjh-vis">
+        <div class="dst-panel" aria-hidden="true" style="background: #e2e7e2;"></div>
+        <figure class="sesgo dst-fig"><img src="/img/trabajo-1.webp" alt="Lorem ipsum: foto principal del trabajo (imagen provisional)"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FICHA -->
+  <section id="ficha" aria-label="Ficha del trabajo" style="background: #0d3b25; color: #ffffff; padding: 40px 0;">
+    <div class="wrap">
+      <dl class="tjf">
+        <div class="sesgo tjf-c"><div class="tjf-ci"><dt>Cliente</dt><dd class="disp">Lorem ipsum</dd></div></div>
+        <div class="sesgo tjf-c"><div class="tjf-ci"><dt>Ubicación</dt><dd class="disp">Lorem ipsum</dd></div></div>
+        <div class="sesgo tjf-c"><div class="tjf-ci"><dt>Año</dt><dd class="disp">20XX</dd></div></div>
+        <div class="sesgo tjf-c"><div class="tjf-ci"><dt>Servicio</dt><dd class="disp">Lorem ipsum</dd></div></div>
+        <div class="sesgo tjf-c"><div class="tjf-ci"><dt>Equipo</dt><dd class="disp">Lorem ipsum</dd></div></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- EL TRABAJO -->
+  <section id="trabajo" aria-labelledby="trabajo-t" style="background: #ffffff; color: #0d3b25; padding: 112px 0;">
+    <div class="wrap proc">
+      <div class="proc-head">
+        
+        <h2 id="trabajo-t" class="disp srv-h"><span class="h-eb srv-cat">Cómo hicimos la maniobra</span>Lorem ipsum <span>dolor sit.</span></h2>
+        <p class="srv-p">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+      <div class="tjb">
+        <h3 class="disp">El reto</h3>
+        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+        <h3 class="disp">La solución</h3>
+        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <h3 class="disp">El resultado</h3>
+        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria" aria-labelledby="galeria-t" style="background: #f4f4f0; color: #0d3b25; padding: 112px 0;">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        
+        <h2 id="galeria-t" class="disp srv-h"><span class="h-eb srv-cat">Fotos del trabajo</span>El trabajo <span>en imágenes.</span></h2>
+      </div>
+      <ul class="tjg">
+        <li class="tjg-i tjg-0"><img src="/img/trabajo-2.webp" alt="Lorem ipsum: foto 1 del trabajo (imagen provisional)"></li>
+        <li class="tjg-i tjg-1"><img src="/img/trabajo-3.webp" alt="Lorem ipsum: foto 2 del trabajo (imagen provisional)"></li>
+        <li class="tjg-i tjg-2"><img src="/img/trabajo-4.webp" alt="Lorem ipsum: foto 3 del trabajo (imagen provisional)"></li>
+        <li class="tjg-i tjg-3"><img src="/img/trabajo-5.webp" alt="Lorem ipsum: foto 4 del trabajo (imagen provisional)"></li>
+        <li class="tjg-i tjg-4"><img src="/img/trabajo-6.webp" alt="Lorem ipsum: foto 5 del trabajo (imagen provisional)"></li>
+        <li class="tjg-i tjg-5"><img src="/img/trabajo-7.webp" alt="Lorem ipsum: foto 6 del trabajo (imagen provisional)"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- OTROS TRABAJOS -->
+  <section id="otros" aria-labelledby="otros-t" style="background: #ffffff; color: #0d3b25; padding: 112px 0;">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+      <div style="display: flex; flex-wrap: wrap; gap: 18px 40px; align-items: end; justify-content: space-between;">
+        <div style="display: flex; flex-direction: column; gap: 18px;">
+          <p class="srv-cat">Otros trabajos</p>
+          <h2 id="otros-t" class="disp srv-h">Más trabajos <span>realizados.</span></h2>
+        </div>
+        <a href="/trabajos-realizados" class="disp srv-link"><span>Ver todos →</span></a>
+      </div>
+      <ul class="trs">
+        <li class="tr"><a href="/trabajos-realizados/trabajo-de-ejemplo" class="tr-a"><span class="tr-im"><img src="/img/trabajo-6.webp" alt="Trabajo realizado por Grúas Cambronero (imagen provisional)"></span><span class="tr-tx"><span class="tags"><span class="sesgo tag tag-o"><span>Transporte especial</span></span><span class="sesgo tag"><span>Industria</span></span></span><span class="disp tr-t">Lorem ipsum dolor sit amet consectetur</span><span class="tr-l">Lorem ipsum · 20XX</span><span class="disp tr-v">Ver trabajo →</span></span></a></li>
+        <li class="tr"><a href="/trabajos-realizados/trabajo-de-ejemplo" class="tr-a"><span class="tr-im"><img src="/img/trabajo-3.webp" alt="Trabajo realizado por Grúas Cambronero (imagen provisional)"></span><span class="tr-tx"><span class="tags"><span class="sesgo tag tag-o"><span>Grúas autopropulsadas</span></span><span class="sesgo tag"><span>Construcción</span></span></span><span class="disp tr-t">Lorem ipsum dolor sit amet consectetur</span><span class="tr-l">Lorem ipsum · 20XX</span><span class="disp tr-v">Ver trabajo →</span></span></a></li>
+        <li class="tr"><a href="/trabajos-realizados/trabajo-de-ejemplo" class="tr-a"><span class="tr-im"><img src="/img/trabajo-5.webp" alt="Trabajo realizado por Grúas Cambronero (imagen provisional)"></span><span class="tr-tx"><span class="tags"><span class="sesgo tag tag-o"><span>Plataformas</span></span><span class="sesgo tag"><span>Industria</span></span></span><span class="disp tr-t">Lorem ipsum dolor sit amet consectetur</span><span class="tr-l">Lorem ipsum · 20XX</span><span class="disp tr-v">Ver trabajo →</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LLAMADA A LA ACCIÓN -->
+  <section id="cta" style="background: #0d3b25; color: #0d3b25; padding: 112px 0;">
+    <div class="wrap">
+      <div class="sesgo" style="background: #f47b06; transform: skewX(-8deg); margin: 0 14px;">
+        <div class="sesgo-in" style="transform: skewX(8deg); padding: clamp(36px, 5vw, 64px) clamp(28px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between;">
+          <h2 class="disp" style="margin: 0; font-size: clamp(34px, 4.2vw, 64px); line-height: 0.92; font-weight: 900; max-width: 720px;">¿Tienes un trabajo parecido? <span style="color: #ffffff;">Hablemos.</span></h2>
+          <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
+            <button type="button" data-presupuesto="" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 30px; background: #0d3b25; color: #ffffff; font-size: 18px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto →</span></button>
+            <a href="tel:+34926252208" class="disp" style="color: #0d3b25; text-decoration: none; font-size: 22px; font-weight: 900;">o llama al 926 252 208</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
