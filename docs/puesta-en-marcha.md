@@ -68,6 +68,7 @@ Prueba el formulario en la dirección `….workers.dev`. Si no llega el correo:
    - Mandas un correo **desde** trafico@ a otra cuenta y llega (sin ir a spam).
    - El formulario de presupuesto llega a `FORM_TO`.
 8. En Google Search Console, vuelve a enviar el sitemap: `https://gruascambronero.com/sitemap-index.xml`.
+9. En `wrangler.jsonc`, pon `"workers_dev": false` para apagar la dirección provisional `….workers.dev` y que los buscadores no encuentren dos copias de la web.
 
 Si algo del correo falla tras el cambio, casi siempre es un registro que no se copió: compáralo con las capturas y añádelo en Cloudflare.
 

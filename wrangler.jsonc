@@ -15,6 +15,10 @@
     // Solo el formulario pasa por el código del Worker; el resto son archivos estáticos.
     "run_worker_first": ["/api/*"]
   },
+  // Dirección provisional web-gruascambronero.<cuenta>.workers.dev, para revisar la web
+  // antes de cambiar el dominio. Cuando gruascambronero.com apunte aquí, se puede poner a false
+  // para que los buscadores no vean dos copias de la web.
+  "workers_dev": true,
   // No borrar las variables que se configuren en el panel al publicar.
   "keep_vars": true,
   // Registros visibles en la pestaña Observabilidad.
