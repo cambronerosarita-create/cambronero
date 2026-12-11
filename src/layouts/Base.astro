@@ -7,8 +7,10 @@ interface Props {
   descripcion: string;
 }
 const { titulo, descripcion } = Astro.props;
-const tituloCompleto = Astro.url.pathname === '/' ? titulo : `${titulo} · ${empresa.nombre}`;
-const canonica = new URL(Astro.url.pathname, Astro.site);
+// Ruta limpia, sin «.html» ni «/index», tal como la ve el visitante.
+const ruta = Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/';
+const tituloCompleto = ruta === '/' ? titulo : `${titulo} · ${empresa.nombre}`;
+const canonica = new URL(ruta, Astro.site);
 ---
 <!doctype html>
 <html lang="es">
@@ -29,6 +31,7 @@ const canonica = new URL(Astro.url.pathname, Astro.site);
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@1,600;1,800;1,900&family=Archivo:wght@400;500;600&display=swap"
     />
+    <slot name="head" />
   </head>
   <body>
     <!-- Aquí irán la cabecera y el pie cuando el diseño esté cerrado. -->

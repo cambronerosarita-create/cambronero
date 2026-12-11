@@ -36,6 +36,15 @@ npm run build
 | `src/styles/tokens.css` | Colores, tipografías y medidas del sistema de diseño. |
 | `public/` | Archivos que se sirven tal cual: imágenes, logos, favicon. |
 
+## Publicación
+
+La web se aloja en Cloudflare Pages y el formulario de presupuesto envía los correos con Resend. Los pasos para ponerlo en marcha y cambiar el dominio sin perder el correo están en [`docs/puesta-en-marcha.md`](docs/puesta-en-marcha.md).
+
+| Archivo | Para qué |
+| --- | --- |
+| `functions/api/presupuesto.js` | Recibe el formulario de presupuesto y lo envía por correo. |
+| `public/_redirects` | Redirecciones permanentes (por ejemplo, `/inicio` → `/`). |
+
 ## Textos de la web actual
 
 En `docs/textos-web-actual/` están copiados los textos de cada página de la web actual, para reutilizarlos al maquetar.
@@ -58,6 +67,7 @@ Se mantienen las mismas URLs y el mismo dominio que la web actual (`https://grua
 | `/aviso-legal` | `src/pages/aviso-legal.astro` (nueva) |
 | `/politica-de-privacidad` | `src/pages/politica-de-privacidad.astro` (nueva) |
 | `/cookies` | `src/pages/cookies.astro` |
+| `/gracias` | `src/pages/gracias.astro` (tras enviar el formulario; fuera del sitemap) |
 | `/inicio` | Redirige a `/` (era un duplicado de la portada). |
 
 La página `/pruebas` de la web actual no se pasa a la nueva.
