@@ -38,11 +38,13 @@ npm run build
 
 ## Publicación
 
-La web se aloja en Cloudflare Pages y el formulario de presupuesto envía los correos con Resend. Los pasos para ponerlo en marcha y cambiar el dominio sin perder el correo están en [`docs/puesta-en-marcha.md`](docs/puesta-en-marcha.md).
+La web se publica en Cloudflare como un Worker (`web-gruascambronero`) cada vez que hay cambios en la rama `main`, y el formulario de presupuesto envía los correos con Resend. Los pasos para ponerlo en marcha y cambiar el dominio sin perder el correo están en [`docs/puesta-en-marcha.md`](docs/puesta-en-marcha.md).
 
 | Archivo | Para qué |
 | --- | --- |
-| `functions/api/presupuesto.js` | Recibe el formulario de presupuesto y lo envía por correo. |
+| `wrangler.jsonc` | Configuración del Worker de Cloudflare. |
+| `worker/index.js` | Código del Worker: atiende `/api/*`; el resto de la web son archivos estáticos. |
+| `worker/presupuesto.js` | Recibe el formulario de presupuesto y lo envía por correo. |
 | `public/_redirects` | Redirecciones permanentes (por ejemplo, `/inicio` → `/`). |
 
 ## Textos de la web actual
@@ -68,6 +70,7 @@ Se mantienen las mismas URLs y el mismo dominio que la web actual (`https://grua
 | `/politica-de-privacidad` | `src/pages/politica-de-privacidad.astro` (nueva) |
 | `/cookies` | `src/pages/cookies.astro` |
 | `/gracias` | `src/pages/gracias.astro` (tras enviar el formulario; fuera del sitemap) |
+| URL que no existe | `src/pages/404.astro` |
 | `/inicio` | Redirige a `/` (era un duplicado de la portada). |
 
 La página `/pruebas` de la web actual no se pasa a la nueva.

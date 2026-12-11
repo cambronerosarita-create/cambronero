@@ -1,7 +1,6 @@
-// Formulario de presupuesto. Cloudflare Pages ejecuta este archivo cuando el formulario
-// se envía a /api/presupuesto (método POST).
+// Formulario de presupuesto: recibe el POST a /api/presupuesto (ver worker/index.js).
 //
-// Variables que hay que configurar en Cloudflare (Settings → Variables and Secrets):
+// Variables que hay que configurar en Cloudflare (el Worker → Configuración → Variables y secretos):
 //   RESEND_API_KEY  (secreta) clave de la API de Resend.
 //   FORM_TO         dirección que recibe las solicitudes, p. ej. trafico@gruascambronero.com
 //   FORM_FROM       remitente verificado en Resend, p. ej. «Web Cambronero <web@gruascambronero.com>»
@@ -19,7 +18,7 @@ const CAMPOS = {
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-export async function onRequestPost({ request, env }) {
+export async function enviarPresupuesto(request, env) {
   const quiereJson = (request.headers.get('accept') || '').includes('application/json');
   const responder = (ok, mensaje, estado = ok ? 200 : 400) => {
     if (quiereJson) return Response.json({ ok, mensaje }, { status: estado });
@@ -76,7 +75,7 @@ export async function onRequestPost({ request, env }) {
   }
 
   if (!respuesta.ok) {
-    // Queda en los registros de Cloudflare (Workers & Pages → proyecto → Logs).
+    // Queda en los registros del Worker (pestaña Observabilidad en Cloudflare).
     console.error('Error de Resend', respuesta.status, await respuesta.text());
     return responder(false, 'No se ha podido enviar. Inténtalo de nuevo o llámanos por teléfono.', 502);
   }
