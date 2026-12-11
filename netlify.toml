@@ -1,0 +1,8 @@
+# Configuración de Netlify: cómo se compila y publica la web.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# /contacto sirve dist/contacto.html, como en la web actual (sin barra final).
+[build.processing.html]
+  pretty_urls = true

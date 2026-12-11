@@ -1,7 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import Pendiente from '../components/Pendiente.astro';
+import FormularioPresupuesto from '../components/FormularioPresupuesto.astro';
 ---
 <Base titulo="Contacto" descripcion="Pide presupuesto o cuéntanos tu maniobra.">
   <Pendiente titulo="Contacto" />
+  <section class="wrap" style="padding-bottom: var(--space-120)">
+    <FormularioPresupuesto />
+  </section>
 </Base>

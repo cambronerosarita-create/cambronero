@@ -1,2 +1,2 @@
-# Redirecciones de Cloudflare (301 = permanente).
+# Redirecciones de Netlify (301 = permanente).
 /inicio  /  301

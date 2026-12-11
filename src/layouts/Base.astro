@@ -11,6 +11,10 @@ const { titulo, descripcion } = Astro.props;
 const ruta = Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/';
 const tituloCompleto = ruta === '/' ? titulo : `${titulo} · ${empresa.nombre}`;
 const canonica = new URL(ruta, Astro.site);
+// Mientras la web solo esté en la dirección provisional de Netlify (….netlify.app),
+// se pide a los buscadores que no la indexen. Netlify pone en URL el dominio principal:
+// al conectar gruascambronero.com y volver a publicar, esta etiqueta desaparece sola.
+const noIndexar = (process.env.URL ?? '').includes('.netlify.app');
 ---
 <!doctype html>
 <html lang="es">
@@ -20,6 +24,7 @@ const canonica = new URL(ruta, Astro.site);
     <title>{tituloCompleto}</title>
     <meta name="description" content={descripcion} />
     <link rel="canonical" href={canonica} />
+    {noIndexar && <meta name="robots" content="noindex, nofollow" />}
     <meta property="og:title" content={tituloCompleto} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:url" content={canonica} />

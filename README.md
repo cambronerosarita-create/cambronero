@@ -38,13 +38,12 @@ npm run build
 
 ## Publicación
 
-La web se publica en Cloudflare como un Worker (`web-gruascambronero`) cada vez que hay cambios en la rama `main`, y el formulario de presupuesto envía los correos con Resend. Los pasos para ponerlo en marcha y cambiar el dominio sin perder el correo están en [`docs/puesta-en-marcha.md`](docs/puesta-en-marcha.md).
+La web se publica en Netlify cada vez que hay cambios en la rama `main`, y el formulario de presupuesto lo recoge Netlify Forms. Los pasos para ponerlo en marcha y cambiar el dominio sin tocar el correo están en [`docs/puesta-en-marcha.md`](docs/puesta-en-marcha.md).
 
 | Archivo | Para qué |
 | --- | --- |
-| `wrangler.jsonc` | Configuración del Worker de Cloudflare. |
-| `worker/index.js` | Código del Worker: atiende el formulario y sirve la web desde `dist/`. |
-| `worker/presupuesto.js` | Recibe el formulario de presupuesto y lo envía por correo. |
+| `netlify.toml` | Cómo compila y publica Netlify la web. |
+| `src/components/FormularioPresupuesto.astro` | El formulario de presupuesto (lo recoge Netlify Forms). |
 | `public/_redirects` | Redirecciones permanentes (por ejemplo, `/inicio` → `/`). |
 
 ## Textos de la web actual
