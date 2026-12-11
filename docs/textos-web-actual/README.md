@@ -8,6 +8,6 @@ Ojo con estos datos de la web actual, que ya no son válidos o hay que confirmar
 
 - «Atención 24 horas» y la sede de Puertollano: ya no existen, no los uséis.
 - «hola@miempresa.es» y los iconos de Facebook, Twitter e Instagram de la cabecera son textos de relleno de la plantilla de siweb.
-- Los años de experiencia no coinciden entre páginas («más de cuarenta» en Servicios, «más de 50» en Inicio).
+- Años de experiencia: lo correcto es «más de 50 años». En Servicios pone «más de cuarenta», que está desactualizado.
 - La página /cookies no tiene texto propio (muestra lo mismo que la portada), así que no está aquí.
 - Trabajos realizados y Clientes son solo galerías de fotos y logos, casi sin texto.
