@@ -36,6 +36,10 @@ npm run build
 | `src/styles/tokens.css` | Colores, tipografías y medidas del sistema de diseño. |
 | `public/` | Archivos que se sirven tal cual: imágenes, logos, favicon. |
 
+## Textos de la web actual
+
+En `docs/textos-web-actual/` están copiados los textos de cada página de la web actual, para reutilizarlos al maquetar.
+
 ## URLs
 
 Se mantienen las mismas URLs y el mismo dominio que la web actual (`https://gruascambronero.com`, sin www) para no perder posicionamiento:
@@ -53,6 +57,7 @@ Se mantienen las mismas URLs y el mismo dominio que la web actual (`https://grua
 | `/gruas-torre` | `src/pages/gruas-torre.astro` |
 | `/aviso-legal` | `src/pages/aviso-legal.astro` (nueva) |
 | `/politica-de-privacidad` | `src/pages/politica-de-privacidad.astro` (nueva) |
+| `/cookies` | `src/pages/cookies.astro` |
 | `/inicio` | Redirige a `/` (era un duplicado de la portada). |
 
 La página `/pruebas` de la web actual no se pasa a la nueva.
