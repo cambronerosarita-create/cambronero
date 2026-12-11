@@ -50,6 +50,11 @@ Se mantienen las mismas URLs y el mismo dominio que la web actual (`https://grua
 | `/trabajos-realizados` | `src/pages/trabajos-realizados/index.astro` |
 | `/clientes` | `src/pages/clientes.astro` |
 | `/contacto` | `src/pages/contacto.astro` |
+| `/gruas-torre` | `src/pages/gruas-torre.astro` |
+| `/aviso-legal` | `src/pages/aviso-legal.astro` (nueva) |
+| `/politica-de-privacidad` | `src/pages/politica-de-privacidad.astro` (nueva) |
 | `/inicio` | Redirige a `/` (era un duplicado de la portada). |
+
+La página `/pruebas` de la web actual no se pasa a la nueva.
 
 Si alguna vez cambias una URL, añade una redirección de la antigua a la nueva en `astro.config.mjs`.
