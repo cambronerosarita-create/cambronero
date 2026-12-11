@@ -43,7 +43,7 @@ La web se publica en Cloudflare como un Worker (`web-gruascambronero`) cada vez 
 | Archivo | Para qué |
 | --- | --- |
 | `wrangler.jsonc` | Configuración del Worker de Cloudflare. |
-| `worker/index.js` | Código del Worker: atiende `/api/*`; el resto de la web son archivos estáticos. |
+| `worker/index.js` | Código del Worker: atiende el formulario y sirve la web desde `dist/`. |
 | `worker/presupuesto.js` | Recibe el formulario de presupuesto y lo envía por correo. |
 | `public/_redirects` | Redirecciones permanentes (por ejemplo, `/inicio` → `/`). |
 

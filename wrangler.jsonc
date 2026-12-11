@@ -12,8 +12,9 @@
     // URLs sin barra final, como en la web actual: /contacto sirve dist/contacto.html.
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page",
-    // Solo el formulario pasa por el código del Worker; el resto son archivos estáticos.
-    "run_worker_first": ["/api/*"]
+    // Todas las peticiones pasan por worker/index.js: atiende el formulario y marca
+    // la dirección provisional como «no indexar». Entra de sobra en el plan gratuito.
+    "run_worker_first": true
   },
   // Dirección provisional web-gruascambronero.<cuenta>.workers.dev, para revisar la web
   // antes de cambiar el dominio. Cuando gruascambronero.com apunte aquí, se puede poner a false

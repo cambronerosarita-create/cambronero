@@ -1,6 +1,5 @@
 // Punto de entrada del Worker de Cloudflare.
-// Las páginas de la web (carpeta dist/, generada por Astro) las sirve Cloudflare directamente;
-// este código solo se ejecuta para las rutas /api/* (ver run_worker_first en wrangler.jsonc).
+// Atiende el formulario (/api/presupuesto) y sirve el resto de la web desde dist/ (generada por Astro).
 import { enviarPresupuesto } from './presupuesto.js';
 
 export default {
@@ -14,6 +13,15 @@ export default {
       return enviarPresupuesto(request, env);
     }
 
-    return env.ASSETS.fetch(request);
+    const respuesta = await env.ASSETS.fetch(request);
+
+    // La dirección provisional (….workers.dev) no debe aparecer en buscadores:
+    // la buena es gruascambronero.com.
+    if (new URL(request.url).hostname.endsWith('.workers.dev')) {
+      const conCabecera = new Response(respuesta.body, respuesta);
+      conCabecera.headers.set('X-Robots-Tag', 'noindex, nofollow');
+      return conCabecera;
+    }
+    return respuesta;
   },
 };
