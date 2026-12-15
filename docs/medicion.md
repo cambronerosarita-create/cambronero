@@ -85,9 +85,64 @@ Para que `generate_lead` en `/gracias` tenga los datos, al enviar el formulario 
 
 ## Configuración en Tag Manager
 
-1. **Variables de capa de datos** (versión 2): `section`, `page_url`, `page_path`, `element`, `label`, `menu_level_1`, `menu_level_2`, `form_name`, `form_service`, `error_field`, `hashed_mail`, `hashed_phone`.
-2. **Activador de evento personalizado** con expresión regular:
-   `^(click_phone|click_mail|click_address|click_menu|click_footer|click_faqs|click_cta|form_view|form_error|form_submit|generate_lead)$`
-3. **Etiqueta de evento de GA4** con el nombre `{{Event}}` y los parámetros de arriba.
-4. **Conversiones mejoradas:** en la etiqueta de `generate_lead`, configurar los datos proporcionados por el usuario con `sha256_email_address` = `{{hashed_mail}}` y `sha256_phone_number` = `{{hashed_phone}}`. Marcar `generate_lead` como evento clave en GA4.
-5. Revisar en la **Configuración de consentimiento** de cada etiqueta que respeta `analytics_storage`, o `ad_storage` y `ad_user_data` en las de publicidad.
+El archivo [`gtm-contenedor.json`](gtm-contenedor.json) tiene ya montadas las variables, los activadores y las etiquetas de GA4. Se importa así:
+
+### 1. Importar
+
+1. En Tag Manager, abre el contenedor **GTM-PWJRZBNT** → **Administrar** → **Importar contenedor**.
+2. Elige `gtm-contenedor.json`.
+3. Espacio de trabajo: **Existente** (el predeterminado).
+4. Opción de importación: **Combinar** → **Cambiar el nombre de las etiquetas, activadores y variables en conflicto**. Así no se borra nada de lo que ya haya en el contenedor.
+5. Revisa el resumen y pulsa **Confirmar**.
+
+Qué se importa:
+
+| Tipo | Nombre | Qué hace |
+| --- | --- | --- |
+| Variable | `DLV - section`, `DLV - page_url`, `DLV - page_path`, `DLV - element`, `DLV - label`, `DLV - menu_level_1`, `DLV - menu_level_2`, `DLV - form_name`, `DLV - form_service`, `DLV - error_field`, `DLV - hashed_mail`, `DLV - hashed_phone` | Leen cada parámetro de la capa de datos (versión 2) |
+| Variable | `CONST - ID de medición GA4` | El ID de GA4: **hay que cambiarlo** (paso 2) |
+| Variable | `JS - Datos de usuario cifrados` | Junta el correo y el teléfono cifrados con los nombres que espera Google (`sha256_email_address`, `sha256_phone_number`) |
+| Activador | `CE - Clics` | Evento personalizado: `^(click_phone\|click_mail\|click_address\|click_menu\|click_footer\|click_faqs\|click_cta)$` |
+| Activador | `CE - Formularios` | Evento personalizado: `^(form_view\|form_error\|form_submit)$` |
+| Activador | `CE - generate_lead` | Evento personalizado: `generate_lead` |
+| Etiqueta | `Google tag - GA4` | Etiqueta de Google con el ID de GA4, en **Inicialización - Todas las páginas** |
+| Etiqueta | `GA4 - Clics` | Evento de GA4 `{{Event}}` con `section`, `page_path`, `element`, `label`, `menu_level_1`, `menu_level_2` |
+| Etiqueta | `GA4 - Formularios` | Evento de GA4 `{{Event}}` con `section`, `page_path`, `form_name`, `form_service`, `error_field` |
+| Etiqueta | `GA4 - generate_lead` | Evento de GA4 `generate_lead` con `section`, `page_path`, `form_name`, `form_service` |
+
+`page_url` no se envía como parámetro a GA4, porque GA4 ya recoge la URL completa (`page_location`). La variable queda creada por si la quieres usar.
+
+### 2. Poner el ID de GA4
+
+Abre la variable `CONST - ID de medición GA4` y cambia `G-XXXXXXXXXX` por el ID de medición de tu propiedad de GA4. Está en GA4 → Administrar → Flujos de datos → Web.
+
+### 3. Conversiones mejoradas (correo y teléfono cifrados)
+
+**Importante:** los datos cifrados **no** se mandan como parámetros normales de GA4 (`hashed_mail`, `hashed_phone`). Las políticas de Google Analytics prohíben enviar datos personales, aunque vayan cifrados, salvo por la función de datos proporcionados por el usuario. Por eso las etiquetas importadas no los llevan.
+
+1. **Variables → Nueva → Datos proporcionados por el usuario.**
+   - Tipo: **Código**.
+   - Variable de JavaScript: `{{JS - Datos de usuario cifrados}}`.
+   - Nombre: `UPD - Datos de usuario`.
+2. En GA4 → Administrar → **Recogida de datos** → activa **Recogida de datos proporcionados por el usuario**.
+3. En la etiqueta `GA4 - generate_lead`, en **Configuración avanzada**, marca **Incluir datos proporcionados por el usuario de tu sitio web** y elige `{{UPD - Datos de usuario}}`.
+4. Si usas Google Ads, en la etiqueta de conversión de Google Ads con el activador `CE - generate_lead`, activa **Incluir datos proporcionados por el usuario** con la misma variable.
+5. En GA4 → Administrar → **Eventos clave**, marca `generate_lead`.
+
+### 4. Consentimiento
+
+Las etiquetas de Google respetan solas el modo de consentimiento: con `analytics_storage` denegado, GA4 no guarda cookies; con `ad_user_data` denegado, no se envían los datos cifrados. No hace falta añadir comprobaciones. En **Administrar → Configuración del contenedor**, activa **Habilitar la vista general del consentimiento** para revisarlo.
+
+### 5. Probar y publicar
+
+1. Pulsa **Vista previa** y pon `https://gruas-cambronero.netlify.app`.
+2. Haz clic en teléfonos, menú, preguntas, etc., y envía un formulario de prueba. Comprueba que cada evento activa su etiqueta y lleva sus parámetros.
+3. En la web de Netlify no sale el aviso de cookies: el plan gratuito de CookieScript solo funciona en gruascambronero.com. El consentimiento se queda denegado y Tag Assistant mostrará las etiquetas de GA4 como enviadas sin cookies. La prueba completa del aviso se hace tras el cambio de dominio.
+4. Pulsa **Enviar** para publicar el contenedor.
+
+### Si la importación falla
+
+Crea a mano lo de la tabla del paso 1:
+- **Variables:** «Variable de capa de datos», versión 2.
+- **Activadores:** «Evento personalizado», marcando «Usar coincidencia de expresión regular» en los dos primeros.
+- **Etiquetas:** «Google Analytics: evento de GA4», con el ID de medición y la tabla de parámetros.
