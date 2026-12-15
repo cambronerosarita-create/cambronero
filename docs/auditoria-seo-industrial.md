@@ -11,7 +11,7 @@
 1. **La web nueva habla de grúas en general, no de industria.** «Refinería», «parada» o «mantenimiento industrial» casi no aparecen: el sector que da dinero ocupa una línea en `/clientes`.
 2. **Casi nadie busca «grúas para paradas».** Según el autocompletado de Google España (apartado 2 bis), lo que sí se busca es «grúas de gran tonelaje», «grúas para montajes industriales», «montaje y desmontaje de maquinaria industrial», «plan de izado», «grúa de celosía sobre oruga» y las toneladas concretas («grúa 700 toneladas»). Las paradas son el argumento de venta; las visitas entran por esas búsquedas.
 3. **Cambronero tiene justo lo que piden las paradas.** En las paradas de refinerías y plantas químicas se usan grúas de unas 30 a 500 t, y de 700 t para los izados más pesados (son las cifras publicadas de varias paradas en España). Cambronero tiene autopropulsadas de hasta 700 t y celosía de 750 t: la flota da para cualquier parada de España, no solo para la de Puertollano.
-4. **Propuesta:** crear una página principal de **grúas para la industria** (montajes, paradas y mantenimiento), páginas por sector (refino y petroquímica, energía, cementeras), todas con alcance **nacional**. Además, llenar «Trabajos realizados» con trabajos industriales reales.
+4. **Propuesta:** crear una página principal de **grúas para la industria** (montajes, paradas y mantenimiento) y **páginas por sector** (refino y química, energía, construcción industrial, cementeras y gran industria, obra civil), todas con alcance **nacional** y llenas de trabajos reales. Además, llenar «Trabajos realizados» con trabajos industriales reales.
 5. **Antes de publicar** hay que arreglar varios fallos técnicos: páginas con «Lorem ipsum», sin datos estructurados de empresa y fichas de máquinas con poco texto.
 
 ---
@@ -135,13 +135,15 @@ Las URLs actuales **no se tocan**. Se añaden estas:
 | --- | --- | --- |
 | **`/gruas-para-la-industria`** | grúas de gran tonelaje para la industria · grúas para montajes industriales · montaje y desmontaje de maquinaria industrial · (paradas, mantenimiento industrial) | ★★★ |
 | `/plan-de-izado` (guía) | plan de izado · plan de izado de cargas · normativa · ejemplo | ★★ |
-| `/sectores/refinerias-y-petroquimica` | grúas refinería · grúas petroquímica | ★★★ |
-| `/sectores/energia` | grúas parques eólicos / fotovoltaica / subestaciones / hidrógeno | ★★ |
-| `/sectores/cementeras-e-industria` | grúas para cementeras · montaje industrial | ★★ |
+| `/sectores/refino-y-quimica` | (poca búsqueda: página para convencer) · paradas de refinería · revamping | ★★★ |
+| `/sectores/energia` | grúas eólicas · montaje de aerogeneradores · transporte de transformadores de potencia | ★★★ |
+| `/sectores/construccion-industrial` | montaje de estructuras metálicas · montaje de prefabricados de hormigón · grúas para naves industriales · montaje de silos metálicos | ★★★ |
+| `/sectores/cementeras-y-gran-industria` | (poca búsqueda) · cementeras, siderurgia, papeleras | ★★ |
+| `/sectores/obra-civil` | grúas para puentes · montaje de vigas en puentes | ★★ |
 | `/trabajos-realizados/<trabajo>` (uno por trabajo real) | «parada de [unidad] con grúa de 700 t en una refinería»… | ★★★ |
 | `/seguridad-y-certificaciones` (opcional) | Para confianza, no para búsquedas | ★★ |
 
-`/clientes` se mantiene y pasa a enlazar a las tres páginas de `/sectores/…`.
+`/clientes` se mantiene y hace de **portada de sectores**: enlaza a las cinco páginas de `/sectores/…` (ver 5.4).
 
 > Sobre los nombres: «grúas industriales» se confunde en Google con los puentes grúa de nave, y «grúas para paradas» casi no se busca. «Grúas para la industria» y «montajes industriales» sí aparecen en el autocompletado, y la palabra «paradas» va en el título y en el texto para convencer al cliente.
 
@@ -196,30 +198,35 @@ Extensión recomendada: **900–1.300 palabras**.
 
 ### 5.3 `/clientes` (URL actual, se amplía)
 
-**Título:** Grúas para refinerías, energía, cementeras y obra civil | Grúas Cambronero
+**Título:** Grúas por sectores: refino, energía, construcción industrial y obra civil | Grúas Cambronero
 **H1:** Sectores en los que trabajamos.
-Se mantienen las 5 tarjetas, pero cada una con 2–3 frases y un enlace a su página de sector. Orden nuevo: primero **Refino y petroquímica**, luego **Energía**, **Cementeras e industria**, **Ingenierías** y **Construcción y obra civil**.
+Una tarjeta por sector, con 2–3 frases y enlace a su página. Orden: **Refino y química**, **Energía**, **Construcción industrial**, **Cementeras y gran industria**, **Obra civil**. «Ingenierías» deja de ser sector: es un tipo de cliente que aparece en todos, y su sitio natural es `/proyectos`.
 Entradilla propuesta:
 > Más de 50 años moviendo cargas para la industria: paradas y mantenimiento en refinerías y plantas químicas, montaje de parques eólicos y fotovoltaicos, cementeras y grandes obras de ingeniería civil en toda España.
 
 Logos de clientes: **solo con permiso por escrito** de cada empresa (las marcas de las grandes industriales no se pueden usar sin autorización).
 
-### 5.4 Páginas de sector (`/sectores/…`)
+### 5.4 Trabajar por sectores (`/sectores/…`)
 
-Cada una con unas 600–900 palabras y la misma estructura: qué trabajos hacemos en ese sector · qué máquinas se usan · seguridad específica · 1–2 trabajos reales · preguntas frecuentes · llamada a la acción.
+**Sí conviene, pero con una condición:** según el autocompletado de Google España, casi nadie busca «grúas para [sector]» («grúas para cementera», «grúas para la industria química», «grúas para subestaciones»: sin sugerencias). Lo que sí se busca es **el trabajo concreto** que se hace en cada sector. Por eso cada página de sector se titula por el sector, pero se llena con esos trabajos:
 
-**`/sectores/refinerias-y-petroquimica`**
-- Título: Grúas para refinerías y plantas petroquímicas | Grúas Cambronero
-- H1: Grúas para refinerías y plantas petroquímicas.
-- Contenido: paradas, revamping, sustitución de equipos, trabajo en zonas clasificadas **[ATEX, CONFIRMAR]**, permisos de trabajo, convivencia con la planta en marcha.
+| Página | Búsquedas reales que puede captar | Qué contar |
+| --- | --- | --- |
+| **`/sectores/refino-y-quimica`** | Casi ninguna: es la página que **convence** a quien ya nos busca (jefes de parada, compras, contratistas) | Paradas programadas y técnicas, revamping, sustitución de intercambiadores, columnas y reactores, trabajo con la planta en marcha, permisos de trabajo, zonas clasificadas **[ATEX, CONFIRMAR]** |
+| **`/sectores/energia`** | grúas eólicas · montaje de aerogeneradores · grúas para parques eólicos · transporte de transformadores de potencia · izado de transformador | Montaje y mantenimiento de aerogeneradores (celosía de 750 t), cambio de transformadores en subestaciones, fotovoltaica, centrales, hidrógeno **[CONFIRMAR en cuáles han trabajado]** |
+| **`/sectores/construccion-industrial`** | montaje de estructuras metálicas · montaje de prefabricados de hormigón · montaje de pilares prefabricados · grúas para naves industriales · montaje de silos metálicos | Montaje de naves y plantas nuevas: estructura metálica, prefabricados, cubiertas, silos, depósitos y equipos. Es la «construcción industrial» que dice el propietario |
+| **`/sectores/cementeras-y-gran-industria`** | Poca búsqueda | Paradas de horno, virolas, molinos, siderurgia, papeleras, alimentación, depuradoras **[solo los sectores donde haya trabajos reales]** |
+| **`/sectores/obra-civil`** | grúas para puentes · grúas para construir puentes · montaje de vigas en puentes | Vigas y tableros de puente, pasarelas, prefabricados de obra pública |
 
-**`/sectores/energia`**
-- Título: Grúas para parques eólicos, fotovoltaica y subestaciones | Grúas Cambronero
-- Contenido: montaje y mantenimiento de aerogeneradores (celosía de 750 t), transformadores en subestaciones, plantas fotovoltaicas, y plantas de hidrógeno **[si han trabajado en alguna, CONFIRMAR]**.
+**Cómo se organizan:**
+- `/clientes` es la portada de los sectores; `/gruas-para-la-industria` habla del servicio industrial en general y enlaza a refino, energía, construcción industrial y cementeras.
+- Cada sector enlaza a **las máquinas que usa** (`/maquinaria/…`) y a **sus trabajos realizados**, y cada trabajo enlaza de vuelta a su sector. Así Google entiende que la web es experta en cada sector.
+- Misma estructura en todas (unas 600–900 palabras): qué hacemos en ese sector · qué máquinas usamos · seguridad y documentación propias del sector · 2–3 trabajos reales · preguntas frecuentes · llamada a la acción.
 
-**`/sectores/cementeras-e-industria`**
-- Título: Grúas para cementeras y montaje industrial | Grúas Cambronero
-- Contenido: paradas de horno, cambio de virolas, molinos y montaje de naves y prefabricados.
+**Reglas para no hacerlo mal:**
+1. **Solo sectores con trabajos reales que enseñar.** Una página de sector sin trabajos ni fotos no convence y Google la valora poco. Si de un sector no hay nada, mejor no crearla.
+2. **Texto distinto en cada página.** Si se copia el mismo texto cambiando la palabra del sector, Google lo detecta y no posiciona ninguna.
+3. **Empezar por tres:** refino y química (dinero), energía y construcción industrial (búsquedas). Las otras dos, cuando haya trabajos para llenarlas.
 
 ### 5.5 Trabajos realizados: el arma más fuerte
 
@@ -263,6 +270,7 @@ Modelo de URL y título:
 - [ ] ¿Trabajan en turnos de 24 h en las paradas? ¿Cuántas grúas han llegado a tener a la vez en una parada?
 - [ ] De 5 a 10 trabajos industriales con fotos (ver sección 5.5).
 - [ ] ¿En qué plantas y zonas de España han trabajado (refinerías, químicas, centrales, cementeras)? ¿Hidrógeno, fotovoltaica o subestaciones?
+- [ ] **Por sector**, ¿qué trabajos tienen para enseñar? Refino y química, energía (eólica, subestaciones, fotovoltaica), construcción industrial (naves, estructura metálica, prefabricados, silos), cementeras y gran industria, obra civil (puentes). ¿Qué sector da más dinero después de las paradas?
 - [ ] ¿Hay una persona de contacto para paradas (nombre y móvil)?
 
 ---
@@ -275,7 +283,7 @@ Modelo de URL y título:
 | 2 | Arreglos técnicos: datos estructurados de empresa, H1 de la portada, H2 del pie y «Lorem ipsum» | Antes de publicar la web |
 | 3 | `/gruas-para-la-industria` + cambios en `/`, `/servicios` y `/clientes` | Antes de publicar la web (fecha límite: 28/04/2027) |
 | 4 | 3 trabajos industriales en plantas de distintas zonas de España | Con la publicación o justo después |
-| 5 | Páginas de `/sectores/…` y ampliar las fichas de maquinaria | 1–2 meses después |
+| 5 | Páginas de sector: primero refino y química, energía y construcción industrial; después el resto. Ampliar las fichas de maquinaria | Las tres primeras con la publicación si hay trabajos para llenarlas; el resto, 1–2 meses después |
 | 6 | Perfil de Google, directorios y LinkedIn | En paralelo |
 | 7 | Revisar en Search Console qué búsquedas traen visitas y ajustar textos | Cada mes |
 
