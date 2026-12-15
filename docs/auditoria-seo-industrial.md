@@ -11,7 +11,7 @@
 1. **La web nueva habla de grúas en general, no de industria.** «Refinería», «parada» o «mantenimiento industrial» casi no aparecen: el sector que da dinero ocupa una línea en `/clientes`.
 2. **Casi nadie busca «grúas para paradas».** Según el autocompletado de Google España (apartado 2 bis), lo que sí se busca es «grúas de gran tonelaje», «grúas para montajes industriales», «montaje y desmontaje de maquinaria industrial», «plan de izado», «grúa de celosía sobre oruga» y las toneladas concretas («grúa 700 toneladas»). Las paradas son el argumento de venta; las visitas entran por esas búsquedas.
 3. **Cambronero tiene justo lo que piden las paradas.** En las paradas de refinerías y plantas químicas se usan grúas de unas 30 a 500 t, y de 700 t para los izados más pesados (son las cifras publicadas de varias paradas en España). Cambronero tiene autopropulsadas de hasta 700 t y celosía de 750 t: la flota da para cualquier parada de España, no solo para la de Puertollano.
-4. **Propuesta:** crear una página principal de **grúas para la industria** (montajes, paradas y mantenimiento) y **páginas por sector** (refino y química, energía, construcción industrial, cementeras y gran industria, obra civil), todas con alcance **nacional** y llenas de trabajos reales. Además, llenar «Trabajos realizados» con trabajos industriales reales.
+4. **Propuesta:** crear una página principal de **grúas para la industria** (montajes, paradas y mantenimiento) y **páginas por sector** (refinerías y petroquímica, energía, construcción industrial, cementeras y gran industria, obra civil), todas con alcance **nacional** y llenas de trabajos reales. Además, llenar «Trabajos realizados» con trabajos industriales reales.
 5. **Antes de publicar** hay que arreglar varios fallos técnicos: páginas con «Lorem ipsum», sin datos estructurados de empresa y fichas de máquinas con poco texto.
 
 ---
@@ -231,7 +231,7 @@ Extensión recomendada: **900–1.300 palabras**.
 
 ### 5.3 `/clientes` (URL actual, se amplía)
 
-**Título:** Grúas por sectores: refino, energía, construcción industrial y obra civil | Grúas Cambronero
+**Título:** Grúas por sectores: refinerías, energía, construcción industrial y obra civil | Grúas Cambronero
 **H1:** Sectores en los que trabajamos.
 Una tarjeta por sector, con 2–3 frases y enlace a su página. Orden: **Refinerías y petroquímica**, **Energía**, **Construcción industrial**, **Cementeras y gran industria**, **Obra civil**. «Ingenierías» deja de ser sector: es un tipo de cliente que aparece en todos, y su sitio natural es `/proyectos`.
 Entradilla propuesta:
@@ -259,7 +259,7 @@ Logos de clientes: **solo con permiso por escrito** de cada empresa (las marcas 
 **Reglas para no hacerlo mal:**
 1. **Sin trabajos reales todavía (situación a diciembre de 2026), las páginas se apoyan en lo que sí es cierto:** la flota, cómo se planifica cada izado, la seguridad y la documentación, qué tipo de trabajos se hacen en ese sector y preguntas frecuentes bien respondidas. Es suficiente para publicarlas. **No se inventan trabajos, clientes ni cifras.** Cada página deja preparado el bloque de trabajos, que se activa cuando haya 2–3 del sector.
 2. **Texto distinto en cada página.** Si se copia el mismo texto cambiando la palabra del sector, Google lo detecta y no posiciona ninguna.
-3. **Empezar por tres:** refino y química (dinero), energía y construcción industrial (búsquedas). Las otras dos, cuando haya trabajos o más que contar de esos sectores.
+3. **Empezar por tres:** refinerías y petroquímica (dinero), energía y construcción industrial (búsquedas). Las otras dos, cuando haya trabajos o más que contar de esos sectores.
 
 ### 5.5 Trabajos realizados: el arma más fuerte
 
@@ -327,7 +327,7 @@ Modelo de URL y título:
 | 2 | Arreglos técnicos: datos estructurados de empresa, H1 de la portada, H2 del pie y «Lorem ipsum» | Antes de publicar la web |
 | 3 | `/gruas-para-la-industria` + cambios en `/`, `/servicios` y `/clientes` | Antes de publicar la web (fecha límite: 28/04/2027) |
 | 4 | Primeros trabajos realizados (del archivo o de los próximos trabajos). Activar `/trabajos-realizados` cuando haya 3 | En cuanto los haya; hasta entonces, la página queda oculta |
-| 5 | Páginas de sector: primero refino y química, energía y construcción industrial; después el resto. Ampliar las fichas de maquinaria | Las tres primeras con la publicación si hay trabajos para llenarlas; el resto, 1–2 meses después |
+| 5 | Páginas de sector: primero refinerías y petroquímica, energía y construcción industrial; después el resto. Ampliar las fichas de maquinaria | Las tres primeras con la publicación si hay trabajos para llenarlas; el resto, 1–2 meses después |
 | 6 | Perfil de Google, directorios y LinkedIn | En paralelo |
 | 7 | Revisar en Search Console qué búsquedas traen visitas y ajustar textos | Cada mes |
 

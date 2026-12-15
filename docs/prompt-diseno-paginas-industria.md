@@ -96,7 +96,7 @@ Tarjetas que enlazan a: Refinerías y petroquímica · Energía · Construcción
 - **H1:** Grúas para refinerías y plantas químicas.
 - **Entradilla:** En una refinería o una planta química cada hora de parada cuesta dinero y cada maniobra se hace junto a equipos en servicio. Ponemos grúas, operadores y planificación para que los izados salgan a la primera.
 
-**H2: Qué hacemos en refino y química** (tarjetas):
+**H2: Qué hacemos en refinerías y plantas químicas** (tarjetas):
 - Paradas programadas y paradas técnicas.
 - Revamping y ampliaciones de unidades.
 - Sustitución de intercambiadores, columnas, reactores y hornos.
@@ -108,7 +108,7 @@ Texto: permisos de trabajo, zonas clasificadas **[ATEX, CONFIRMAR]**, accesos li
 
 **H2: Las grúas que más usamos en este sector** → fichas: grúas industriales 25–70 t · autopropulsadas hasta 700 t · celosía 400 y 750 t · plataformas JLG.
 
-**Bloque oculto: Trabajos en refino y química.**
+**Bloque oculto: Trabajos en refinerías y petroquímica.**
 
 **H2: Preguntas frecuentes:**
 - ¿Podéis estar en la planta durante toda la parada?
@@ -188,7 +188,7 @@ Texto: un solo proveedor para traer la pieza en góndola o tráiler, descargarla
 
 ## Página 5 · `/clientes` (rediseño: portada de sectores)
 
-- **Title:** Grúas por sectores: refino, energía, construcción industrial y obra civil | Grúas Cambronero
+- **Title:** Grúas por sectores: refinerías, energía, construcción industrial y obra civil | Grúas Cambronero
 - **Breadcrumb:** Inicio / Clientes
 - **H1:** Sectores en los que trabajamos.
 - **Entradilla:** Más de 50 años moviendo cargas para la industria en toda España: paradas y mantenimiento en refinerías y plantas químicas, montajes eólicos y de transformadores, construcción de plantas y naves industriales, cementeras y obra civil.
