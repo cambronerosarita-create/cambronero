@@ -1,6 +1,6 @@
 # Auditoría SEO y plan de textos: posicionar a Grúas Cambronero en el sector industrial
 
-*Diciembre de 2026. Punto de partida: según el propietario, lo que da dinero es la construcción y el mantenimiento industrial, por ejemplo las **paradas de Repsol** en Puertollano. Este documento revisa la web nueva, la competencia y propone qué páginas crear y qué textos poner en cada URL.*
+*Diciembre de 2026. Punto de partida: según el propietario, lo que da dinero es la construcción y el mantenimiento industrial, por ejemplo las paradas de Repsol, y en general «todo lo que sea industrial»: refinerías y petroquímicas, química, energía, cementeras y cualquier planta industrial. Repsol es solo un ejemplo; la web no debe depender de un cliente concreto. **La web debe posicionar a Cambronero como empresa de grúas para la industria en toda España, no como empresa de Ciudad Real o de Puertollano.** Este documento revisa la web nueva, la competencia y propone qué páginas crear y qué textos poner en cada URL.*
 
 > Lo que está entre **[CORCHETES]** son datos que hay que confirmar con el propietario antes de publicarlos. No hay que inventar nada: en el sector industrial los compradores comprueban todo.
 
@@ -9,9 +9,9 @@
 ## 1. Resumen en 5 líneas
 
 1. **La web nueva habla de grúas en general, no de industria.** «Refinería», «parada» o «mantenimiento industrial» casi no aparecen: el sector que da dinero ocupa una línea en `/clientes`.
-2. **El hueco parece libre.** En las búsquedas que hemos hecho (no con Google España, que habrá que comprobar) sobre grúas para paradas de planta o para Puertollano no sale ninguna empresa de grúas con una página propia: salen directorios (Páginas Amarillas, proveedores.com) y noticias de Repsol. Quien haga una buena página se queda con esas búsquedas.
-3. **Cambronero tiene justo lo que piden las paradas.** En las paradas de Repsol en Puertollano se han usado grúas de 30 a 500 t, y una de 700 t en la parada de destilación. Cambronero tiene autopropulsadas de hasta 700 t y celosía de 750 t, a 40 km del complejo.
-4. **Propuesta:** crear una página principal de **paradas y mantenimiento industrial**, páginas por sector (refino y petroquímica, energía, cementeras) y una página de **Puertollano**. Además, llenar «Trabajos realizados» con trabajos industriales reales.
+2. **El hueco parece libre.** En las búsquedas que hemos hecho (no con Google España, que habrá que comprobar) sobre grúas para paradas de planta o para mantenimiento industrial no sale ninguna empresa de grúas con una página propia: salen directorios (Páginas Amarillas, proveedores.com) y noticias de Repsol. Quien haga una buena página se queda con esas búsquedas.
+3. **Cambronero tiene justo lo que piden las paradas.** En las paradas de refinerías y plantas químicas se usan grúas de unas 30 a 500 t, y de 700 t para los izados más pesados (son las cifras publicadas de varias paradas en España). Cambronero tiene autopropulsadas de hasta 700 t y celosía de 750 t: la flota da para cualquier parada de España, no solo para la de Puertollano.
+4. **Propuesta:** crear una página principal de **paradas y mantenimiento industrial**, páginas por sector (refino y petroquímica, energía, cementeras), todas con alcance **nacional**. Además, llenar «Trabajos realizados» con trabajos industriales reales.
 5. **Antes de publicar** hay que arreglar varios fallos técnicos: páginas con «Lorem ipsum», sin datos estructurados de empresa y fichas de máquinas con poco texto.
 
 ---
@@ -22,37 +22,38 @@ El cliente industrial no es un particular que busca «grúa barata». Son pocas 
 
 | Quién | Qué necesita | Cómo busca / decide |
 | --- | --- | --- |
-| Jefe de parada / mantenimiento de la planta (Repsol, Iberdrola, cementeras…) | Grúas fiables durante semanas, turnos de 24 h, cero incidentes | Lista de proveedores homologados, referencias, certificados |
-| **Contratistas de montaje mecánico de fuera** que ganan un paquete de la parada | Una empresa de grúas **local** que conozca el complejo | **Google**: «grúas Puertollano», «alquiler grúa 200 t Ciudad Real» |
+| Jefe de parada / mantenimiento de la planta (refinerías, químicas, eléctricas, cementeras, papeleras, siderurgia…) | Grúas fiables durante semanas, turnos de 24 h, cero incidentes | Lista de proveedores homologados, referencias, certificados |
+| **Contratistas de montaje mecánico** que ganan un paquete de una parada en cualquier punto de España | Una empresa de grúas con flota de gran tonelaje y experiencia en plantas | **Google**: «grúas para paradas de planta», «alquiler grúa 700 t», «grúa de celosía 750 t» |
 | Ingenierías | Estudio de izados, plan de izado, grúa adecuada | Google + LinkedIn; valoran la ingeniería en 3D |
 | Compras | Precio, documentación CAE, seguros, certificados | Piden la documentación; la web les sirve para comprobar que la empresa es seria |
 
-**Conclusión:** la web tiene que hacer dos cosas: (a) **salir** cuando un contratista de fuera busca grúas en Puertollano o Ciudad Real, y (b) **dar confianza** a quien ya nos conoce y entra a comprobar (flota, seguridad, certificados, trabajos parecidos).
+**Conclusión:** la web tiene que hacer dos cosas: (a) **salir** cuando un contratista o una ingeniería de cualquier parte de España busca grúas para una parada o un izado industrial, y (b) **dar confianza** a quien ya nos conoce y entra a comprobar (flota, seguridad, certificados, trabajos parecidos).
 
 ---
 
 ## 3. Competencia
 
-No ha sido posible abrir las webs de los competidores desde aquí. Lo de abajo sale de los buscadores, de directorios y de la web de Grúas Aguilar, que sí se ha podido revisar. Conviene que alguien abra las webs de Montaga y Eurogruas y compruebe estos puntos.
+No ha sido posible abrir las webs de los competidores desde aquí. Como el objetivo es toda España, los rivales que importan son las empresas que ya se venden para la industria a escala nacional (arriba en la tabla); las de la zona van al final. Lo de abajo sale de los buscadores, de directorios y de la web de Grúas Aguilar, que sí se ha podido revisar. Conviene que alguien abra las webs de Montaga y Eurogruas y compruebe estos puntos.
 
 | Empresa | Dónde | Qué se ve | Punto débil para nosotros |
 | --- | --- | --- | --- |
+| **Eurogruas** | Sevilla y otras delegaciones | Grúas de hasta 1.000–1.350 t; en sus catálogos dice que ha hecho «ampliaciones, revamping y **paradas de mantenimiento** para Repsol, Cepsa, Galp, BP» | **Es el rival directo**: ya se vende como especialista en paradas en toda España. Hay que competir con contenido mejor y trabajos reales |
+| **Grúas Aguilar** (gruasaguilar.com) | Madrid, con delegaciones | Web en WordPress con Yoast: una página por servicio, **una página por delegación** («alquiler grúas de gran tonelaje en Madrid»), proyectos con su propia URL, blog, preguntas frecuentes y versiones en catalán e inglés. No tiene delegación en Ciudad Real y no habla de refinerías ni de paradas | Es un buen modelo de estructura, pero no compite por el término «paradas» |
+| Mammoet, Sarens | Multinacionales | Grandes izados en refinerías españolas (por ejemplo, Cepsa) | Compiten en los izados más grandes; en grúas para turnos de parada hay sitio para empresas medianas |
+| *Empresas de la zona de Ciudad Real* | | *Compiten por trabajos cercanos, no por el objetivo nacional* | |
 | **Montaga** (Montajes Agapito SL) | Polígono Sepes, **Puertollano** | Alquiler de grúas telescópicas, todoterreno y sobre camión; en su objeto social figuran mantenimiento de plantas y grúas de gran tonelaje | En los buscadores aparece sobre todo en directorios, no con páginas propias de paradas |
 | **Grúas y Transportes Emilio Aguilar** | Puertollano / Ruidera | Ficha en Páginas Amarillas: grúas hidráulicas, gran tonelaje, camiones grúa, minigrúas | Solo está en directorios |
 | **Grúas Autopropulsadas Vigo** | Ctra. de Valdepeñas, **Ciudad Real** | Alquiler de grúas, camiones pluma y plataformas, como Cambronero | En los buscadores solo aparece su ficha de empresa |
-| **Eurogruas** | Sevilla y otras delegaciones, no en Puertollano | Grúas de hasta 1.000–1.350 t; en sus catálogos dice que ha hecho «ampliaciones, revamping y **paradas de mantenimiento** para Repsol, Cepsa, Galp, BP» | Es el rival en paradas grandes, pero no es de la zona: la cercanía es nuestro argumento |
-| **Grúas Aguilar** (gruasaguilar.com) | Madrid, con delegaciones | Web en WordPress con Yoast: una página por servicio, **una página por delegación** («alquiler grúas de gran tonelaje en Madrid»), proyectos con su propia URL, blog, preguntas frecuentes y versiones en catalán e inglés. No tiene delegación en Ciudad Real y no habla de refinerías ni de paradas | Es un buen modelo de estructura, pero no compite por el término «paradas» |
-| Mammoet, Sarens | Multinacionales | Grandes izados en refinerías españolas (por ejemplo, Cepsa) | No compiten en grúas para turnos de parada a escala local |
 
 **Lo que hacen bien los mejores (y nos falta):**
-- Una página por servicio **y** una página por zona.
+- Una página por servicio.
 - Cada proyecto en su propia URL, con título descriptivo («Sacar tuneladora en Madrid con grúas LTM 1500»).
 - Blog con artículos que responden dudas reales.
 - Preguntas frecuentes.
 
 **Lo que nadie hace bien (nuestra oportunidad):**
 - Una página dedicada a **grúas para paradas de planta**.
-- Una página de **grúas en Puertollano** de una empresa con base en la zona.
+- Mostrar **trabajos industriales en distintas plantas de España**, para que se vea que la empresa trabaja en todo el país.
 - Contar la **seguridad y la ingeniería de izados** con detalle pensado para el cliente industrial.
 
 ---
@@ -74,7 +75,7 @@ No ha sido posible abrir las webs de los competidores desde aquí. Lo de abajo s
 | 3 | **`/clientes` tiene muy poco texto** (unas 110 palabras) y es la página que debería hablar de refinerías | `/clientes` | Ampliarla y convertirla en la entrada a las páginas de sector (sección 5.3) |
 | 4 | **Fichas de máquinas con poco texto** | `/maquinaria/gruas-de-celosia` (≈210 palabras), `/maquinaria/plataformas-elevadoras` (≈180) | Añadir para qué se usan en industria, tablas de capacidad y preguntas frecuentes |
 | 5 | **Faltan datos estructurados de empresa** (`LocalBusiness`/`Organization`: nombre, dirección, teléfono, horario, zona de servicio) | Todas las páginas (solo `/gruas-torre` tiene) | Añadirlos en la plantilla común `Base.astro` |
-| 6 | **El H1 de la portada es muy largo** y mezcla la marca con el eslogan | `/` | Dejar en el H1 «Alquiler de grúas con operador en Ciudad Real y toda España» y poner el eslogan fuera del H1 |
+| 6 | **El H1 de la portada es muy largo**, mezcla la marca con el eslogan y empieza por «Ciudad Real» | `/` | Dejar en el H1 «Alquiler de grúas con operador para la industria y la obra en toda España» y poner el eslogan fuera del H1 |
 | 7 | **La portada no menciona industria** en el título ni en la descripción | `/` | Ver la propuesta de la sección 5.6 |
 | 8 | Los bloques del pie («Aquí nos tienes», «Cuéntanos tu maniobra») son H2 en todas las páginas | Plantilla | Cambiarlos a texto normal o a `<p>` con estilo, para que los encabezados de cada página sean solo los suyos |
 | 9 | En la portada hay 56 imágenes con `alt` vacío | `/` | Revisar: si son decorativas está bien; si son máquinas o clientes, ponerles una descripción |
@@ -91,11 +92,10 @@ Las URLs actuales **no se tocan**. Se añaden estas:
 | URL nueva | Búsqueda principal | Prioridad |
 | --- | --- | --- |
 | **`/paradas-y-mantenimiento-industrial`** | grúas para paradas de planta · grúas mantenimiento industrial | ★★★ |
-| **`/gruas-puertollano`** | grúas Puertollano · alquiler grúas Puertollano | ★★★ |
 | `/sectores/refinerias-y-petroquimica` | grúas refinería · grúas petroquímica | ★★★ |
 | `/sectores/energia` | grúas parques eólicos / fotovoltaica / subestaciones / hidrógeno | ★★ |
 | `/sectores/cementeras-e-industria` | grúas para cementeras · montaje industrial | ★★ |
-| `/trabajos-realizados/<trabajo>` (uno por trabajo real) | «parada de [unidad] con grúa de 700 t en Puertollano»… | ★★★ |
+| `/trabajos-realizados/<trabajo>` (uno por trabajo real) | «parada de [unidad] con grúa de 700 t en una refinería»… | ★★★ |
 | `/seguridad-y-certificaciones` (opcional) | Para confianza, no para búsquedas | ★★ |
 
 `/clientes` se mantiene y pasa a enlazar a las tres páginas de `/sectores/…`.
@@ -105,12 +105,12 @@ Las URLs actuales **no se tocan**. Se añaden estas:
 ### 5.2 Página estrella: `/paradas-y-mantenimiento-industrial`
 
 **Título (title):** Grúas para paradas de planta y mantenimiento industrial | Grúas Cambronero
-**Descripción (meta description):** Grúas con operador para paradas de planta, revamping y mantenimiento en refinerías, petroquímicas y plantas industriales. Autopropulsadas hasta 700 t y celosía de 750 t, a 40 km de Puertollano.
+**Descripción (meta description):** Grúas con operador para paradas de planta, revamping y mantenimiento en refinerías, petroquímicas y plantas industriales. Autopropulsadas hasta 700 t y celosía de 750 t en toda España.
 
 **H1:** Grúas para paradas de planta y mantenimiento industrial.
 
 **Entradilla:**
-> Una parada se planifica durante meses y se ejecuta en semanas. No hay margen para una grúa que no llega, un operador que no conoce la planta o una maniobra sin estudiar. En Grúas Cambronero llevamos más de 50 años trabajando en el complejo industrial de Puertollano y en plantas de toda España, con grúas propias de 7 a 750 toneladas, operadores con experiencia en entorno industrial y cada izado calculado en 3D antes de entrar en la planta.
+> Una parada se planifica durante meses y se ejecuta en semanas. No hay margen para una grúa que no llega, un operador que no conoce la planta o una maniobra sin estudiar. En Grúas Cambronero llevamos más de 50 años trabajando en refinerías, plantas químicas, centrales y fábricas de toda España, con grúas propias de 7 a 750 toneladas, operadores con experiencia en entorno industrial y cada izado calculado en 3D antes de entrar en la planta.
 
 **H2: Qué hacemos en una parada**
 - Desmontaje y montaje de equipos: intercambiadores, haces tubulares, columnas, reactores, internos de torre.
@@ -127,11 +127,12 @@ Tabla breve: autopropulsadas de 7 a 700 t · grúas industriales de 25, 40 y 70 
 Plan de izado en 3D: posición de la grúa, presión sobre el terreno, interferencias con racks y tuberías, eslingado y capacidad. Enlace a `/proyectos`.
 
 **H2: Seguridad y documentación**
-> Trabajamos con el objetivo de cero accidentes. Entregamos la documentación de coordinación de actividades empresariales (CAE), los certificados de las grúas y de los operadores **[carné de operador de grúa móvil autopropulsada, formación en riesgo químico / ATEX, CONFIRMAR]** y los seguros **[CONFIRMAR importes]**. **[ISO 9001 / 14001 / 45001: CONFIRMAR si las tienen]**. **[Proveedor homologado de Repsol: CONFIRMAR]**.
+> Trabajamos con el objetivo de cero accidentes. Entregamos la documentación de coordinación de actividades empresariales (CAE), los certificados de las grúas y de los operadores **[carné de operador de grúa móvil autopropulsada, formación en riesgo químico / ATEX, CONFIRMAR]** y los seguros **[CONFIRMAR importes]**. **[ISO 9001 / 14001 / 45001: CONFIRMAR si las tienen]**. **[Plantas o empresas en las que son proveedor homologado: CONFIRMAR]**.
 
-**H2: Por qué una empresa de grúas de la zona**
-- A 40 km del complejo de Puertollano: grúas de reserva en horas, no en días.
-- Operadores que ya conocen las plantas, los accesos y las normas del complejo **[CONFIRMAR]**.
+**H2: Por qué Grúas Cambronero**
+- Flota propia de 7 a 750 t: todas las grúas de la parada con un solo proveedor.
+- Operadores acostumbrados a trabajar en planta, con permisos de trabajo y normas de seguridad de cada cliente **[CONFIRMAR]**.
+- Desplazamos la flota a cualquier punto de España **[CONFIRMAR plantas o zonas donde ya han trabajado]**.
 - Una sola empresa para grúas, transporte especial y plataformas.
 
 **H2: Trabajos en paradas** → 3 tarjetas que enlazan a `/trabajos-realizados/…` (sección 5.5).
@@ -156,7 +157,7 @@ Se mantienen las 5 tarjetas, pero cada una con 2–3 frases y un enlace a su pá
 Entradilla propuesta:
 > Más de 50 años moviendo cargas para la industria: paradas y mantenimiento en refinerías y plantas químicas, montaje de parques eólicos y fotovoltaicos, cementeras y grandes obras de ingeniería civil en toda España.
 
-Logos de clientes: **solo con permiso por escrito** de cada empresa (sobre todo Repsol: su marca no se puede usar sin autorización).
+Logos de clientes: **solo con permiso por escrito** de cada empresa (las marcas de las grandes industriales no se pueden usar sin autorización).
 
 ### 5.4 Páginas de sector (`/sectores/…`)
 
@@ -165,11 +166,11 @@ Cada una con unas 600–900 palabras y la misma estructura: qué trabajos hacemo
 **`/sectores/refinerias-y-petroquimica`**
 - Título: Grúas para refinerías y plantas petroquímicas | Grúas Cambronero
 - H1: Grúas para refinerías y plantas petroquímicas.
-- Contenido: paradas, revamping, sustitución de equipos, trabajo en zonas clasificadas **[ATEX, CONFIRMAR]**, permisos de trabajo, convivencia con la planta en marcha. Mencionar Puertollano como base.
+- Contenido: paradas, revamping, sustitución de equipos, trabajo en zonas clasificadas **[ATEX, CONFIRMAR]**, permisos de trabajo, convivencia con la planta en marcha.
 
 **`/sectores/energia`**
 - Título: Grúas para parques eólicos, fotovoltaica y subestaciones | Grúas Cambronero
-- Contenido: montaje y mantenimiento de aerogeneradores (celosía de 750 t), transformadores en subestaciones, plantas fotovoltaicas, y la planta de hidrógeno verde de Puertollano **[si han trabajado allí, CONFIRMAR]**.
+- Contenido: montaje y mantenimiento de aerogeneradores (celosía de 750 t), transformadores en subestaciones, plantas fotovoltaicas, y plantas de hidrógeno **[si han trabajado en alguna, CONFIRMAR]**.
 
 **`/sectores/cementeras-e-industria`**
 - Título: Grúas para cementeras y montaje industrial | Grúas Cambronero
@@ -190,7 +191,7 @@ Modelo de URL y título:
 
 | URL | Cambio |
 | --- | --- |
-| `/` | **Título:** «Alquiler de grúas con operador en Ciudad Real · Industria y obra \| Grúas Cambronero». **Descripción:** «Grúas con operador de 7 a 750 t para paradas de planta, industria y obra civil. Camiones pluma, transporte especial y plataformas. Ciudad Real, Puertollano y toda España.» Añadir un bloque «Paradas y mantenimiento industrial» como **primer servicio** de la lista, con enlace a la página nueva. |
+| `/` | **Título:** «Alquiler de grúas con operador para industria y obra en toda España \| Grúas Cambronero». **Descripción:** «Grúas con operador de 7 a 750 t para paradas de planta, mantenimiento industrial y obra civil. Camiones pluma, transporte especial y plataformas en toda España.» Añadir un bloque «Paradas y mantenimiento industrial» como **primer servicio** de la lista, con enlace a la página nueva. |
 | `/servicios` | Añadir la sección «Paradas y mantenimiento industrial» la primera, y poner «Refino y petroquímica» la primera en la lista de sectores. |
 | `/maquinaria/gruas-autopropulsadas` | Párrafo «En la industria»: las grúas industriales de 25–70 t para moverse dentro de la planta y la de 700 t para los izados críticos. Añadir 3–4 preguntas frecuentes. |
 | `/maquinaria/gruas-de-celosia` | Ampliar a 500+ palabras: refinerías, eólica, montaje y transporte de la celosía, superficie necesaria, preguntas frecuentes. |
@@ -199,61 +200,48 @@ Modelo de URL y título:
 
 ---
 
-## 6. Página local: `/gruas-puertollano`
+## 6. Fuera de la web (tan importante como la web)
 
-Es lo que buscará un contratista de fuera que llega a una parada. Tiene que ser **útil de verdad**, no una copia de la portada cambiando la ciudad (Google penaliza ese tipo de páginas).
-
-- **Título:** Alquiler de grúas en Puertollano con operador | Grúas Cambronero
-- **Descripción:** Grúas autopropulsadas, de celosía y camiones pluma en Puertollano y su complejo industrial. Base en Ciudad Real, a 40 km: servicio rápido para paradas, obras y montajes.
-- **H1:** Alquiler de grúas en Puertollano.
-- **Contenido:** distancia y tiempo desde nuestra base, trabajos en el complejo industrial y en el polígono, qué grúas desplazamos normalmente, cómo pedir grúas para una parada, mapa, preguntas frecuentes («¿cuánto tardáis en llegar a Puertollano?»), y trabajos hechos en la zona.
-
-Si funciona, se puede repetir con criterio (por ejemplo, Almadén, Valdepeñas o Manzanares) **solo** donde haya trabajos reales que contar.
-
----
-
-## 7. Fuera de la web (tan importante como la web)
-
-1. **Perfil de Empresa de Google** (Google Business Profile): categorías «Servicio de alquiler de grúas» y «Servicio de grúas», fotos de la flota en plantas, y pedir reseñas a contratistas y clientes. Es lo que sale en el mapa al buscar «grúas Puertollano».
+1. **Perfil de Empresa de Google** (Google Business Profile): categorías «Servicio de alquiler de grúas» y «Servicio de grúas», fotos de la flota en plantas, y pedir reseñas a contratistas y clientes. La ficha de Google lleva la dirección de Ciudad Real porque es donde está la empresa, pero en «zona de servicio» se pone toda España.
 2. **Directorios donde ya salen los competidores:** Páginas Amarillas, proveedores.com, QDQ, Empresite. Mismo nombre, dirección y teléfono en todos.
 3. **LinkedIn de empresa:** publicar cada trabajo industrial (con permiso). Allí están los jefes de parada y las ingenierías.
-4. **Registro de proveedores de Repsol** y de los grandes contratistas que trabajan en las paradas **[CONFIRMAR en cuáles están ya]**. No es SEO, pero es por donde entra el trabajo.
-5. **Prensa local:** cada parada de Repsol sale en La Cerca, Mi Ciudad Real o El Periódico de la Energía. Una nota de prensa o una entrevista que enlace a la web da autoridad.
+4. **Registros de proveedores** de las grandes industriales (petroleras, químicas, eléctricas, cementeras) y de los contratistas que trabajan en sus paradas **[CONFIRMAR en cuáles están ya]**. No es SEO, pero es por donde entra el trabajo.
+5. **Prensa del sector:** Interempresas, El Periódico de la Energía, revistas de elevación y prensa de las zonas industriales donde trabajéis. Una nota de prensa o una entrevista que enlace a la web da autoridad.
 
 ---
 
-## 8. Datos que hay que pedir al propietario
+## 7. Datos que hay que pedir al propietario
 
 - [ ] ¿Qué clientes industriales podemos **nombrar** en la web? ¿Tenemos permiso para usar los logos?
-- [ ] ¿Son **proveedor homologado** de Repsol u otras plantas? ¿Desde cuándo?
+- [ ] ¿En qué empresas o plantas son **proveedor homologado**? ¿Desde cuándo?
 - [ ] Certificados: ISO 9001, 14001, 45001; formación de operadores (riesgo químico, ATEX, espacios confinados…).
 - [ ] ¿Trabajan en turnos de 24 h en las paradas? ¿Cuántas grúas han llegado a tener a la vez en una parada?
 - [ ] De 5 a 10 trabajos industriales con fotos (ver sección 5.5).
-- [ ] ¿Han trabajado en la planta de hidrógeno de Puertollano, en fotovoltaica o en subestaciones?
+- [ ] ¿En qué plantas y zonas de España han trabajado (refinerías, químicas, centrales, cementeras)? ¿Hidrógeno, fotovoltaica o subestaciones?
 - [ ] ¿Hay una persona de contacto para paradas (nombre y móvil)?
 
 ---
 
-## 9. Orden de trabajo propuesto
+## 8. Orden de trabajo propuesto
 
 | Fase | Qué | Cuándo |
 | --- | --- | --- |
-| 1 | Pedir los datos de la sección 8 | Ya |
+| 1 | Pedir los datos de la sección 7 | Ya |
 | 2 | Arreglos técnicos: datos estructurados de empresa, H1 de la portada, H2 del pie y «Lorem ipsum» | Antes de publicar la web |
 | 3 | `/paradas-y-mantenimiento-industrial` + cambios en `/`, `/servicios` y `/clientes` | Antes de publicar la web (fecha límite: 28/04/2027) |
-| 4 | `/gruas-puertollano` + 3 trabajos industriales | Con la publicación o justo después |
+| 4 | 3 trabajos industriales en plantas de distintas zonas de España | Con la publicación o justo después |
 | 5 | Páginas de `/sectores/…` y ampliar las fichas de maquinaria | 1–2 meses después |
 | 6 | Perfil de Google, directorios y LinkedIn | En paralelo |
 | 7 | Revisar en Search Console qué búsquedas traen visitas y ajustar textos | Cada mes |
 
 ---
 
-## 10. Límites de esta auditoría
+## 9. Límites de esta auditoría
 
 - **No hay datos de volumen de búsqueda** (hace falta Google Keyword Planner o Search Console). En este sector las búsquedas son pocas pero valen mucho: un solo contrato de parada compensa todo el trabajo. Cuando la web esté publicada, Search Console dirá qué funciona.
 - Las webs de Montaga, Eurogruas, Grúas Vigo, Sarens y Grúas Aguado no se han podido abrir desde aquí; lo que se dice de ellas viene de buscadores y directorios.
 
 ### Fuentes
-- Paradas de Repsol en Puertollano: [La Cerca: parada de destilación, más de 40 M €](https://www.lacerca.com/noticias/ciudad_real/repsol-puertollano-parada-destilacion-inversion-40-millones-euros-789243-1.html) · [El Periódico de la Energía: mayor parada, 660.000 horas](https://elperiodicodelaenergia.com/repsol-acometera-mayor-parada-tecnica-puertollano-660-000-horas-120-millones/) · [Mi Ciudad Real: grúas de 30 a 500 t en la parada de Repsol Química](https://www.miciudadreal.es/2021/05/21/puertollano-75-profesionales-garantizan-la-seguridad-de-la-parada-de-repsol-quimica-durante-las-24-horas-del-dia/) · [Interempresas: la mayor parada del complejo](https://www.interempresas.net/Estaciones-servicio/542012-Repsol-inicia-la-mayor-parada-del-Complejo-Industrial-de-Puertollano.html) · [ENCLM: 25 M € en paradas](https://www.encastillalamancha.es/ciudad-real/repsol-invertira-25-millones-en-las-paradas-de-varias-unidades-de-su-complejo-industrial-en-puertollano/)
+- Cifras de paradas publicadas (ejemplos de Puertollano): [La Cerca: parada de destilación, más de 40 M €](https://www.lacerca.com/noticias/ciudad_real/repsol-puertollano-parada-destilacion-inversion-40-millones-euros-789243-1.html) · [El Periódico de la Energía: mayor parada, 660.000 horas](https://elperiodicodelaenergia.com/repsol-acometera-mayor-parada-tecnica-puertollano-660-000-horas-120-millones/) · [Mi Ciudad Real: grúas de 30 a 500 t en la parada de Repsol Química](https://www.miciudadreal.es/2021/05/21/puertollano-75-profesionales-garantizan-la-seguridad-de-la-parada-de-repsol-quimica-durante-las-24-horas-del-dia/) · [Interempresas: la mayor parada del complejo](https://www.interempresas.net/Estaciones-servicio/542012-Repsol-inicia-la-mayor-parada-del-Complejo-Industrial-de-Puertollano.html) · [ENCLM: 25 M € en paradas](https://www.encastillalamancha.es/ciudad-real/repsol-invertira-25-millones-en-las-paradas-de-varias-unidades-de-su-complejo-industrial-en-puertollano/)
 - Competencia: [Montaga en proveedores.com](https://www.proveedores.com/proveedores/montaga/) · [Montajes Agapito SL](https://ranking-empresas.eleconomista.es/MONTAJES-AGAPITO.html) · [Grúas Autopropulsadas Vigo](https://empresite.eleconomista.es/GRUAS-AUTOPROPULSADAS-VIGO.html) · [Páginas Amarillas: elevación en Puertollano](https://www.paginasamarillas.es/a/alquiler-de-aparato-de-elevacion/ciudad-real/puertollano/) · [Catálogo de Eurogruas (paradas para Repsol y Cepsa)](https://ieferia.interempresas.net/FeriaVirtual/Catalogos_y_documentos/150416/EHL2014.pdf) · [Flota de Eurogruas (Liebherr)](https://www.liebherr.com/es-cl/n/eurogruas-moderniza-su-flota-de-grúas-móviles-en-españa-con-nueve-grúas-liebherr-nuevas-24391-4985616) · [gruasaguilar.com](https://gruasaguilar.com/)
 - Contexto de paradas: [Repsol Tarragona, diario de la gran parada](https://tarragona.repsol.es/content/dam/repsol-complejos-industriales/tarragona/gp2024-gran-parada-opsm-y-derivados/diarios/20240213%20Parada%20News%2029.pdf) · [Mateco: paradas técnicas](https://www.interempresas.net/Elevacion/393705-Mateco-ofrece-una-solucion-completa-para-las-paradas-tecnicas.html)
