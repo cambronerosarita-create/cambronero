@@ -72,7 +72,7 @@ Texto: Trabajamos con el objetivo de cero accidentes. Entregamos la documentaci�
 Fila de sellos con huecos marcados: **[ISO 9001]** **[ISO 14001]** **[ISO 45001]** **[Formación ATEX / riesgo químico]** **[Proveedor homologado en…]**.
 
 **Bloque 6 · H2: Sectores en los que trabajamos**
-Tarjetas que enlazan a: Refino y química · Energía · Construcción industrial · (más adelante: Cementeras y gran industria · Obra civil).
+Tarjetas que enlazan a: Refinerías y petroquímica · Energía · Construcción industrial · (más adelante: Cementeras y gran industria · Obra civil).
 
 **Bloque oculto · H2: Trabajos industriales** (3 tarjetas vacías, preparadas).
 
@@ -88,11 +88,11 @@ Tarjetas que enlazan a: Refino y química · Energía · Construcción industria
 
 ---
 
-## Página 2 · `/sectores/refino-y-quimica`
+## Página 2 · `/sectores/refinerias-y-petroquimica`
 
 - **Title:** Grúas para refinerías y plantas químicas: paradas y revamping | Grúas Cambronero
 - **Meta description:** Grúas de 7 a 750 t para paradas programadas, revamping y mantenimiento en refinerías, petroquímicas y plantas químicas de toda España. Plan de izado en 3D y operadores con experiencia en planta.
-- **Breadcrumb:** Inicio / Clientes / Refino y química
+- **Breadcrumb:** Inicio / Clientes / Refinerías y petroquímica
 - **H1:** Grúas para refinerías y plantas químicas.
 - **Entradilla:** En una refinería o una planta química cada hora de parada cuesta dinero y cada maniobra se hace junto a equipos en servicio. Ponemos grúas, operadores y planificación para que los izados salgan a la primera.
 
@@ -192,7 +192,7 @@ Texto: un solo proveedor para traer la pieza en góndola o tráiler, descargarla
 - **Breadcrumb:** Inicio / Clientes
 - **H1:** Sectores en los que trabajamos.
 - **Entradilla:** Más de 50 años moviendo cargas para la industria en toda España: paradas y mantenimiento en refinerías y plantas químicas, montajes eólicos y de transformadores, construcción de plantas y naves industriales, cementeras y obra civil.
-- **Tarjetas grandes**, una por sector y en este orden, con 2–3 frases, ilustración y enlace «Ver sector →»: Refino y química · Energía · Construcción industrial · Cementeras y gran industria · Obra civil. Las dos últimas, de momento sin enlace o con «Próximamente».
+- **Tarjetas grandes**, una por sector y en este orden, con 2–3 frases, ilustración y enlace «Ver sector →»: Refinerías y petroquímica · Energía · Construcción industrial · Cementeras y gran industria · Obra civil. Las dos últimas, de momento sin enlace o con «Próximamente».
 - **Sin logos de clientes** hasta tener permiso por escrito.
 - Cierre: «¿Trabajamos juntos? Te asesoramos.»
 

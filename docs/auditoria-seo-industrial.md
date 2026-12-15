@@ -100,6 +100,39 @@ No ha sido posible abrir las webs de los competidores desde aquí. Como el objet
 
 ---
 
+### 3.1 Qué URLs tiene la competencia (leído de sus sitemaps, 15/12/2026)
+
+| Empresa | Cómo organiza las URLs | Ejemplos reales | Valoración |
+| --- | --- | --- | --- |
+| **Grúas Aguilar** | Servicio en carpeta, proyectos por tipo, una página por delegación, blog | `/servicios/gruas-moviles/` · `/servicios/gruas-sobre-cadenas/` · `/ingenieria/` · `/proyectos/edificacion/cambio-de-equipos-en-papelera/` · `/delegaciones/alquiler-gruas-de-gran-tonelaje-en-madrid/` · `/entradas-del-blog/…` | **La mejor**, sobre todo por el texto: 1.400–2.250 palabras por página y títulos bien escritos («Alquiler Grúas móviles autopropulsadas»). **No tiene páginas de sector** |
+| **Grúas Altés** | Sectores en URLs planas con prefijo `sector-`, y muchas páginas por ciudad | `/sector-industrial/` · `/sector-petroquimico/` · `/sector-energetico-y-renovables/` · `/sector-obra-civil-y-obra-publica/` · `/alquiler-gruas-telescopicas-tarragona/` · `/gruas-cambrils/` | **La única con páginas de sector**, pero flojas: unas 250 palabras, sin H1 y con el título en mayúsculas («SECTOR PETROQUÍMICO \| Gruas Altés»). Se centra en Tarragona y Barcelona |
+| **Gruinsa** | Todo plano: cada proyecto es una URL suelta junto a los servicios | `/servicios/` · `/soluciones-de-ingenieria/` · `/certificaciones/` · `/desmontaje-de-alta-complejidad/` · `/montaje-de-puente-grua/` · `/potencia-y-precision-en-la-planta-solar-de-totana/` | Tiene página de certificaciones y proyectos con buen texto (≈800 palabras), pero títulos genéricos («Servicios - Gruinsa») y sin páginas de sector |
+| **Eurogruas** | Joomla con `index.php` y números en los proyectos | `/index.php/montaje-eolico` · `/index.php/proyectos/36-planta-hidrogeno-10-mw-montaje-de-electrolizadores` · `/index.php/contacto-localizacion-gruas-y-transportes-especiales-huelva` | **Floja en SEO** pese a ser la más grande: URLs con `index.php`, proyectos de unas 200 palabras sin H1, sin páginas de sector |
+| **Montaga** | Servicios planos; las grúas son un servicio más (también hacen andamios, limpieza industrial, aislamiento, taller) | `/alquiler-de-gruas/` · `/limpieza-industrial/` · `/montaje-de-andamios/` · noticias como `/volteo-de-la-caldera-de-biomasa/` | Contratista de mantenimiento industrial más que empresa de grúas; página de grúas de unas 260 palabras |
+
+**Conclusiones:**
+1. **Nadie tiene una página principal de grúas para la industria.** `/gruas-para-la-industria` no tiene rival directo.
+2. **Solo Altés trabaja por sectores**, y con páginas muy cortas. Unas páginas de sector de 600–900 palabras con H1, preguntas frecuentes y enlaces a la flota ya serían las mejores del grupo.
+3. **Lo que más diferencia a Aguilar no son las URLs, sino la cantidad y la calidad del texto.** Nuestras fichas de maquinaria tienen 200–340 palabras, frente a sus 2.000 palabras: ahí está la mayor desventaja.
+4. **Las páginas por ciudad son lo habitual** (Aguilar, Altés, Eurogruas), pero no encajan con la decisión de trabajar en toda España sin vincularse a una ciudad, así que no las copiamos.
+
+### 3.2 ¿Son las mejores URLs para nosotros?
+
+Reglas que cumplen todas las propuestas: cortas, en minúsculas, con guiones, sin tildes ni `index.php`, con la palabra que se busca y sin barra final, como el resto de la web.
+
+| Propuesta | Veredicto | Motivo |
+| --- | --- | --- |
+| `/gruas-para-la-industria` | **Se queda** | «grúas para la industria» aparece en el autocompletado de Google y nadie tiene esa página |
+| `/sectores/refino-y-quimica` | **Cambiar a `/sectores/refinerias-y-petroquimica`** | «refino» casi no se usa al buscar; «refinería» y «petroquímica» sí, y son las palabras de la competencia (Altés: `/sector-petroquimico/`) y de la prensa. La química se nombra dentro de la página |
+| `/sectores/energia` | **Se queda** | Corta y clara; las búsquedas concretas (grúas eólicas, transformadores) van en el título y el texto |
+| `/sectores/construccion-industrial` | **Se queda** | Coincide con lo que dice el propietario y con «montajes industriales» |
+| Portada de sectores en `/clientes` | **Recomendable: pasarla a `/sectores`** con redirección permanente desde `/clientes` | Así la carpeta tiene su propia portada y la ruta de migas queda «Inicio / Sectores / Energía». Nadie busca «clientes», y la redirección conserva lo que tenga posicionado. **[DECIDE LA USUARIA: cambia la decisión de mantener todas las URLs actuales]** |
+| `/trabajos-realizados/<trabajo>` | **Se queda** | La dirección describe el trabajo: `/trabajos-realizados/cambio-de-transformador-subestacion-grua-400-t`. No hace falta una carpeta por tipo, como Aguilar, hasta que haya muchos |
+| `/plan-de-izado` | **Se queda** | Coincide exactamente con la búsqueda «plan de izado» |
+| Fichas `/maquinaria/…` | **Se quedan las URLs**; lo que hay que cambiar es el texto | Ver la conclusión 3 |
+
+---
+
 ## 4. Auditoría de la web nueva (lo que hay ahora)
 
 ### 4.1 Lo que está bien
@@ -135,7 +168,7 @@ Las URLs actuales **no se tocan**. Se añaden estas:
 | --- | --- | --- |
 | **`/gruas-para-la-industria`** | grúas de gran tonelaje para la industria · grúas para montajes industriales · montaje y desmontaje de maquinaria industrial · (paradas, mantenimiento industrial) | ★★★ |
 | `/plan-de-izado` (guía) | plan de izado · plan de izado de cargas · normativa · ejemplo | ★★ |
-| `/sectores/refino-y-quimica` | (poca búsqueda: página para convencer) · paradas de refinería · revamping | ★★★ |
+| `/sectores/refinerias-y-petroquimica` | (poca búsqueda: página para convencer) · paradas de refinería · revamping | ★★★ |
 | `/sectores/energia` | grúas eólicas · montaje de aerogeneradores · transporte de transformadores de potencia | ★★★ |
 | `/sectores/construccion-industrial` | montaje de estructuras metálicas · montaje de prefabricados de hormigón · grúas para naves industriales · montaje de silos metálicos | ★★★ |
 | `/sectores/cementeras-y-gran-industria` | (poca búsqueda) · cementeras, siderurgia, papeleras | ★★ |
@@ -200,7 +233,7 @@ Extensión recomendada: **900–1.300 palabras**.
 
 **Título:** Grúas por sectores: refino, energía, construcción industrial y obra civil | Grúas Cambronero
 **H1:** Sectores en los que trabajamos.
-Una tarjeta por sector, con 2–3 frases y enlace a su página. Orden: **Refino y química**, **Energía**, **Construcción industrial**, **Cementeras y gran industria**, **Obra civil**. «Ingenierías» deja de ser sector: es un tipo de cliente que aparece en todos, y su sitio natural es `/proyectos`.
+Una tarjeta por sector, con 2–3 frases y enlace a su página. Orden: **Refinerías y petroquímica**, **Energía**, **Construcción industrial**, **Cementeras y gran industria**, **Obra civil**. «Ingenierías» deja de ser sector: es un tipo de cliente que aparece en todos, y su sitio natural es `/proyectos`.
 Entradilla propuesta:
 > Más de 50 años moviendo cargas para la industria: paradas y mantenimiento en refinerías y plantas químicas, montaje de parques eólicos y fotovoltaicos, cementeras y grandes obras de ingeniería civil en toda España.
 
@@ -212,7 +245,7 @@ Logos de clientes: **solo con permiso por escrito** de cada empresa (las marcas 
 
 | Página | Búsquedas reales que puede captar | Qué contar |
 | --- | --- | --- |
-| **`/sectores/refino-y-quimica`** | Casi ninguna: es la página que **convence** a quien ya nos busca (jefes de parada, compras, contratistas) | Paradas programadas y técnicas, revamping, sustitución de intercambiadores, columnas y reactores, trabajo con la planta en marcha, permisos de trabajo, zonas clasificadas **[ATEX, CONFIRMAR]** |
+| **`/sectores/refinerias-y-petroquimica`** | Casi ninguna: es la página que **convence** a quien ya nos busca (jefes de parada, compras, contratistas) | Paradas programadas y técnicas, revamping, sustitución de intercambiadores, columnas y reactores, trabajo con la planta en marcha, permisos de trabajo, zonas clasificadas **[ATEX, CONFIRMAR]** |
 | **`/sectores/energia`** | grúas eólicas · montaje de aerogeneradores · grúas para parques eólicos · transporte de transformadores de potencia · izado de transformador | Montaje y mantenimiento de aerogeneradores (celosía de 750 t), cambio de transformadores en subestaciones, fotovoltaica, centrales, hidrógeno **[CONFIRMAR en cuáles han trabajado]** |
 | **`/sectores/construccion-industrial`** | montaje de estructuras metálicas · montaje de prefabricados de hormigón · montaje de pilares prefabricados · grúas para naves industriales · montaje de silos metálicos | Montaje de naves y plantas nuevas: estructura metálica, prefabricados, cubiertas, silos, depósitos y equipos. Es la «construcción industrial» que dice el propietario |
 | **`/sectores/cementeras-y-gran-industria`** | Poca búsqueda | Paradas de horno, virolas, molinos, siderurgia, papeleras, alimentación, depuradoras **[solo los sectores donde haya trabajos reales]** |
@@ -281,7 +314,7 @@ Modelo de URL y título:
 - [ ] ¿Trabajan en turnos de 24 h en las paradas? ¿Cuántas grúas han llegado a tener a la vez en una parada?
 - [ ] ¿Hay fotos o datos de trabajos industriales antiguos (móviles de operadores, correos, redes, web antigua)? Desde ya, recoger fotos y una ficha corta en cada trabajo (ver sección 5.5).
 - [ ] ¿En qué plantas y zonas de España han trabajado (refinerías, químicas, centrales, cementeras)? ¿Hidrógeno, fotovoltaica o subestaciones?
-- [ ] **Por sector**, ¿qué trabajos tienen para enseñar? Refino y química, energía (eólica, subestaciones, fotovoltaica), construcción industrial (naves, estructura metálica, prefabricados, silos), cementeras y gran industria, obra civil (puentes). ¿Qué sector da más dinero después de las paradas?
+- [ ] **Por sector**, ¿qué trabajos tienen para enseñar? Refinerías y petroquímica, energía (eólica, subestaciones, fotovoltaica), construcción industrial (naves, estructura metálica, prefabricados, silos), cementeras y gran industria, obra civil (puentes). ¿Qué sector da más dinero después de las paradas?
 - [ ] ¿Hay una persona de contacto para paradas (nombre y móvil)?
 
 ---
