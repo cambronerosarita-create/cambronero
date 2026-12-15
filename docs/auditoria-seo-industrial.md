@@ -182,7 +182,7 @@ Plan de izado en 3D: posición de la grúa, presión sobre el terreno, interfere
 - Desplazamos la flota a cualquier punto de España **[CONFIRMAR plantas o zonas donde ya han trabajado]**.
 - Una sola empresa para grúas, transporte especial y plataformas.
 
-**H2: Trabajos en paradas** → 3 tarjetas que enlazan a `/trabajos-realizados/…` (sección 5.5).
+**H2: Trabajos en paradas** → 3 tarjetas que enlazan a `/trabajos-realizados/…` (sección 5.5). **Este bloque no se publica hasta que haya trabajos reales**; mientras, la página se sostiene con el resto de apartados.
 
 **H2: Preguntas frecuentes** (con datos estructurados FAQPage, como en `/gruas-torre`):
 - ¿Trabajáis en turnos de 24 horas durante la parada?
@@ -224,9 +224,9 @@ Logos de clientes: **solo con permiso por escrito** de cada empresa (las marcas 
 - Misma estructura en todas (unas 600–900 palabras): qué hacemos en ese sector · qué máquinas usamos · seguridad y documentación propias del sector · 2–3 trabajos reales · preguntas frecuentes · llamada a la acción.
 
 **Reglas para no hacerlo mal:**
-1. **Solo sectores con trabajos reales que enseñar.** Una página de sector sin trabajos ni fotos no convence y Google la valora poco. Si de un sector no hay nada, mejor no crearla.
+1. **Sin trabajos reales todavía (situación a diciembre de 2026), las páginas se apoyan en lo que sí es cierto:** la flota, cómo se planifica cada izado, la seguridad y la documentación, qué tipo de trabajos se hacen en ese sector y preguntas frecuentes bien respondidas. Es suficiente para publicarlas. **No se inventan trabajos, clientes ni cifras.** Cada página deja preparado el bloque de trabajos, que se activa cuando haya 2–3 del sector.
 2. **Texto distinto en cada página.** Si se copia el mismo texto cambiando la palabra del sector, Google lo detecta y no posiciona ninguna.
-3. **Empezar por tres:** refino y química (dinero), energía y construcción industrial (búsquedas). Las otras dos, cuando haya trabajos para llenarlas.
+3. **Empezar por tres:** refino y química (dinero), energía y construcción industrial (búsquedas). Las otras dos, cuando haya trabajos o más que contar de esos sectores.
 
 ### 5.5 Trabajos realizados: el arma más fuerte
 
@@ -238,6 +238,17 @@ Es lo que convence a un jefe de parada y lo que más posiciona: búsquedas larga
 
 Modelo de URL y título:
 `/trabajos-realizados/parada-unidad-destilacion-grua-700-t` → «Izado con grúa de 700 t en la parada de una unidad de destilación | Grúas Cambronero».
+
+**Ahora mismo no hay trabajos reales que publicar.** Qué hacer:
+
+1. **Al publicar la web, `/trabajos-realizados` no sale** con el texto de ejemplo: se quita del menú, del pie y del sitemap y se marca como no indexable (o se borra la página de ejemplo). Se vuelve a activar cuando haya al menos 3 trabajos.
+2. **Buscar en el archivo:** fotos de trabajos de años anteriores en móviles de operadores, correos, redes sociales o la web antigua. Un trabajo de hace años sirve igual si se cuenta bien y se indica el año. **[Preguntar al propietario]**
+3. **Empezar a recoger desde ya**, en cada trabajo industrial:
+   - 4–6 fotos (la grúa montada, la pieza izada, el conjunto de la planta si se permite), siempre respetando las normas de fotos de cada planta: en muchas refinerías está prohibido sacar fotos sin permiso;
+   - una ficha de 5 líneas: fecha, tipo de planta y zona, grúa, peso y radio de la pieza, qué tenía de difícil;
+   - si se puede nombrar al cliente o no.
+   Con 3–4 de estas fichas se escribe un trabajo realizado en media hora.
+4. **Sin nombre del cliente también vale:** «Parada en una refinería del norte de España», «Cambio de transformador en una subestación de 400 kV». El tipo de planta, la grúa y el reto son lo que interesa a quien lee.
 
 ### 5.6 Cambios en páginas actuales
 
@@ -268,7 +279,7 @@ Modelo de URL y título:
 - [ ] ¿En qué empresas o plantas son **proveedor homologado**? ¿Desde cuándo?
 - [ ] Certificados: ISO 9001, 14001, 45001; formación de operadores (riesgo químico, ATEX, espacios confinados…).
 - [ ] ¿Trabajan en turnos de 24 h en las paradas? ¿Cuántas grúas han llegado a tener a la vez en una parada?
-- [ ] De 5 a 10 trabajos industriales con fotos (ver sección 5.5).
+- [ ] ¿Hay fotos o datos de trabajos industriales antiguos (móviles de operadores, correos, redes, web antigua)? Desde ya, recoger fotos y una ficha corta en cada trabajo (ver sección 5.5).
 - [ ] ¿En qué plantas y zonas de España han trabajado (refinerías, químicas, centrales, cementeras)? ¿Hidrógeno, fotovoltaica o subestaciones?
 - [ ] **Por sector**, ¿qué trabajos tienen para enseñar? Refino y química, energía (eólica, subestaciones, fotovoltaica), construcción industrial (naves, estructura metálica, prefabricados, silos), cementeras y gran industria, obra civil (puentes). ¿Qué sector da más dinero después de las paradas?
 - [ ] ¿Hay una persona de contacto para paradas (nombre y móvil)?
@@ -282,7 +293,7 @@ Modelo de URL y título:
 | 1 | Pedir los datos de la sección 7 | Ya |
 | 2 | Arreglos técnicos: datos estructurados de empresa, H1 de la portada, H2 del pie y «Lorem ipsum» | Antes de publicar la web |
 | 3 | `/gruas-para-la-industria` + cambios en `/`, `/servicios` y `/clientes` | Antes de publicar la web (fecha límite: 28/04/2027) |
-| 4 | 3 trabajos industriales en plantas de distintas zonas de España | Con la publicación o justo después |
+| 4 | Primeros trabajos realizados (del archivo o de los próximos trabajos). Activar `/trabajos-realizados` cuando haya 3 | En cuanto los haya; hasta entonces, la página queda oculta |
 | 5 | Páginas de sector: primero refino y química, energía y construcción industrial; después el resto. Ampliar las fichas de maquinaria | Las tres primeras con la publicación si hay trabajos para llenarlas; el resto, 1–2 meses después |
 | 6 | Perfil de Google, directorios y LinkedIn | En paralelo |
 | 7 | Revisar en Search Console qué búsquedas traen visitas y ajustar textos | Cada mes |
