@@ -1,0 +1,39 @@
+---
+// Carga, en este orden y en un solo script:
+//   1. Modo de consentimiento de Google con todas las señales denegadas.
+//   2. El aviso de cookies de CookieScript (actualiza el consentimiento cuando el visitante elige).
+//   3. Google Tag Manager.
+// Va lo primero del <head> para que nada se ejecute antes del consentimiento por defecto.
+const COOKIESCRIPT = 'https://cdn.cookie-script.com/s/a8871517ba740cd536cb3d2b4b514d26.js';
+const GTM = 'https://www.googletagmanager.com/gtm.js?id=GTM-PWJRZBNT';
+---
+<script is:inline define:vars={{ COOKIESCRIPT, GTM }}>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  window.gtag = gtag;
+
+  // 1. Todo denegado hasta que el visitante acepte en el aviso.
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    functionality_storage: 'denied',
+    personalization_storage: 'denied',
+    security_storage: 'denied',
+    wait_for_update: 500
+  });
+
+  // 2 y 3. Los scripts añadidos con async = false se ejecutan en el orden en que se añaden:
+  // primero el aviso, después Tag Manager, sin bloquear la carga de la página.
+  function cargar(src, atributos) {
+    var s = document.createElement('script');
+    s.src = src;
+    s.async = false;
+    for (var k in atributos) s.setAttribute(k, atributos[k]);
+    document.head.appendChild(s);
+  }
+  cargar(COOKIESCRIPT, { type: 'text/javascript', charset: 'UTF-8' });
+  cargar(GTM, {});
+  gtag('js', new Date());
+</script>

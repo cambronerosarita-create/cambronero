@@ -2,11 +2,15 @@
 
 La web envía eventos a `window.dataLayer`. Tag Manager (contenedor **GTM-PWJRZBNT**) los recoge y decide qué etiquetas se activan. El código está en `src/scripts/medicion.ts`.
 
-## Orden de carga en el `<head>` (`src/layouts/Base.astro`)
+## Orden de carga (`src/components/Consentimiento.astro`)
 
-1. **Modo de consentimiento de Google, por defecto denegado:** `ad_storage`, `ad_user_data`, `ad_personalization`, `analytics_storage` y `personalization_storage` en `denied`; `functionality_storage` y `security_storage` en `granted`; con `wait_for_update: 500`.
-2. **CookieScript**, el aviso de cookies. Actualiza el consentimiento cuando el visitante acepta o rechaza.
-3. **Google Tag Manager.**
+Un único script, el primero del `<head>`, hace en este orden:
+
+1. **Modo de consentimiento de Google con todas las señales denegadas:** `ad_storage`, `ad_user_data`, `ad_personalization`, `analytics_storage`, `functionality_storage`, `personalization_storage` y `security_storage`, con `wait_for_update: 500`.
+2. Inyecta **CookieScript**, el aviso de cookies, que actualiza el consentimiento cuando el visitante elige.
+3. Inyecta **Google Tag Manager**.
+
+Los dos scripts se añaden con `async = false`. Así el navegador los ejecuta en ese orden aunque el aviso tarde en descargarse, y no bloquean la carga de la página. Las direcciones de CookieScript y del contenedor de Tag Manager están al principio del componente.
 
 Los enlaces «Configurar cookies» (pie y política de cookies) vuelven a abrir el aviso de CookieScript.
 
