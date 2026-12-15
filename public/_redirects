@@ -1,3 +1,6 @@
-# Redirecciones de Netlify (301 = permanente).
-/inicio  /  301
-/maquinaria  /servicios  301
+# Redirecciones de Netlify (301 = permanente). El «!» hace que se apliquen aunque
+# exista el archivo: Astro genera una página de aviso en cada URL redirigida (inicio.html…)
+# y, sin «!», Netlify serviría ese archivo en vez de la redirección 301.
+/inicio  /  301!
+/maquinaria  /servicios  301!
+/clientes  /sectores  301!

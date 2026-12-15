@@ -126,7 +126,7 @@ Reglas que cumplen todas las propuestas: cortas, en minúsculas, con guiones, si
 | `/sectores/refino-y-quimica` | **Cambiar a `/sectores/refinerias-y-petroquimica`** | «refino» casi no se usa al buscar; «refinería» y «petroquímica» sí, y son las palabras de la competencia (Altés: `/sector-petroquimico/`) y de la prensa. La química se nombra dentro de la página |
 | `/sectores/energia` | **Se queda** | Corta y clara; las búsquedas concretas (grúas eólicas, transformadores) van en el título y el texto |
 | `/sectores/construccion-industrial` | **Se queda** | Coincide con lo que dice el propietario y con «montajes industriales» |
-| Portada de sectores en `/clientes` | **Recomendable: pasarla a `/sectores`** con redirección permanente desde `/clientes` | Así la carpeta tiene su propia portada y la ruta de migas queda «Inicio / Sectores / Energía». Nadie busca «clientes», y la redirección conserva lo que tenga posicionado. **[DECIDE LA USUARIA: cambia la decisión de mantener todas las URLs actuales]** |
+| Portada de sectores en `/clientes` | **Hecho (15/12/2026): pasa a `/sectores`**, con redirección 301 desde `/clientes` | Decidido por la usuaria. La carpeta tiene su propia portada y la ruta de migas queda «Inicio / Sectores / Energía». Nadie busca «clientes», y la redirección conserva lo que tenga posicionado |
 | `/trabajos-realizados/<trabajo>` | **Se queda** | La dirección describe el trabajo: `/trabajos-realizados/cambio-de-transformador-subestacion-grua-400-t`. No hace falta una carpeta por tipo, como Aguilar, hasta que haya muchos |
 | `/plan-de-izado` | **Se queda** | Coincide exactamente con la búsqueda «plan de izado» |
 | Fichas `/maquinaria/…` | **Se quedan las URLs**; lo que hay que cambiar es el texto | Ver la conclusión 3 |
@@ -176,7 +176,7 @@ Las URLs actuales **no se tocan**. Se añaden estas:
 | `/trabajos-realizados/<trabajo>` (uno por trabajo real) | «parada de [unidad] con grúa de 700 t en una refinería»… | ★★★ |
 | `/seguridad-y-certificaciones` (opcional) | Para confianza, no para búsquedas | ★★ |
 
-`/clientes` se mantiene y hace de **portada de sectores**: enlaza a las cinco páginas de `/sectores/…` (ver 5.4).
+`/sectores` (antes `/clientes`, que redirige aquí) hace de **portada de sectores**: enlaza a las cinco páginas de `/sectores/…` (ver 5.4).
 
 > Sobre los nombres: «grúas industriales» se confunde en Google con los puentes grúa de nave, y «grúas para paradas» casi no se busca. «Grúas para la industria» y «montajes industriales» sí aparecen en el autocompletado, y la palabra «paradas» va en el título y en el texto para convencer al cliente.
 
@@ -229,7 +229,7 @@ Plan de izado en 3D: posición de la grúa, presión sobre el terreno, interfere
 
 Extensión recomendada: **900–1.300 palabras**.
 
-### 5.3 `/clientes` (URL actual, se amplía)
+### 5.3 `/sectores` (antes `/clientes`; se amplía)
 
 **Título:** Grúas por sectores: refinerías, energía, construcción industrial y obra civil | Grúas Cambronero
 **H1:** Sectores en los que trabajamos.
@@ -252,7 +252,7 @@ Logos de clientes: **solo con permiso por escrito** de cada empresa (las marcas 
 | **`/sectores/obra-civil`** | grúas para puentes · grúas para construir puentes · montaje de vigas en puentes | Vigas y tableros de puente, pasarelas, prefabricados de obra pública |
 
 **Cómo se organizan:**
-- `/clientes` es la portada de los sectores; `/gruas-para-la-industria` habla del servicio industrial en general y enlaza a refino, energía, construcción industrial y cementeras.
+- `/sectores` es la portada de los sectores; `/gruas-para-la-industria` habla del servicio industrial en general y enlaza a refino, energía, construcción industrial y cementeras.
 - Cada sector enlaza a **las máquinas que usa** (`/maquinaria/…`) y a **sus trabajos realizados**, y cada trabajo enlaza de vuelta a su sector. Así Google entiende que la web es experta en cada sector.
 - Misma estructura en todas (unas 600–900 palabras): qué hacemos en ese sector · qué máquinas usamos · seguridad y documentación propias del sector · 2–3 trabajos reales · preguntas frecuentes · llamada a la acción.
 
@@ -325,7 +325,7 @@ Modelo de URL y título:
 | --- | --- | --- |
 | 1 | Pedir los datos de la sección 7 | Ya |
 | 2 | Arreglos técnicos: datos estructurados de empresa, H1 de la portada, H2 del pie y «Lorem ipsum» | Antes de publicar la web |
-| 3 | `/gruas-para-la-industria` + cambios en `/`, `/servicios` y `/clientes` | Antes de publicar la web (fecha límite: 28/04/2027) |
+| 3 | `/gruas-para-la-industria` + cambios en `/`, `/servicios` y `/sectores` | Antes de publicar la web (fecha límite: 28/04/2027) |
 | 4 | Primeros trabajos realizados (del archivo o de los próximos trabajos). Activar `/trabajos-realizados` cuando haya 3 | En cuanto los haya; hasta entonces, la página queda oculta |
 | 5 | Páginas de sector: primero refinerías y petroquímica, energía y construcción industrial; después el resto. Ampliar las fichas de maquinaria | Las tres primeras con la publicación si hay trabajos para llenarlas; el resto, 1–2 meses después |
 | 6 | Perfil de Google, directorios y LinkedIn | En paralelo |

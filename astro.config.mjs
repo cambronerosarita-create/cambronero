@@ -16,5 +16,6 @@ export default defineConfig({
   redirects: {
     '/inicio': '/',
     '/maquinaria': '/servicios',
+    '/clientes': '/sectores',
   },
 });

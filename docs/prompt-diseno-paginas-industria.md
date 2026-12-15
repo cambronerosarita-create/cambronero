@@ -12,7 +12,7 @@ Quiero diseñar páginas nuevas para la web de Grúas Cambronero. El objetivo es
 - **Reutiliza los bloques que ya existen** antes de inventar otros nuevos:
   - el bloque de **pasos numerados** de `/gruas-torre`;
   - el **acordeón de preguntas frecuentes** de `/gruas-torre`;
-  - las **tarjetas de sectores** de `/servicios` y `/clientes`;
+  - las **tarjetas de sectores** de `/servicios` y `/sectores`;
   - las **fichas de flota** de las páginas de `/maquinaria/…`;
   - los pasos del **estudio en 3D** de `/proyectos`;
   - el bloque final «¿…? Te asesoramos» con botones «Pedir presupuesto» y «Llamar».
@@ -92,7 +92,7 @@ Tarjetas que enlazan a: Refinerías y petroquímica · Energía · Construcción
 
 - **Title:** Grúas para refinerías y plantas químicas: paradas y revamping | Grúas Cambronero
 - **Meta description:** Grúas de 7 a 750 t para paradas programadas, revamping y mantenimiento en refinerías, petroquímicas y plantas químicas de toda España. Plan de izado en 3D y operadores con experiencia en planta.
-- **Breadcrumb:** Inicio / Clientes / Refinerías y petroquímica
+- **Breadcrumb:** Inicio / Sectores / Refinerías y petroquímica
 - **H1:** Grúas para refinerías y plantas químicas.
 - **Entradilla:** En una refinería o una planta química cada hora de parada cuesta dinero y cada maniobra se hace junto a equipos en servicio. Ponemos grúas, operadores y planificación para que los izados salgan a la primera.
 
@@ -124,7 +124,7 @@ Texto: permisos de trabajo, zonas clasificadas **[ATEX, CONFIRMAR]**, accesos li
 
 - **Title:** Grúas para eólica, subestaciones y transformadores | Grúas Cambronero
 - **Meta description:** Grúas para el montaje y mantenimiento de aerogeneradores, el izado y transporte de transformadores de potencia, subestaciones y plantas fotovoltaicas en toda España. Celosía sobre orugas de 750 t.
-- **Breadcrumb:** Inicio / Clientes / Energía
+- **Breadcrumb:** Inicio / Sectores / Energía
 - **H1:** Grúas para el sector de la energía.
 - **Entradilla:** Aerogeneradores, transformadores de potencia, subestaciones y plantas solares: cargas pesadas, alturas grandes y emplazamientos difíciles. Llevamos la grúa adecuada y el transporte especial hasta donde haga falta.
 
@@ -156,7 +156,7 @@ Texto breve: montaje de equipos en subestaciones, descarga y montaje en plantas 
 
 - **Title:** Grúas para construcción industrial: estructuras metálicas, prefabricados y naves | Grúas Cambronero
 - **Meta description:** Grúas para el montaje de estructuras metálicas, prefabricados de hormigón, naves industriales, silos y depósitos en toda España. Estudio de cada maniobra en 3D y grúas de 7 a 750 t.
-- **Breadcrumb:** Inicio / Clientes / Construcción industrial
+- **Breadcrumb:** Inicio / Sectores / Construcción industrial
 - **H1:** Grúas para construcción industrial.
 - **Entradilla:** Plantas nuevas, ampliaciones y naves: montamos la estructura, los prefabricados y los equipos con la grúa justa para cada pieza y la maniobra estudiada antes de llegar a obra.
 
@@ -186,10 +186,10 @@ Texto: un solo proveedor para traer la pieza en góndola o tráiler, descargarla
 
 ---
 
-## Página 5 · `/clientes` (rediseño: portada de sectores)
+## Página 5 · `/sectores` (rediseño de la antigua `/clientes`: portada de sectores)
 
 - **Title:** Grúas por sectores: refinerías, energía, construcción industrial y obra civil | Grúas Cambronero
-- **Breadcrumb:** Inicio / Clientes
+- **Breadcrumb:** Inicio / Sectores
 - **H1:** Sectores en los que trabajamos.
 - **Entradilla:** Más de 50 años moviendo cargas para la industria en toda España: paradas y mantenimiento en refinerías y plantas químicas, montajes eólicos y de transformadores, construcción de plantas y naves industriales, cementeras y obra civil.
 - **Tarjetas grandes**, una por sector y en este orden, con 2–3 frases, ilustración y enlace «Ver sector →»: Refinerías y petroquímica · Energía · Construcción industrial · Cementeras y gran industria · Obra civil. Las dos últimas, de momento sin enlace o con «Próximamente».
@@ -200,4 +200,4 @@ Texto: un solo proveedor para traer la pieza en góndola o tráiler, descargarla
 
 ## Entrega
 
-Diseña primero **la página 1** (`/gruas-para-la-industria`) en escritorio y móvil. Cuando la apruebe, haz las páginas 2, 3 y 4 con la misma plantilla de sector, y por último el rediseño de `/clientes`. Añade también «Industria» al menú principal, justo después de «Servicios»; cambia «Clientes» por «Sectores» en el menú (la URL sigue siendo `/clientes`) y quita «Trabajos» del menú y del pie hasta que haya trabajos reales; y en la portada pon un bloque «Grúas para la industria» como primer servicio.
+Diseña primero **la página 1** (`/gruas-para-la-industria`) en escritorio y móvil. Cuando la apruebe, haz las páginas 2, 3 y 4 con la misma plantilla de sector, y por último el rediseño de `/sectores`. Añade también «Industria» al menú principal, justo después de «Servicios»; el menú ya dice «Sectores» y enlaza a `/sectores` (antes `/clientes`) y quita «Trabajos» del menú y del pie hasta que haya trabajos reales; y en la portada pon un bloque «Grúas para la industria» como primer servicio.

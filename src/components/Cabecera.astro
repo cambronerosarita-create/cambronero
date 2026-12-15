@@ -1,6 +1,6 @@
 ---
 // Cabecera fija con el menú principal y el menú desplegable del móvil.
-// «actual» es la ruta de la página (por ejemplo, /clientes) para marcarla en naranja.
+// «actual» es la ruta de la página (por ejemplo, /sectores) para marcarla en naranja.
 interface Props { actual: string }
 const { actual } = Astro.props;
 
@@ -15,7 +15,7 @@ const maquinas = [
 const enlaces = [
   { t: 'Ingeniería', href: '/proyectos' },
   { t: 'Trabajos', href: '/trabajos-realizados' },
-  { t: 'Clientes', href: '/clientes' },
+  { t: 'Sectores', href: '/sectores' },
   { t: 'Contacto', href: '/contacto' },
 ];
 const enServicios = actual === '/servicios' || maquinas.some((m) => m.href === actual);

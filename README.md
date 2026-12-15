@@ -67,7 +67,7 @@ Se mantienen las mismas URLs y el mismo dominio que la web actual (`https://grua
 | `/proyectos` | `src/pages/proyectos.astro` |
 | `/trabajos-realizados` | `src/pages/trabajos-realizados/index.astro` |
 | `/trabajos-realizados/trabajo-de-ejemplo` | Plantilla de un trabajo, con textos provisionales. |
-| `/clientes` | `src/pages/clientes.astro` |
+| `/sectores` | `src/pages/sectores.astro` (antes `/clientes`, que redirige aquí) |
 | `/contacto` | `src/pages/contacto.astro` |
 | `/gruas-torre` | `src/pages/gruas-torre.astro` |
 | `/aviso-legal` | `src/pages/aviso-legal.astro` (nueva) |
