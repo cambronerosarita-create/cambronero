@@ -9,9 +9,9 @@
 ## 1. Resumen en 5 líneas
 
 1. **La web nueva habla de grúas en general, no de industria.** «Refinería», «parada» o «mantenimiento industrial» casi no aparecen: el sector que da dinero ocupa una línea en `/clientes`.
-2. **El hueco parece libre.** En las búsquedas que hemos hecho (no con Google España, que habrá que comprobar) sobre grúas para paradas de planta o para mantenimiento industrial no sale ninguna empresa de grúas con una página propia: salen directorios (Páginas Amarillas, proveedores.com) y noticias de Repsol. Quien haga una buena página se queda con esas búsquedas.
+2. **Casi nadie busca «grúas para paradas».** Según el autocompletado de Google España (apartado 2 bis), lo que sí se busca es «grúas de gran tonelaje», «grúas para montajes industriales», «montaje y desmontaje de maquinaria industrial», «plan de izado», «grúa de celosía sobre oruga» y las toneladas concretas («grúa 700 toneladas»). Las paradas son el argumento de venta; las visitas entran por esas búsquedas.
 3. **Cambronero tiene justo lo que piden las paradas.** En las paradas de refinerías y plantas químicas se usan grúas de unas 30 a 500 t, y de 700 t para los izados más pesados (son las cifras publicadas de varias paradas en España). Cambronero tiene autopropulsadas de hasta 700 t y celosía de 750 t: la flota da para cualquier parada de España, no solo para la de Puertollano.
-4. **Propuesta:** crear una página principal de **paradas y mantenimiento industrial**, páginas por sector (refino y petroquímica, energía, cementeras), todas con alcance **nacional**. Además, llenar «Trabajos realizados» con trabajos industriales reales.
+4. **Propuesta:** crear una página principal de **grúas para la industria** (montajes, paradas y mantenimiento), páginas por sector (refino y petroquímica, energía, cementeras), todas con alcance **nacional**. Además, llenar «Trabajos realizados» con trabajos industriales reales.
 5. **Antes de publicar** hay que arreglar varios fallos técnicos: páginas con «Lorem ipsum», sin datos estructurados de empresa y fichas de máquinas con poco texto.
 
 ---
@@ -31,6 +31,46 @@ El cliente industrial no es un particular que busca «grúa barata». Son pocas 
 
 ---
 
+## 2 bis. Cómo lo busca la gente y cómo lo dice la competencia
+
+### Qué se busca de verdad en Google España
+
+Datos sacados el 15/12/2026 de las **sugerencias de autocompletado de Google España**. Google solo sugiere lo que mucha gente escribe, así que esto dice **qué búsquedas existen**. No dice cuántas hay al mes: para eso hace falta Google Keyword Planner o Search Console.
+
+**Lo más importante: casi nadie busca «grúas para paradas».** Google no sugiere nada para «grúas para paradas», «grúas refinería», «grúas petroquímica», «grúas mantenimiento industrial», «izados industriales» ni «ingeniería de izados». Quien busca «parada de planta» o «parada refinería» suele buscar **trabajo** («trabajo en paradas», «parada refinería Coruña 2026»). El jefe de parada no busca en Google: llama a quien conoce. Por eso:
+- la palabra «parada» sirve para **convencer** al que llega a la web, pero no trae visitas por sí sola;
+- las visitas llegan por las búsquedas de la tabla siguiente.
+
+| Grupo | Búsquedas que **sí** sugiere Google | Para qué página |
+| --- | --- | --- |
+| **Gran tonelaje** | grúas de gran tonelaje · alquiler grúa gran tonelaje · empresas de grúas autopropulsadas · empresa de grúas en España · empresa de grúas más grande de España | Portada y página de industria |
+| **Por tonelada** | grúa 700 toneladas · grúa de 750 toneladas · grúa 500 / 400 / 200 / 100 toneladas (+ «precio», «ficha técnica», «tabla de carga») · grúa autopropulsada 40 / 60 / 100 tn | Fichas de `/maquinaria/…`: una ficha por grúa grande, con tabla de carga |
+| **Celosía y orugas** | grúa de celosía · grúa de celosía sobre oruga · alquiler grúa celosía · alquiler grúa sobre orugas · grúa sobre orugas con pluma de celosía | `/maquinaria/gruas-de-celosia` (título y H1 con «sobre orugas») |
+| **Montaje industrial** | grúas para montajes industriales · grúas para industria · montaje y desmontaje de maquinaria industrial · traslado de maquinaria industrial · movimiento de maquinaria industrial · empresa de montaje de maquinaria industrial | **Página de industria** |
+| **Izado** | izado de cargas (+ normativa, con grúa, con eslingas) · plan de izado (+ de cargas, normativa, pdf, ejemplo, España) · maniobra de izado · maniobras con grúas telescópicas · maniobras grúas industriales | `/proyectos` + una guía «Plan de izado: qué es y cuándo es obligatorio» |
+| **Energía** | grúas para aerogeneradores · grúas para parques eólicos · montaje aerogeneradores · transporte de transformadores (eléctricos, de potencia) · izado de transformador | `/sectores/energia` |
+| **Precio** | precio alquiler grúa autopropulsada · precio alquiler grúa telescópica · cuánto cuesta alquilar una grúa | Preguntas frecuentes («¿De qué depende el precio?») |
+| **Con ciudad** | grúas de gran tonelaje en Sevilla / Madrid / Tarragona / Huelva / Barcelona / Valencia / Zaragoza / Córdoba · grúas autopropulsadas en Madrid / Sevilla / Zaragoza / Valencia | No hacemos páginas por ciudad (decisión: toda España). En los trabajos realizados sí se dice en qué zona fue cada uno |
+
+**Cuidado con «grúas industriales» y «grúa industrial»:** en Google salen sobre todo puentes grúa de nave y empresas de México. Sirve dentro del texto, pero no como título principal.
+
+### Cómo lo dice la competencia
+
+| Quién | Cómo lo llama |
+| --- | --- |
+| Eurogruas | «ampliaciones, **re-vamping** y **paradas de mantenimiento**» para petroleras; noticias de cada izado récord («récord de izado en España en el proyecto C-10 de Repsol Cartagena») |
+| Grúas Altés | Una página propia por sector: **«Sector petroquímico»** (`/sector-petroquimico/`) |
+| Gruinsa (Murcia, hasta 650 t) | «alquiler de grúas de **alto tonelaje** para diferentes **sectores industriales**»; petroquímica y renovables |
+| Grúas Aguilar | «solución integral en **elevación y transporte de cargas**», «grúas de **gran tonelaje**», «**ingeniería de elevación**» |
+| Mateco | «**paradas técnicas**» |
+| Repsol y la prensa | «parada **programada**», «parada técnica», «**gran parada**», «**movimiento de equipos y piezas pesadas**», «maniobras de grúa», «contratistas» |
+
+**Vocabulario recomendado para nuestros textos** (mezclando lo que se busca con lo que entiende el cliente):
+- En títulos y H1: **grúas de gran tonelaje**, **montajes industriales**, **mantenimiento industrial**, **izado de cargas / de equipos**, **grúa de celosía sobre orugas**, toneladas concretas (700 t, 750 t).
+- En el texto: parada programada, parada técnica, revamping, movimiento de equipos pesados, plan de izado, maniobras críticas, montaje y desmontaje de maquinaria industrial, transporte de transformadores.
+
+---
+
 ## 3. Competencia
 
 No ha sido posible abrir las webs de los competidores desde aquí. Como el objetivo es toda España, los rivales que importan son las empresas que ya se venden para la industria a escala nacional (arriba en la tabla); las de la zona van al final. Lo de abajo sale de los buscadores, de directorios y de la web de Grúas Aguilar, que sí se ha podido revisar. Conviene que alguien abra las webs de Montaga y Eurogruas y compruebe estos puntos.
@@ -39,6 +79,8 @@ No ha sido posible abrir las webs de los competidores desde aquí. Como el objet
 | --- | --- | --- | --- |
 | **Eurogruas** | Sevilla y otras delegaciones | Grúas de hasta 1.000–1.350 t; en sus catálogos dice que ha hecho «ampliaciones, revamping y **paradas de mantenimiento** para Repsol, Cepsa, Galp, BP» | **Es el rival directo**: ya se vende como especialista en paradas en toda España. Hay que competir con contenido mejor y trabajos reales |
 | **Grúas Aguilar** (gruasaguilar.com) | Madrid, con delegaciones | Web en WordPress con Yoast: una página por servicio, **una página por delegación** («alquiler grúas de gran tonelaje en Madrid»), proyectos con su propia URL, blog, preguntas frecuentes y versiones en catalán e inglés. No tiene delegación en Ciudad Real y no habla de refinerías ni de paradas | Es un buen modelo de estructura, pero no compite por el término «paradas» |
+| **Gruinsa** | Murcia | Alquiler de grúas de «alto tonelaje» (hasta 650 t) para sectores industriales; petroquímica y renovables en el sur | Rival nacional de tamaño parecido: comparar su flota y su web en cuanto se pueda abrir |
+| **Grúas Altés** | — | Tiene una página propia «Sector petroquímico» con trabajos en refinerías de España y Perú | Es el modelo de página de sector que proponemos |
 | Mammoet, Sarens | Multinacionales | Grandes izados en refinerías españolas (por ejemplo, Cepsa) | Compiten en los izados más grandes; en grúas para turnos de parada hay sitio para empresas medianas |
 | *Empresas de la zona de Ciudad Real* | | *Compiten por trabajos cercanos, no por el objetivo nacional* | |
 | **Montaga** (Montajes Agapito SL) | Polígono Sepes, **Puertollano** | Alquiler de grúas telescópicas, todoterreno y sobre camión; en su objeto social figuran mantenimiento de plantas y grúas de gran tonelaje | En los buscadores aparece sobre todo en directorios, no con páginas propias de paradas |
@@ -91,7 +133,8 @@ Las URLs actuales **no se tocan**. Se añaden estas:
 
 | URL nueva | Búsqueda principal | Prioridad |
 | --- | --- | --- |
-| **`/paradas-y-mantenimiento-industrial`** | grúas para paradas de planta · grúas mantenimiento industrial | ★★★ |
+| **`/gruas-para-la-industria`** | grúas de gran tonelaje para la industria · grúas para montajes industriales · montaje y desmontaje de maquinaria industrial · (paradas, mantenimiento industrial) | ★★★ |
+| `/plan-de-izado` (guía) | plan de izado · plan de izado de cargas · normativa · ejemplo | ★★ |
 | `/sectores/refinerias-y-petroquimica` | grúas refinería · grúas petroquímica | ★★★ |
 | `/sectores/energia` | grúas parques eólicos / fotovoltaica / subestaciones / hidrógeno | ★★ |
 | `/sectores/cementeras-e-industria` | grúas para cementeras · montaje industrial | ★★ |
@@ -100,19 +143,21 @@ Las URLs actuales **no se tocan**. Se añaden estas:
 
 `/clientes` se mantiene y pasa a enlazar a las tres páginas de `/sectores/…`.
 
-> Sobre los nombres: «grúas industriales» se confunde en Google con los puentes grúa de nave, así que la página principal usa «paradas y mantenimiento industrial», que es como lo busca el cliente.
+> Sobre los nombres: «grúas industriales» se confunde en Google con los puentes grúa de nave, y «grúas para paradas» casi no se busca. «Grúas para la industria» y «montajes industriales» sí aparecen en el autocompletado, y la palabra «paradas» va en el título y en el texto para convencer al cliente.
 
-### 5.2 Página estrella: `/paradas-y-mantenimiento-industrial`
+### 5.2 Página estrella: `/gruas-para-la-industria`
 
-**Título (title):** Grúas para paradas de planta y mantenimiento industrial | Grúas Cambronero
-**Descripción (meta description):** Grúas con operador para paradas de planta, revamping y mantenimiento en refinerías, petroquímicas y plantas industriales. Autopropulsadas hasta 700 t y celosía de 750 t en toda España.
+**Título (title):** Grúas de gran tonelaje para la industria: montajes, paradas y mantenimiento | Grúas Cambronero
+**Descripción (meta description):** Grúas con operador para montajes industriales, paradas de planta y mantenimiento en refinerías, químicas, energía y cementeras. Autopropulsadas hasta 700 t y celosía sobre orugas de 750 t en toda España.
 
-**H1:** Grúas para paradas de planta y mantenimiento industrial.
+**H1:** Grúas para la industria: montajes, paradas de planta y mantenimiento.
 
 **Entradilla:**
 > Una parada se planifica durante meses y se ejecuta en semanas. No hay margen para una grúa que no llega, un operador que no conoce la planta o una maniobra sin estudiar. En Grúas Cambronero llevamos más de 50 años trabajando en refinerías, plantas químicas, centrales y fábricas de toda España, con grúas propias de 7 a 750 toneladas, operadores con experiencia en entorno industrial y cada izado calculado en 3D antes de entrar en la planta.
 
-**H2: Qué hacemos en una parada**
+**H2: Montaje y desmontaje de maquinaria industrial** (2–3 párrafos: traslado y movimiento de maquinaria, montaje de equipos y estructuras, transporte especial)
+
+**H2: Grúas para paradas de planta y mantenimiento**
 - Desmontaje y montaje de equipos: intercambiadores, haces tubulares, columnas, reactores, internos de torre.
 - Izado de bridas, válvulas, tuberías y estructuras durante el turno.
 - Retirada y colocación de equipos de gran tonelaje con grúa de celosía.
@@ -228,7 +273,7 @@ Modelo de URL y título:
 | --- | --- | --- |
 | 1 | Pedir los datos de la sección 7 | Ya |
 | 2 | Arreglos técnicos: datos estructurados de empresa, H1 de la portada, H2 del pie y «Lorem ipsum» | Antes de publicar la web |
-| 3 | `/paradas-y-mantenimiento-industrial` + cambios en `/`, `/servicios` y `/clientes` | Antes de publicar la web (fecha límite: 28/04/2027) |
+| 3 | `/gruas-para-la-industria` + cambios en `/`, `/servicios` y `/clientes` | Antes de publicar la web (fecha límite: 28/04/2027) |
 | 4 | 3 trabajos industriales en plantas de distintas zonas de España | Con la publicación o justo después |
 | 5 | Páginas de `/sectores/…` y ampliar las fichas de maquinaria | 1–2 meses después |
 | 6 | Perfil de Google, directorios y LinkedIn | En paralelo |
@@ -238,10 +283,11 @@ Modelo de URL y título:
 
 ## 9. Límites de esta auditoría
 
-- **No hay datos de volumen de búsqueda** (hace falta Google Keyword Planner o Search Console). En este sector las búsquedas son pocas pero valen mucho: un solo contrato de parada compensa todo el trabajo. Cuando la web esté publicada, Search Console dirá qué funciona.
-- Las webs de Montaga, Eurogruas, Grúas Vigo, Sarens y Grúas Aguado no se han podido abrir desde aquí; lo que se dice de ellas viene de buscadores y directorios.
+- **Sabemos qué búsquedas existen (autocompletado de Google España), pero no cuántas hay al mes.** Para eso hace falta Google Keyword Planner (gratis con una cuenta de Google Ads) o Search Console. En este sector las búsquedas son pocas pero valen mucho: un solo contrato de parada compensa todo el trabajo. Cuando la web esté publicada, Search Console dirá qué funciona.
+- Las webs de Montaga, Eurogruas, Grúas Vigo, Sarens, Grúas Aguado, Gruinsa y Grúas Altés no se han podido abrir desde aquí; lo que se dice de ellas viene de buscadores y directorios.
 
 ### Fuentes
 - Cifras de paradas publicadas (ejemplos de Puertollano): [La Cerca: parada de destilación, más de 40 M €](https://www.lacerca.com/noticias/ciudad_real/repsol-puertollano-parada-destilacion-inversion-40-millones-euros-789243-1.html) · [El Periódico de la Energía: mayor parada, 660.000 horas](https://elperiodicodelaenergia.com/repsol-acometera-mayor-parada-tecnica-puertollano-660-000-horas-120-millones/) · [Mi Ciudad Real: grúas de 30 a 500 t en la parada de Repsol Química](https://www.miciudadreal.es/2021/05/21/puertollano-75-profesionales-garantizan-la-seguridad-de-la-parada-de-repsol-quimica-durante-las-24-horas-del-dia/) · [Interempresas: la mayor parada del complejo](https://www.interempresas.net/Estaciones-servicio/542012-Repsol-inicia-la-mayor-parada-del-Complejo-Industrial-de-Puertollano.html) · [ENCLM: 25 M € en paradas](https://www.encastillalamancha.es/ciudad-real/repsol-invertira-25-millones-en-las-paradas-de-varias-unidades-de-su-complejo-industrial-en-puertollano/)
 - Competencia: [Montaga en proveedores.com](https://www.proveedores.com/proveedores/montaga/) · [Montajes Agapito SL](https://ranking-empresas.eleconomista.es/MONTAJES-AGAPITO.html) · [Grúas Autopropulsadas Vigo](https://empresite.eleconomista.es/GRUAS-AUTOPROPULSADAS-VIGO.html) · [Páginas Amarillas: elevación en Puertollano](https://www.paginasamarillas.es/a/alquiler-de-aparato-de-elevacion/ciudad-real/puertollano/) · [Catálogo de Eurogruas (paradas para Repsol y Cepsa)](https://ieferia.interempresas.net/FeriaVirtual/Catalogos_y_documentos/150416/EHL2014.pdf) · [Flota de Eurogruas (Liebherr)](https://www.liebherr.com/es-cl/n/eurogruas-moderniza-su-flota-de-grúas-móviles-en-españa-con-nueve-grúas-liebherr-nuevas-24391-4985616) · [gruasaguilar.com](https://gruasaguilar.com/)
+- Cómo lo dice la competencia: [Grúas Altés: sector petroquímico](https://gruasaltes.es/sector-petroquimico/) · [Eurogruas: récord de izado en Repsol Cartagena](https://www.eurogruas.com/noticias/112-eurogruas-marca-un-nuevo-record-de-izado-en-espana-dentro-del-proyecto-c-10-repsol-cartagena) · [Gruinsa: alto tonelaje para sectores industriales](https://huelvaya.es/2021/06/02/alquiler-de-gruas-de-alto-tonelaje-para-diferentes-sectores-industriales-en-andalucia/) · [Gruinsa (Diario Bahía de Cádiz)](https://diariobahiadecadiz.com/noticias/el-resto-del-mundo/gruinsa-la-empresa-murciana-dedicada-al-alquiler-de-gruas-de-alto-tonelaje)
 - Contexto de paradas: [Repsol Tarragona, diario de la gran parada](https://tarragona.repsol.es/content/dam/repsol-complejos-industriales/tarragona/gp2024-gran-parada-opsm-y-derivados/diarios/20240213%20Parada%20News%2029.pdf) · [Mateco: paradas técnicas](https://www.interempresas.net/Elevacion/393705-Mateco-ofrece-una-solucion-completa-para-las-paradas-tecnicas.html)
