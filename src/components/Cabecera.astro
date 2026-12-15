@@ -22,30 +22,30 @@ const enServicios = actual === '/servicios' || maquinas.some((m) => m.href === a
 const esActual = (href: string) => actual === href || (href !== '/' && actual.startsWith(href + '/'));
 
 const menuMovil = [
-  { t: 'Inicio', href: '/', cls: '' },
-  { t: 'Servicios', href: '/servicios', cls: '' },
-  ...maquinas.map((m) => ({ ...m, cls: 'mm-sub' })),
-  ...enlaces.map((m) => ({ ...m, cls: '' })),
+  { t: 'Inicio', href: '/', cls: '', nivel1: 'Inicio', nivel2: '' },
+  { t: 'Servicios', href: '/servicios', cls: '', nivel1: 'Servicios', nivel2: '' },
+  ...maquinas.map((m) => ({ ...m, cls: 'mm-sub', nivel1: 'Servicios', nivel2: m.t })),
+  ...enlaces.map((m) => ({ ...m, cls: '', nivel1: m.t, nivel2: '' })),
 ];
 ---
-<header class="light" style="position: sticky; top: 0; z-index: 50; background: #f4f4f0; border-bottom: 1px solid rgba(13, 59, 37, 0.12); color: #0d3b25;">
+<header data-section="cabecera" class="light" style="position: sticky; top: 0; z-index: 50; background: #f4f4f0; border-bottom: 1px solid rgba(13, 59, 37, 0.12); color: #0d3b25;">
   <div class="wrap" style="height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 24px;">
-    <a href="/" aria-label="Cambronero Grúas, inicio" style="display: flex;"><img class="logo-top" src="/img/logo-verde.png" alt="Cambronero Grúas" style="height: 38px; width: auto;"></a>
+    <a href="/" aria-label="Cambronero Grúas, inicio" style="display: flex;" data-track="link_inbound" data-label="Logo" data-menu-1="Inicio"><img class="logo-top" src="/img/logo-verde.png" alt="Cambronero Grúas" style="height: 38px; width: auto;"></a>
     <nav class="nav" aria-label="Principal" style="display: flex; gap: clamp(14px, 1.8vw, 28px); font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;">
       <div class="nav-dd">
-        <a href="/servicios" aria-haspopup="true" aria-current={actual === '/servicios' ? 'page' : undefined} style={`text-decoration: none;${enServicios ? ' color: #f47b06;' : ''}`}>Servicios<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <a href="/servicios" aria-haspopup="true" aria-current={actual === '/servicios' ? 'page' : undefined} style={`text-decoration: none;${enServicios ? ' color: #f47b06;' : ''}`} data-track="link_inbound" data-label="Servicios" data-menu-1="Servicios">Servicios<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
         <div class="nav-dd-m"><div class="nav-dd-p">
           {maquinas.map((m) => (
-            <a href={m.href} aria-current={actual === m.href ? 'page' : undefined} style={actual === m.href ? 'color: #c45f00;' : undefined}>{m.t}</a>
+            <a href={m.href} aria-current={actual === m.href ? 'page' : undefined} style={actual === m.href ? 'color: #c45f00;' : undefined} data-track="link_inbound" data-label={`${m.t}`} data-menu-1="Servicios" data-menu-2={m.t}>{m.t}</a>
           ))}
         </div></div>
       </div>
       {enlaces.map((e) => (
-        <a href={e.href} aria-current={esActual(e.href) ? 'page' : undefined} style={`text-decoration: none;${esActual(e.href) ? ' color: #f47b06;' : ''}`}>{e.t}</a>
+        <a href={e.href} aria-current={esActual(e.href) ? 'page' : undefined} style={`text-decoration: none;${esActual(e.href) ? ' color: #f47b06;' : ''}`} data-track="link_inbound" data-label={`${e.t}`} data-menu-1={e.t}>{e.t}</a>
       ))}
     </nav>
     <div style="display: flex; align-items: center; gap: 4px;">
-      <button type="button" data-presupuesto="" class="disp cta-top hide-mobile" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 46px; padding: 0 22px; background: #f47b06; color: #0d3b25; font-size: 15px; font-weight: 800; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto</span></button>
+      <button type="button" data-presupuesto="" class="disp cta-top hide-mobile" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 46px; padding: 0 22px; background: #f47b06; color: #0d3b25; font-size: 15px; font-weight: 800; transform: skewX(-8deg);" data-track="cta_presupuesto" data-label="general"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto</span></button>
       <button type="button" class="only-mobile" id="boton-menu" aria-controls="menu-movil" aria-label="Abrir menú" aria-expanded="false" style="align-items: center; justify-content: center; width: 48px; height: 48px; margin-right: -10px; padding: 0; background: none; border: 0; color: #0d3b25; cursor: pointer;">
         <svg data-icono="abrir" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg>
         <svg data-icono="cerrar" hidden width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
@@ -54,18 +54,18 @@ const menuMovil = [
   </div>
 </header>
 
-<nav id="menu-movil" hidden aria-label="Menú móvil" class="menu-movil" style="position: fixed; left: 0; right: 0; top: 64px; bottom: 0; z-index: 45; overflow-y: auto; background: #0d3b25; color: #ffffff; padding: 28px 20px 120px; box-sizing: border-box; flex-direction: column;">
+<nav id="menu-movil" data-section="menu-movil" hidden aria-label="Menú móvil" class="menu-movil" style="position: fixed; left: 0; right: 0; top: 64px; bottom: 0; z-index: 45; overflow-y: auto; background: #0d3b25; color: #ffffff; padding: 28px 20px 120px; box-sizing: border-box; flex-direction: column;">
   <img aria-hidden="true" alt="" src="/img/isotipo-blanco.png" style="position: absolute; right: -30vw; bottom: 40px; width: 90vw; opacity: 0.07; pointer-events: none;">
   <ul style="position: relative; list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255,255,255,0.18);">
     {menuMovil.map((m) => (
-      <li style="border-bottom: 1px solid rgba(255,255,255,0.18);"><a href={m.href} aria-current={actual === m.href ? 'page' : undefined} class={`disp ${m.cls}`} style="display: flex; justify-content: space-between; align-items: center; padding: 18px 0; color: #ffffff; text-decoration: none; font-size: 34px; line-height: 1; font-weight: 900;"><span>{m.t}</span><span aria-hidden="true" style="color: #f47b06; font-size: 26px;">→</span></a></li>
+      <li style="border-bottom: 1px solid rgba(255,255,255,0.18);"><a href={m.href} aria-current={actual === m.href ? 'page' : undefined} class={`disp ${m.cls}`} style="display: flex; justify-content: space-between; align-items: center; padding: 18px 0; color: #ffffff; text-decoration: none; font-size: 34px; line-height: 1; font-weight: 900;" data-track="link_inbound" data-label={`${m.t}`}><span>{m.t}</span><span aria-hidden="true" style="color: #f47b06; font-size: 26px;">→</span></a></li>
     ))}
   </ul>
   <div style="position: relative; margin-top: 32px; display: flex; flex-direction: column; gap: 6px;">
     <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #f47b06;">Llámanos</span>
-    <a href="tel:+34926252208" class="disp" style="color: #ffffff; text-decoration: none; font-size: 30px; font-weight: 900;">926 252 208</a>
-    <a href="tel:+34926252212" class="disp" style="color: #ffffff; text-decoration: none; font-size: 30px; font-weight: 900;">926 252 212</a>
-    <a href="mailto:trafico@gruascambronero.com" style="margin-top: 6px; color: #c9d6cf; font-size: 16px;">trafico@gruascambronero.com</a>
+    <a href="tel:+34926252208" class="disp" style="color: #ffffff; text-decoration: none; font-size: 30px; font-weight: 900;" data-track="cta_telefono" data-label="+34926252208">926 252 208</a>
+    <a href="tel:+34926252212" class="disp" style="color: #ffffff; text-decoration: none; font-size: 30px; font-weight: 900;" data-track="cta_telefono" data-label="+34926252212">926 252 212</a>
+    <a href="mailto:trafico@gruascambronero.com" style="margin-top: 6px; color: #c9d6cf; font-size: 16px;" data-track="cta_email" data-label="trafico@gruascambronero.com">trafico@gruascambronero.com</a>
   </div>
 </nav>
 <style is:global>

@@ -5,14 +5,14 @@ import '../styles/paginas/aviso-legal.css';
 ---
 <Base titulo="Página no encontrada | Grúas Cambronero" descripcion="La página que buscas no existe.">
   <meta name="robots" content="noindex" slot="head" />
-  <section class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0; min-height: calc(100vh - 88px - 10px); display: flex; flex-direction: column;">
+  <section data-section="hero" class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0; min-height: calc(100vh - 88px - 10px); display: flex; flex-direction: column;">
     <div aria-hidden="true" class="disp pag-ghost" style="position: absolute; left: -1vw; bottom: -2vw; white-space: nowrap; font-size: 19vw; line-height: 0.8; font-weight: 900; color: #e2e7e2;">404</div>
     <div class="wrap" style="position: relative; flex: 1 1 auto; display: flex; align-items: center;">
       <div style="max-width: 640px; display: flex; flex-direction: column; gap: 22px; padding-bottom: 72px;">
         <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Error 404</p>
         <h1 class="disp" style="margin: 0; font-size: clamp(40px, 4.6vw, 76px); line-height: 0.88; font-weight: 900;">Esta página <span style="color: #f47b06;">no existe.</span></h1>
         <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;">Puede que la dirección haya cambiado. Vuelve al inicio o llámanos y te ayudamos.</p>
-        <div class="hb-row"><a href="/" class="disp hm-btn hm-btn-g"><span>Volver al inicio</span></a><a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208"><span>Llamar<em>926 252 208</em></span></a></div>
+        <div class="hb-row"><a href="/" class="disp hm-btn hm-btn-g" data-track="cta_link" data-label="Volver al inicio"><span>Volver al inicio</span></a><a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208" data-track="cta_telefono" data-label="+34926252208"><span>Llamar<em>926 252 208</em></span></a></div>
       </div>
     </div>
     <div style="position: relative; height: 10px; background: #0d3b25;"></div>

@@ -32,6 +32,7 @@ function abrirPresupuesto(servicio: string) {
   ventana.hidden = false;
   document.documentElement.style.overflow = 'hidden';
   ventana.querySelector<HTMLInputElement>('input[name="nombre"]')?.focus({ preventScroll: true });
+  document.dispatchEvent(new CustomEvent('presupuesto:abierto'));
 }
 
 function cerrarPresupuesto() {
@@ -58,7 +59,16 @@ document.addEventListener('keydown', (e) => {
   ponerMenu(false);
 });
 
-// Enlace «Configurar cookies» del pie: la web no usa cookies de terceros, así que lleva a la política.
-document.querySelectorAll<HTMLAnchorElement>('a[href="#configurar-cookies"]').forEach((a) => {
-  a.href = '/cookies';
+// Enlaces «Configurar cookies»: vuelven a abrir el aviso de CookieScript.
+// Si CookieScript no ha cargado (por ejemplo, un bloqueador), llevan a la política de cookies.
+declare global { interface Window { CookieScript?: { instance?: { show?: () => void } } } }
+document.addEventListener('click', (e) => {
+  const enlace = (e.target as Element).closest('a[href="#configurar-cookies"]');
+  if (!enlace) return;
+  e.preventDefault();
+  const aviso = window.CookieScript?.instance;
+  if (aviso?.show) aviso.show();
+  else location.href = '/cookies';
 });
+
+export {};

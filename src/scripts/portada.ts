@@ -80,6 +80,7 @@ if (lista && panel) {
     const enlace = q('enlace') as HTMLAnchorElement;
     enlace.href = m.href;
     enlace.textContent = `Ver ${m.nombre} →`;
+    enlace.dataset.label = `Ver ${m.nombre}`;
   };
   pestanas.forEach((p, i) => {
     p.addEventListener('click', () => elegir(i));

@@ -7,17 +7,17 @@ import d from '../../data/diseno/GruasCelosia.json';
 ---
 <Base titulo={"Alquiler de grúas de celosía hasta 750 t | Grúas Cambronero"} descripcion={"Alquiler de grúas de celosía sobre cadenas con operador, de 400 y 750 toneladas, para grandes proyectos: parques eólicos, refinerías, puentes y plantas industriales. Ciudad Real y toda España."}>
   <!-- CABECERA DE PÁGINA -->
-  <section class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0;">
+  <section data-section="hero" class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0;">
     <div aria-hidden="true" class="disp pag-ghost" style="position: absolute; left: -1vw; bottom: -2vw; white-space: nowrap; font-size: 19vw; line-height: 0.8; font-weight: 900; color: #e2e7e2;">Celosía</div>
     <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end;">
       <div style="flex: 1 1 480px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding-bottom: 72px;">
-        <nav aria-label="Ruta" style="font-size: 13px; color: #5f7a6c;"><a href="/" style="color: inherit;">Inicio</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <a href="/servicios" style="color: inherit;">Servicios</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <span aria-current="page">Grúas de celosía</span></nav>
+        <nav aria-label="Ruta" style="font-size: 13px; color: #5f7a6c;"><a href="/" style="color: inherit;" data-track="link_inbound" data-label="Inicio">Inicio</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <a href="/servicios" style="color: inherit;" data-track="link_inbound" data-label="Servicios">Servicios</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <span aria-current="page">Grúas de celosía</span></nav>
         <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Maquinaria</p>
         <h1 class="disp" style="margin: 0; font-size: clamp(40px, 4.6vw, 76px); line-height: 0.88; font-weight: 900;">Alquiler de <span style="color: #f47b06;">grúas de celosía</span> sobre cadenas.</h1>
         <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;">Para las cargas más pesadas y los alcances más grandes. La grúa de celosía sobre cadenas se monta en obra y se desplaza sobre su propio tren de orugas, repartiendo el peso en el terreno.</p><p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;">Es la grúa de los grandes proyectos: parques eólicos, refinerías, puentes y plantas industriales, donde cada izado se calcula al detalle. Se alquilan siempre con operador.</p>
         <div style="display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin-top: 6px;">
-          <button type="button" data-presupuesto="Grúas de celosía" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 54px; padding: 0 28px; background: #f47b06; color: #0d3b25; font-size: 17px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto</span></button>
-          <a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a>
+          <button type="button" data-presupuesto="Grúas de celosía" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 54px; padding: 0 28px; background: #f47b06; color: #0d3b25; font-size: 17px; font-weight: 900; transform: skewX(-8deg);" data-track="cta_presupuesto" data-label="Grúas de celosía"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto</span></button>
+          <a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208" data-track="cta_telefono" data-label="+34926252208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a>
         </div>
       </div>
       <div class="pag-hero-img" style="flex: 1 1 560px; min-width: 0; align-self: flex-end; display: flex; justify-content: flex-end; margin-right: calc(-1 * clamp(20px, 4.5vw, 64px));">
@@ -28,7 +28,7 @@ import d from '../../data/diseno/GruasCelosia.json';
   </section>
 
   <!-- FLOTA -->
-  <section id="flota" aria-labelledby="flota-t" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 104px 0 112px;">
+  <section data-section="flota" id="flota" aria-labelledby="flota-t" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 104px 0 112px;">
     <div aria-hidden="true" class="disp ghost-w pag-ghost" style="position: absolute; right: -3vw; top: 36px; white-space: nowrap; font-size: 14vw; line-height: 0.8; font-weight: 900;">Flota</div>
     <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 56px;">
       <div class="dif-head">
@@ -42,12 +42,12 @@ import d from '../../data/diseno/GruasCelosia.json';
         <li class="sesgo flo-c"><span class="flo-ci"><h3 class="sr">Grúa de celosía de 750 t</h3><span class="disp flo-v" aria-hidden="true">750 t</span><span class="flo-k" aria-hidden="true">Grúa de celosía</span></span></li>
         <li class="sesgo flo-c"><span class="flo-ci"><h3 class="sr">Grúa de celosía de 400 t</h3><span class="disp flo-v" aria-hidden="true">400 t</span><span class="flo-k" aria-hidden="true">Grúa de celosía</span></span></li>
       </ul>
-      <div style="padding: 0 14px;"><button type="button" data-presupuesto="Grúas de celosía" class="disp srv-pedir"><span>Pedir presupuesto</span></button></div>
+      <div style="padding: 0 14px;"><button type="button" data-presupuesto="Grúas de celosía" class="disp srv-pedir" data-track="cta_presupuesto" data-label="Grúas de celosía"><span>Pedir presupuesto</span></button></div>
     </div>
   </section>
 
   <!-- OTRAS MÁQUINAS -->
-  <section id="otras" aria-labelledby="otras-t" style="background: #f4f4f0; color: #0d3b25; padding: 112px 0;">
+  <section data-section="otras" id="otras" aria-labelledby="otras-t" style="background: #f4f4f0; color: #0d3b25; padding: 112px 0;">
     <div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
       <div class="dif-head">
         <div style="display: flex; flex-direction: column; gap: 18px;">
@@ -57,25 +57,25 @@ import d from '../../data/diseno/GruasCelosia.json';
         <p class="dif-lead" style="color: #3f5a4c;">Grúas, camiones pluma, plataformas y transporte especial para resolver cada trabajo con un único interlocutor.</p>
       </div>
       <ul class="otr">
-        <li><a href="/maquinaria/gruas-autopropulsadas"><span class="otr-i"><span class="disp otr-t">Grúas autopropulsadas</span><span class="otr-s">De 7 a 700 t</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
-        <li><a href="/maquinaria/camiones-pluma"><span class="otr-i"><span class="disp otr-t">Camiones pluma</span><span class="otr-s">Camión y tráiler pluma</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
-        <li><a href="/maquinaria/plataformas-elevadoras"><span class="otr-i"><span class="disp otr-t">Plataformas elevadoras</span><span class="otr-s">Articuladas y telescópicas</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
-        <li><a href="/maquinaria/trailers-y-gondolas"><span class="otr-i"><span class="disp otr-t">Tráileres y góndolas</span><span class="otr-s">Transporte especial</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
-        <li><a href="/gruas-torre"><span class="otr-i"><span class="disp otr-t">Grúas torre</span><span class="otr-s">Montaje y mantenimiento</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
-        <li><a href="/servicios"><span class="otr-i"><span class="disp otr-t">Todos los servicios</span><span class="otr-s">Grúas, transporte y elevación</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
+        <li><a href="/maquinaria/gruas-autopropulsadas" data-track="card_servicios" data-label="Grúas autopropulsadas"><span class="otr-i"><span class="disp otr-t">Grúas autopropulsadas</span><span class="otr-s">De 7 a 700 t</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
+        <li><a href="/maquinaria/camiones-pluma" data-track="card_servicios" data-label="Camiones pluma"><span class="otr-i"><span class="disp otr-t">Camiones pluma</span><span class="otr-s">Camión y tráiler pluma</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
+        <li><a href="/maquinaria/plataformas-elevadoras" data-track="card_servicios" data-label="Plataformas elevadoras"><span class="otr-i"><span class="disp otr-t">Plataformas elevadoras</span><span class="otr-s">Articuladas y telescópicas</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
+        <li><a href="/maquinaria/trailers-y-gondolas" data-track="card_servicios" data-label="Tráileres y góndolas"><span class="otr-i"><span class="disp otr-t">Tráileres y góndolas</span><span class="otr-s">Transporte especial</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
+        <li><a href="/gruas-torre" data-track="card_servicios" data-label="Grúas torre"><span class="otr-i"><span class="disp otr-t">Grúas torre</span><span class="otr-s">Montaje y mantenimiento</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
+        <li><a href="/servicios" data-track="card_servicios" data-label="Todos los servicios"><span class="otr-i"><span class="disp otr-t">Todos los servicios</span><span class="otr-s">Grúas, transporte y elevación</span><span class="otr-f" aria-hidden="true">→</span></span></a></li>
       </ul>
     </div>
   </section>
 
   <!-- LLAMADA A LA ACCIÓN -->
-  <section id="cta" style="background: #0d3b25; color: #0d3b25; padding: 112px 0;">
+  <section data-section="cta" id="cta" style="background: #0d3b25; color: #0d3b25; padding: 112px 0;">
     <div class="wrap">
       <div class="sesgo" style="background: #f47b06; transform: skewX(-8deg); margin: 0 14px;">
         <div class="sesgo-in" style="transform: skewX(8deg); padding: clamp(36px, 5vw, 64px) clamp(28px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between;">
           <h2 class="disp" style="margin: 0; font-size: clamp(34px, 4.2vw, 64px); line-height: 0.92; font-weight: 900; max-width: 720px;">¿Tienes un izado de gran tonelaje? <span style="color: #ffffff;">Te asesoramos.</span></h2>
           <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
-            <button type="button" data-presupuesto="Grúas de celosía" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 30px; background: #0d3b25; color: #ffffff; font-size: 18px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto →</span></button>
-            <a href="tel:+34926252208" class="disp" style="color: #0d3b25; text-decoration: none; font-size: 22px; font-weight: 900;">o llama al 926 252 208</a>
+            <button type="button" data-presupuesto="Grúas de celosía" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 30px; background: #0d3b25; color: #ffffff; font-size: 18px; font-weight: 900; transform: skewX(-8deg);" data-track="cta_presupuesto" data-label="Grúas de celosía"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto →</span></button>
+            <a href="tel:+34926252208" class="disp" style="color: #0d3b25; text-decoration: none; font-size: 22px; font-weight: 900;" data-track="cta_telefono" data-label="+34926252208">o llama al 926 252 208</a>
           </div>
         </div>
       </div>

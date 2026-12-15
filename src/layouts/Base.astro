@@ -23,11 +23,27 @@ const noIndexar = (process.env.URL ?? '').includes('.netlify.app');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- Google Tag Manager (contenedor GTM-PWJRZBNT) -->
-    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-PWJRZBNT"></script>
+    <!-- Modo de consentimiento de Google: todo denegado hasta que el visitante acepte en CookieScript.
+         Tiene que ir antes que CookieScript y que Tag Manager. -->
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        functionality_storage: 'granted',
+        personalization_storage: 'denied',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+    </script>
+    <!-- Aviso de cookies (CookieScript) -->
+    <script is:inline type="text/javascript" charset="UTF-8" src="https://cdn.cookie-script.com/s/a8871517ba740cd536cb3d2b4b514d26.js"></script>
+    <!-- Google Tag Manager (contenedor GTM-PWJRZBNT) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-PWJRZBNT"></script>
+    <script is:inline>
       gtag('js', new Date());
     </script>
     <title>{titulo}</title>
@@ -58,6 +74,7 @@ const noIndexar = (process.env.URL ?? '').includes('.netlify.app');
     </div>
     <script>
       import '../scripts/comun';
+      import '../scripts/medicion';
     </script>
   </body>
 </html>

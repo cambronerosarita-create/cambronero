@@ -3,7 +3,7 @@
 // Se abre con cualquier botón que lleve data-presupuesto (el valor es el servicio).
 // Netlify recoge los envíos con el nombre «presupuesto».
 ---
-<div id="presupuesto" hidden role="dialog" aria-modal="true" aria-labelledby="presupuesto-titulo" style="position: fixed; inset: 0; z-index: 1000; background: rgba(247, 246, 242, 0.9); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); overflow-y: auto;">
+<div id="presupuesto" data-section="ventana-presupuesto" hidden role="dialog" aria-modal="true" aria-labelledby="presupuesto-titulo" style="position: fixed; inset: 0; z-index: 1000; background: rgba(247, 246, 242, 0.9); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); overflow-y: auto;">
       <div class="gancho-drop" style="--h: clamp(90px, 17vh, 160px); height: auto; width: min(640px, calc(100% - 32px)); margin: 0 auto; padding-bottom: clamp(12px, 3vh, 32px); box-sizing: border-box; display: flex; flex-direction: column;">
         <div class="gancho-sway" style="flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column;">
           <div style="flex: none; height: calc(var(--h) + clamp(24px, 6vh, 70px)); display: flex; justify-content: center;">
@@ -18,7 +18,7 @@
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" style="flex: none; display: block; width: 100%; height: 28px; margin-top: calc(var(--h) * -0.06); overflow: visible;">
             <path d="M50 0L6 100M50 0L94 100" stroke="#f47b06" stroke-width="3" fill="none" vector-effect="non-scaling-stroke"></path>
           </svg>
-          <form name="presupuesto" method="POST" action="/gracias" data-netlify="true" netlify-honeypot="web" class="light" style="flex: none; position: relative; background: #ffffff; color: #1a1d1b; border: 1px solid #1a1d1b; border-top: 6px solid #1a1d1b; border-radius: 2px; padding: clamp(18px, 2.6vh, 28px) clamp(18px, 3vw, 28px); display: flex; flex-direction: column; gap: clamp(10px, 1.6vh, 14px); box-shadow: 0 18px 40px rgba(13, 59, 37, 0.25);"><input type="hidden" name="form-name" value="presupuesto"><input type="hidden" name="servicio" value=""><p hidden><label>No rellenar: <input name="web"></label></p>
+          <form data-form-name="ventana" name="presupuesto" method="POST" action="/gracias" data-netlify="true" netlify-honeypot="web" class="light" style="flex: none; position: relative; background: #ffffff; color: #1a1d1b; border: 1px solid #1a1d1b; border-top: 6px solid #1a1d1b; border-radius: 2px; padding: clamp(18px, 2.6vh, 28px) clamp(18px, 3vw, 28px); display: flex; flex-direction: column; gap: clamp(10px, 1.6vh, 14px); box-shadow: 0 18px 40px rgba(13, 59, 37, 0.25);"><input type="hidden" name="form-name" value="presupuesto"><input type="hidden" name="servicio" value=""><p hidden><label>No rellenar: <input name="web"></label></p>
             <span aria-hidden="true" style="position: absolute; left: 6%; top: -13px; width: 14px; height: 14px; margin-left: -7px; border: 3px solid #1a1d1b; border-radius: 50%; background: #ffffff; box-sizing: border-box;"></span>
             <span aria-hidden="true" style="position: absolute; left: 94%; top: -13px; width: 14px; height: 14px; margin-left: -7px; border: 3px solid #1a1d1b; border-radius: 50%; background: #ffffff; box-sizing: border-box;"></span>
             <div style="display: flex; justify-content: space-between; align-items: start; gap: 16px;">
@@ -39,10 +39,10 @@
             </div>
             <label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 600;">Detalles de la maniobra<textarea name="mensaje" rows="2" placeholder="Carga, peso aproximado, altura, ubicación y fecha" style="padding: 8px 12px; border: 1px solid #1a1d1b; border-radius: 2px; font: inherit; font-size: 15px; font-weight: 400; resize: vertical;"></textarea></label>
             <div style="display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between;">
-              <label style="flex: 1 1 240px; display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 18px; color: #45494a;"><input type="checkbox" name="privacidad" required style="width: 18px; height: 18px; margin: 0; accent-color: #0a7a3c;"><span>He leído y acepto la <a href="/politica-de-privacidad" target="_blank" style="color: #1a1d1b;">política de privacidad</a>.</span></label>
+              <label style="flex: 1 1 240px; display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 18px; color: #45494a;"><input type="checkbox" name="privacidad" required style="width: 18px; height: 18px; margin: 0; accent-color: #0a7a3c;"><span>He leído y acepto la <a href="/politica-de-privacidad" target="_blank" style="color: #1a1d1b;" data-track="link_inbound" data-label="política de privacidad">política de privacidad</a>.</span></label>
               <button type="submit" style="flex: 0 0 auto; height: 48px; padding: 0 28px; border: 0; border-radius: 2px; background: #f47b06; color: #1a1d1b; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer;">Enviar solicitud</button>
             </div>
-            <p style="margin: 0; padding-top: 10px; border-top: 1px solid #e4e0d6; font-size: 13px; line-height: 18px; color: #45494a;">¿Es urgente? Llámanos al <a href="tel:+34926252208" style="color: #1a1d1b; font-weight: 700;">926 252 208</a></p>
+            <p style="margin: 0; padding-top: 10px; border-top: 1px solid #e4e0d6; font-size: 13px; line-height: 18px; color: #45494a;">¿Es urgente? Llámanos al <a href="tel:+34926252208" style="color: #1a1d1b; font-weight: 700;" data-track="cta_telefono" data-label="+34926252208">926 252 208</a></p>
           </form>
         </div>
       </div>

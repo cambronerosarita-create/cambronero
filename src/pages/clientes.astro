@@ -7,17 +7,17 @@ import d from '../data/diseno/Clientes.json';
 ---
 <Base titulo={"Clientes y sectores: cementeras, obra civil y energía | Grúas Cambronero"} descripcion={"Grúas Cambronero trabaja para cementeras, ingenierías, constructoras y empresas de energías renovables y de la industria eléctrica, petrolífera y química en toda España."}>
   <!-- CABECERA DE PÁGINA -->
-  <section id="cli-hero" class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0;">
+  <section data-section="hero" id="cli-hero" class="pag-hero" style="position: relative; overflow: hidden; background: #f4f4f0; color: #0d3b25; padding: 56px 0 0;">
     <div aria-hidden="true" class="disp pag-ghost" style="position: absolute; left: -1vw; bottom: -2vw; white-space: nowrap; font-size: 19vw; line-height: 0.8; font-weight: 900; color: #e2e7e2;">Clientes</div>
     <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end;">
       <div style="flex: 1 1 480px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding-bottom: 72px;">
-        <nav aria-label="Ruta" style="font-size: 13px; color: #5f7a6c;"><a href="/" style="color: inherit;">Inicio</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <span aria-current="page">Clientes</span></nav>
+        <nav aria-label="Ruta" style="font-size: 13px; color: #5f7a6c;"><a href="/" style="color: inherit;" data-track="link_inbound" data-label="Inicio">Inicio</a> <span aria-hidden="true" style="margin: 0 6px; color: #f47b06;">/</span> <span aria-current="page">Clientes</span></nav>
         <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Confían en nuestro trabajo</p>
         <h1 class="disp" style="margin: 0; font-size: clamp(40px, 4.6vw, 76px); line-height: 0.88; font-weight: 900;">Clientes y sectores <span style="color: #f47b06;">en los que trabajamos.</span></h1>
         <p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 28px; color: #3f5a4c;">Estamos presentes en las principales obras de ingeniería civil y refinerías realizadas en España. Trabajamos para cementeras, ingenierías, constructoras y empresas de energías renovables y de la industria eléctrica, petrolífera y química.</p>
         <div style="display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin-top: 6px;">
-          <button type="button" data-presupuesto="" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 54px; padding: 0 28px; background: #f47b06; color: #0d3b25; font-size: 17px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto</span></button>
-          <a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a>
+          <button type="button" data-presupuesto="" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 54px; padding: 0 28px; background: #f47b06; color: #0d3b25; font-size: 17px; font-weight: 900; transform: skewX(-8deg);" data-track="cta_presupuesto" data-label="general"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto</span></button>
+          <a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208" data-track="cta_telefono" data-label="+34926252208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a>
         </div>
       </div>
       <div class="pag-hero-img" style="flex: 1 1 560px; min-width: 0; align-self: flex-end; display: flex; justify-content: flex-end; margin-right: calc(-1 * clamp(20px, 4.5vw, 64px));">
@@ -28,11 +28,11 @@ import d from '../data/diseno/Clientes.json';
   </section>
 
   <!-- ÍNDICE DE SECTORES -->
-  <nav id="sectores-ix" aria-label="Sectores" style="overflow: hidden; background: #0d3b25; padding: 28px 0;">
-    <div class="wrap cli-ixs"><a href="#cementeras" class="disp cli-ix"><span>Cementeras</span></a><a href="#ingenierias" class="disp cli-ix"><span>Ingenierías</span></a><a href="#construccion" class="disp cli-ix"><span>Construcción y obra civil</span></a><a href="#renovables" class="disp cli-ix"><span>Energías renovables</span></a><a href="#industria" class="disp cli-ix"><span>Industria eléctrica, petrolífera y química</span></a></div>
+  <nav id="sectores-ix" data-section="indice-sectores" aria-label="Sectores" style="overflow: hidden; background: #0d3b25; padding: 28px 0;">
+    <div class="wrap cli-ixs"><a href="#cementeras" class="disp cli-ix" data-track="link_inbound" data-label="Cementeras"><span>Cementeras</span></a><a href="#ingenierias" class="disp cli-ix" data-track="link_inbound" data-label="Ingenierías"><span>Ingenierías</span></a><a href="#construccion" class="disp cli-ix" data-track="link_inbound" data-label="Construcción y obra civil"><span>Construcción y obra civil</span></a><a href="#renovables" class="disp cli-ix" data-track="link_inbound" data-label="Energías renovables"><span>Energías renovables</span></a><a href="#industria" class="disp cli-ix" data-track="link_inbound" data-label="Industria eléctrica, petrolífera y química"><span>Industria eléctrica, petrolífera y química</span></a></div>
   </nav>
 
-  <section id="cementeras" class="cli-s" aria-labelledby="cementeras-t" style="background: #ffffff; color: #0d3b25;">
+  <section data-section="cementeras" id="cementeras" class="cli-s" aria-labelledby="cementeras-t" style="background: #ffffff; color: #0d3b25;">
     <div class="wrap cli-g">
       <div class="cli-vis">
         <div class="sesgo cli-c"><div class="cli-ci"><img src="/img/sector-cementeras.webp" alt="Dibujo de una planta cementera rodeada de campos"></div></div>
@@ -49,7 +49,7 @@ import d from '../data/diseno/Clientes.json';
     </div>
   </section>
 
-  <section id="ingenierias" class="cli-s cli-rev" aria-labelledby="ingenierias-t" style="background: #f4f4f0; color: #0d3b25;">
+  <section data-section="ingenierias" id="ingenierias" class="cli-s cli-rev" aria-labelledby="ingenierias-t" style="background: #f4f4f0; color: #0d3b25;">
     <div class="wrap cli-g">
       <div class="cli-vis">
         <div class="sesgo cli-c"><div class="cli-ci"><img src="/img/sector-ingenierias.webp" alt="Dibujo de una estructura industrial con tuberías y chimenea"></div></div>
@@ -68,7 +68,7 @@ import d from '../data/diseno/Clientes.json';
     </div>
   </section>
 
-  <section id="construccion" class="cli-s" aria-labelledby="construccion-t" style="background: #ffffff; color: #0d3b25;">
+  <section data-section="construccion" id="construccion" class="cli-s" aria-labelledby="construccion-t" style="background: #ffffff; color: #0d3b25;">
     <div class="wrap cli-g">
       <div class="cli-vis">
         <div class="sesgo cli-c"><div class="cli-ci"><img src="/img/sector-obra-civil.webp" alt="Dibujo de un puente sobre una autovía"></div></div>
@@ -91,7 +91,7 @@ import d from '../data/diseno/Clientes.json';
     </div>
   </section>
 
-  <section id="renovables" class="cli-s cli-rev" aria-labelledby="renovables-t" style="background: #f4f4f0; color: #0d3b25;">
+  <section data-section="renovables" id="renovables" class="cli-s cli-rev" aria-labelledby="renovables-t" style="background: #f4f4f0; color: #0d3b25;">
     <div class="wrap cli-g">
       <div class="cli-vis">
         <div class="sesgo cli-c"><div class="cli-ci"><img src="/img/sector-renovables.webp" alt="Dibujo de aerogeneradores y placas solares"></div></div>
@@ -107,7 +107,7 @@ import d from '../data/diseno/Clientes.json';
     </div>
   </section>
 
-  <section id="industria" class="cli-s" aria-labelledby="industria-t" style="background: #ffffff; color: #0d3b25;">
+  <section data-section="industria" id="industria" class="cli-s" aria-labelledby="industria-t" style="background: #ffffff; color: #0d3b25;">
     <div class="wrap cli-g">
       <div class="cli-vis">
         <div class="sesgo cli-c"><div class="cli-ci"><img src="/img/sector-industria.webp" alt="Dibujo de una refinería con tanques de almacenamiento"></div></div>
@@ -129,14 +129,14 @@ import d from '../data/diseno/Clientes.json';
   </section>
 
   <!-- LLAMADA A LA ACCIÓN -->
-  <section id="cta" style="background: #0d3b25; color: #0d3b25; padding: 112px 0;">
+  <section data-section="cta" id="cta" style="background: #0d3b25; color: #0d3b25; padding: 112px 0;">
     <div class="wrap">
       <div class="sesgo" style="background: #f47b06; transform: skewX(-8deg); margin: 0 14px;">
         <div class="sesgo-in" style="transform: skewX(8deg); padding: clamp(36px, 5vw, 64px) clamp(28px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between;">
           <h2 class="disp" style="margin: 0; font-size: clamp(34px, 4.2vw, 64px); line-height: 0.92; font-weight: 900; max-width: 720px;">¿Trabajamos juntos? <span style="color: #ffffff;">Te asesoramos.</span></h2>
           <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
-            <button type="button" data-presupuesto="" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 30px; background: #0d3b25; color: #ffffff; font-size: 18px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto →</span></button>
-            <a href="tel:+34926252208" class="disp" style="color: #0d3b25; text-decoration: none; font-size: 22px; font-weight: 900;">o llama al 926 252 208</a>
+            <button type="button" data-presupuesto="" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 30px; background: #0d3b25; color: #ffffff; font-size: 18px; font-weight: 900; transform: skewX(-8deg);" data-track="cta_presupuesto" data-label="general"><span style="display: inline-block; transform: skewX(8deg);">Pedir presupuesto →</span></button>
+            <a href="tel:+34926252208" class="disp" style="color: #0d3b25; text-decoration: none; font-size: 22px; font-weight: 900;" data-track="cta_telefono" data-label="+34926252208">o llama al 926 252 208</a>
           </div>
         </div>
       </div>

@@ -7,14 +7,14 @@ import d from '../data/diseno/WebNueva.json';
 ---
 <Base titulo={"Alquiler de grúas con operador en Ciudad Real | Grúas Cambronero"} descripcion={"Alquiler de grúas con operador en Ciudad Real, Puertollano y toda España: grúas autopropulsadas y de celosía hasta 750 t, camiones pluma, transporte especial y plataformas elevadoras."}>
   <!-- HERO -->
-  <section class="hero" style="position: relative; height: calc(100vh - 88px); min-height: 560px; overflow: hidden; background: #f4f4f0; display: flex; flex-direction: column;">
+  <section data-section="hero" class="hero" style="position: relative; height: calc(100vh - 88px); min-height: 560px; overflow: hidden; background: #f4f4f0; display: flex; flex-direction: column;">
     <div aria-hidden="true" id="hero-ghost" class="disp hero-ghost" style="position: absolute; left: 0; top: 38%; white-space: nowrap; font-size: 21vw; line-height: 0.8; font-weight: 900; color: #e2e7e2; transform: translateX(2%);">Cambronero</div>
 
     <div class="wrap" style="flex: none; width: calc(100% - 2 * clamp(20px, 4.5vw, 64px)); position: relative; z-index: 2; padding-top: clamp(20px, 5vh, 56px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px 48px;">
       <h1 class="in-texto" style="margin: 0; color: #0d3b25;"><span class="h-eb" style="color: #5f7a6c;">Grúas Cambronero · Alquiler de grúas con operador en Ciudad Real y toda España</span><span class="disp" style="display: block; font-size: clamp(44px, 6.2vw, 96px); line-height: 0.9; font-weight: 900;">Tu obra,<br>a la <span style="color: #f47b06;">altura</span><br>que necesites.</span></h1>
       <div class="in-texto2" style="max-width: 510px; display: flex; flex-direction: column; gap: 18px; padding-top: 8px;">
         <p style="margin: 0; font-size: 18px; line-height: 27px; color: #3f5a4c;">Grúas autopropulsadas y de celosía, camiones pluma, transporte especial y plataformas elevadoras. Más de 50 años en Ciudad Real y en toda España.</p>
-        <div class="hb-row"><button type="button" data-presupuesto="" class="disp hb-p"><span>Pedir presupuesto</span></button><a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a></div>
+        <div class="hb-row"><button type="button" data-presupuesto="" class="disp hb-p" data-track="cta_presupuesto" data-label="general"><span>Pedir presupuesto</span></button><a href="tel:+34926252208" class="disp hb-l" aria-label="Llamar al 926 252 208" data-track="cta_telefono" data-label="+34926252208"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar<em>926 252 208</em></span></a></div>
         <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5f7a6c;">Ciudad Real · Proyectos en toda España</span>
       </div>
     </div>
@@ -31,7 +31,7 @@ import d from '../data/diseno/WebNueva.json';
   </section>
 
   <!-- CLIENTES · CARRUSEL -->
-  <section aria-label="Empresas que confían en nosotros" style="background: #ffffff; color: #0d3b25; border-bottom: 1px solid rgba(13, 59, 37, 0.12); padding: 30px 0;">
+  <section data-section="logos-clientes" aria-label="Empresas que confían en nosotros" style="background: #ffffff; color: #0d3b25; border-bottom: 1px solid rgba(13, 59, 37, 0.12); padding: 30px 0;">
     <div class="marquee" style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);">
       <ul class="marquee-track" style="list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 64px; width: max-content;">
         {d.clientes.map((c, i_c) => (<Fragment>
@@ -45,7 +45,7 @@ import d from '../data/diseno/WebNueva.json';
   </section>
 
   <!-- CARTEL COLGADO DEL GANCHO -->
-  <section id="cartel" style="position: relative; color: #0d3b25;">
+  <section data-section="cartel" id="cartel" style="position: relative; color: #0d3b25;">
     <div style="position: relative; overflow: hidden; background: #f4f4f0; padding-bottom: clamp(56px, 9vh, 104px);">
       <svg viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;">
         <path d="M0 0V720M40 0V720M80 0V720M120 0V720M160 0V720M200 0V720M240 0V720M280 0V720M320 0V720M360 0V720M400 0V720M440 0V720M480 0V720M520 0V720M560 0V720M600 0V720M640 0V720M680 0V720M720 0V720M760 0V720M800 0V720M840 0V720M880 0V720M920 0V720M960 0V720M1000 0V720M1040 0V720M1080 0V720M1120 0V720M1160 0V720M1200 0V720M1240 0V720M1280 0V720M1320 0V720M1360 0V720M1400 0V720M1440 0V720M0 0H1440M0 40H1440M0 80H1440M0 120H1440M0 160H1440M0 200H1440M0 240H1440M0 280H1440M0 320H1440M0 360H1440M0 400H1440M0 440H1440M0 480H1440M0 520H1440M0 560H1440M0 600H1440M0 640H1440M0 680H1440M0 720H1440" stroke="#0d3b25" stroke-opacity="0.07" stroke-width="1" fill="none"></path>
@@ -80,23 +80,23 @@ import d from '../data/diseno/WebNueva.json';
   </section>
 
   <!-- SERVICIOS -->
-  <section id="servicios" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 120px 0;">
+  <section data-section="servicios" id="servicios" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 120px 0;">
     <div aria-hidden="true" class="disp ghost-w" style="position: absolute; right: -4vw; top: 40px; white-space: nowrap; font-size: 16vw; line-height: 0.8; font-weight: 900;">Servicios</div>
     <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 64px;">
       <h2 class="disp" style="margin: 0; max-width: 1000px; font-size: clamp(48px, 7vw, 108px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #f47b06;">Servicios de grúas</span>Todo el movimiento de cargas, <span style="color: #f47b06;">en una sola empresa.</span></h2>
       <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0; border-top: 1px solid rgba(255, 255, 255, 0.25);">
-        <li style="padding: 28px 24px 28px 0; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/gruas-autopropulsadas"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">01</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Grúas autopropulsadas y de celosía</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Autopropulsadas de 7 a 700 t y de celosía hasta 750 t.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
-        <li style="padding: 28px 24px; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/camiones-pluma"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">02</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Camiones pluma</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Camiones y tráileres pluma hasta PK 74.000.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
-        <li style="padding: 28px 24px; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/trailers-y-gondolas"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">03</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Transporte especial</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Tráileres y góndolas hasta 16,25 m y 60 t.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
-        <li style="padding: 28px 24px; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/plataformas-elevadoras"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">04</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Plataformas elevadoras</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Plataformas elevadoras de personal JLG.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
-        <li style="padding: 28px 0 28px 24px;"><a class="hs-a" href="/gruas-torre"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">05</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Montaje de grúas torre</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Proyecto, montaje, legalización y puesta en marcha. Empresa instaladora y mantenedora inscrita (RD 836/2003).</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+        <li style="padding: 28px 24px 28px 0; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/gruas-autopropulsadas" data-track="card_servicios" data-label="01 Grúas autopropulsadas y de celosía Autopropulsadas de 7 a 700 t y de celosía hasta 750 t. Ver"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">01</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Grúas autopropulsadas y de celosía</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Autopropulsadas de 7 a 700 t y de celosía hasta 750 t.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+        <li style="padding: 28px 24px; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/camiones-pluma" data-track="card_servicios" data-label="02 Camiones pluma Camiones y tráileres pluma hasta PK 74.000. Ver"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">02</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Camiones pluma</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Camiones y tráileres pluma hasta PK 74.000.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+        <li style="padding: 28px 24px; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/trailers-y-gondolas" data-track="card_servicios" data-label="03 Transporte especial Tráileres y góndolas hasta 16,25 m y 60 t. Ver"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">03</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Transporte especial</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Tráileres y góndolas hasta 16,25 m y 60 t.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+        <li style="padding: 28px 24px; border-right: 1px solid rgba(255, 255, 255, 0.25);"><a class="hs-a" href="/maquinaria/plataformas-elevadoras" data-track="card_servicios" data-label="04 Plataformas elevadoras Plataformas elevadoras de personal JLG. Ver"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">04</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Plataformas elevadoras</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Plataformas elevadoras de personal JLG.</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
+        <li style="padding: 28px 0 28px 24px;"><a class="hs-a" href="/gruas-torre" data-track="card_servicios" data-label="05 Montaje de grúas torre Proyecto, montaje, legalización y puesta en marcha. Empresa instaladora y mantenedora inscrita (RD 836/2003). Ver"><span class="disp" style="font-size: 15px; font-weight: 800; color: #f47b06;">05</span><h3 class="disp" style="margin: 10px 0 8px; font-size: 26px; line-height: 1; font-weight: 800;">Montaje de grúas torre</h3><p style="margin: 0; font-size: 15px; line-height: 22px; color: #c9d6cf;">Proyecto, montaje, legalización y puesta en marcha. Empresa instaladora y mantenedora inscrita (RD 836/2003).</p><span class="hs-f" aria-hidden="true">Ver →</span></a></li>
       </ol>
-      <div class="hm-more"><a class="hm-btn hm-btn-w" href="/servicios"><span>Ver todos los servicios</span></a></div>
+      <div class="hm-more"><a class="hm-btn hm-btn-w" href="/servicios" data-track="cta_link" data-label="Ver todos los servicios"><span>Ver todos los servicios</span></a></div>
     </div>
   </section>
 
   <!-- FLOTA -->
-  <section id="flota" style="position: relative; overflow: hidden; color: #0d3b25; background: #f4f4f0; padding: 112px 0;">
+  <section data-section="flota" id="flota" style="position: relative; overflow: hidden; color: #0d3b25; background: #f4f4f0; padding: 112px 0;">
     <div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
       <div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: end; justify-content: space-between;">
         <div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 16px;">
@@ -108,7 +108,7 @@ import d from '../data/diseno/WebNueva.json';
       <div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: stretch;">
         <div role="tablist" aria-label="Tipos de maquinaria" class="flota-tabs" id="flota-tabs" data-maqs={JSON.stringify(d.maqs.map(({ nombre, href, ghost, dato, src, alt }) => ({ nombre, href, ghost, dato, src, alt })))} style="flex: 0 1 430px; min-width: 0; display: flex; flex-direction: column; border-top: 2px solid #0d3b25;">
           {d.maqs.map((m, i_m) => (
-            <button type="button" role="tab" id={`flota-tab-${i_m}`} aria-controls="flota-panel" aria-selected={m.sel ? 'true' : 'false'} tabindex={m.sel ? 0 : -1} data-pick={i_m} style="display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; gap: 12px; padding: 20px 20px; border: 0; border-bottom: 1px solid; text-align: left; cursor: pointer;">
+            <button type="button" role="tab" id={`flota-tab-${i_m}`} aria-controls="flota-panel" aria-selected={m.sel ? 'true' : 'false'} tabindex={m.sel ? 0 : -1} data-pick={i_m} style="display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; gap: 12px; padding: 20px 20px; border: 0; border-bottom: 1px solid; text-align: left; cursor: pointer;" data-track="tab_flota" data-label={`${m.nombre}`}>
               <span aria-hidden="true" class="disp flota-flecha" style="font-size: 30px; line-height: 1; font-weight: 900;">→</span>
               <span class="disp" style="font-size: 21px; line-height: 1.05; font-weight: 800;">{m.nombre}</span>
             </button>
@@ -121,7 +121,7 @@ import d from '../data/diseno/WebNueva.json';
           <img data-flota="img" class="maq-a" src={d.maq.src} alt={d.maq.alt} style="position: absolute; left: 0; bottom: 64px; width: 100%; height: calc(100% - 96px); object-fit: contain; object-position: center bottom; mix-blend-mode: multiply;">
           <div style="position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; border-top: 2px solid #0d3b25; padding-top: 12px;">
             <span data-flota="dato" class="disp" style="font-size: clamp(22px, 2.2vw, 32px); line-height: 1; font-weight: 900;">{d.maq.dato}</span>
-            <a data-flota="enlace" href={d.maq.href} class="disp hm-ver">Ver {d.maq.nombre} →</a>
+            <a data-flota="enlace" href={d.maq.href} class="disp hm-ver" data-track="cta_link" data-label={`Ver ${d.maq.nombre}`}>Ver {d.maq.nombre} →</a>
           </div>
         </div>
       </div>
@@ -129,7 +129,7 @@ import d from '../data/diseno/WebNueva.json';
   </section>
 
   <!-- ARQUÍMEDES · LA PALANCA -->
-  <section id="palanca" style="color: #0d3b25; background: #f4f4f0; padding: 16px 0 40px;">
+  <section data-section="palanca" id="palanca" style="color: #0d3b25; background: #f4f4f0; padding: 16px 0 40px;">
     <div class="wrap">
     <div class="sesgo" style="position: relative; overflow: hidden; background: #ffffff; border: 1px solid rgba(13, 59, 37, 0.16); padding: clamp(40px, 6vw, 88px) clamp(40px, 6vw, 96px); transform: skewX(-8deg);">
     <div aria-hidden="true" class="disp ghost-g sesgo-in palanca-ghost" style="position: absolute; left: 2vw; top: 28px; white-space: nowrap; font-size: 10.5vw; line-height: 0.8; font-weight: 900; transform: skewX(8deg);">Punto de apoyo</div>
@@ -149,7 +149,7 @@ import d from '../data/diseno/WebNueva.json';
   </section>
 
   <!-- SEGURIDAD Y EQUIPO HUMANO -->
-  <section id="seguridad" style="position: relative; overflow: hidden; color: #0d3b25; background: #f4f4f0; padding: 120px 0;">
+  <section data-section="seguridad" id="seguridad" style="position: relative; overflow: hidden; color: #0d3b25; background: #f4f4f0; padding: 120px 0;">
     <div aria-hidden="true" class="disp ghost-g" style="position: absolute; right: -2vw; bottom: -2vw; white-space: nowrap; font-size: 15vw; line-height: 0.8; font-weight: 900;">Seguridad</div>
     <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center;">
       <div style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center;">
@@ -170,14 +170,14 @@ import d from '../data/diseno/WebNueva.json';
   </section>
 
   <!-- INGENIERÍA -->
-  <section id="ingenieria" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 120px 0;">
+  <section data-section="ingenieria" id="ingenieria" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; padding: 120px 0;">
     <div aria-hidden="true" class="disp ghost-w" style="position: absolute; right: -2vw; top: 40px; white-space: nowrap; font-size: 15vw; line-height: 0.8; font-weight: 900;">Ingeniería</div>
     <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 64px;">
       <div style="display: flex; flex-wrap: wrap; gap: 24px 72px; align-items: end; justify-content: space-between;">
         <div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 18px;">
           <h2 class="disp" style="margin: 0; font-size: clamp(40px, 5vw, 82px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #f47b06;">Ingeniería de izados</span>Cada izado, <span style="color: #f47b06;">planificado en 3D</span> antes de llegar a obra.</h2>
         </div>
-        <div style="flex: 1 1 340px; max-width: 460px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start;"><p style="margin: 0; font-size: 18px; line-height: 28px; color: #c9d6cf;">Los métodos tradicionales para calcular capacidades, presiones sobre el terreno, alturas e interferencias son aproximados. Por eso diseñamos cada maniobra con un avanzado software 3D: más rápido, más preciso y más seguro.</p><a class="hm-btn hm-btn-o" href="/proyectos"><span>Ingeniería de proyectos →</span></a></div>
+        <div style="flex: 1 1 340px; max-width: 460px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start;"><p style="margin: 0; font-size: 18px; line-height: 28px; color: #c9d6cf;">Los métodos tradicionales para calcular capacidades, presiones sobre el terreno, alturas e interferencias son aproximados. Por eso diseñamos cada maniobra con un avanzado software 3D: más rápido, más preciso y más seguro.</p><a class="hm-btn hm-btn-o" href="/proyectos" data-track="cta_link" data-label="Ingeniería de proyectos"><span>Ingeniería de proyectos →</span></a></div>
       </div>
 
       <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 40px; border-top: 1px solid rgba(255, 255, 255, 0.25);">
@@ -212,17 +212,17 @@ import d from '../data/diseno/WebNueva.json';
   </section>
 
   <!-- CLIENTES -->
-  <section id="clientes" style="color: #0d3b25; background: #ffffff; padding: 120px 0;">
+  <section data-section="clientes" id="clientes" style="color: #0d3b25; background: #ffffff; padding: 120px 0;">
     <div class="wrap" style="display: flex; flex-direction: column; gap: 56px;">
       <div style="display: flex; flex-wrap: wrap; gap: 24px 72px; align-items: end; justify-content: space-between;">
         <div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 18px;">
           <h2 class="disp" style="margin: 0; font-size: clamp(40px, 5vw, 80px); line-height: 0.9; font-weight: 900;"><span class="h-eb" style="color: #5f7a6c;">Clientes · empresas que confían en nuestras grúas</span>Confían en <span style="color: #f47b06;">nuestro trabajo.</span></h2>
         </div>
-        <div style="flex: 1 1 340px; max-width: 440px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start;"><p style="margin: 0; font-size: 18px; line-height: 28px; color: #3f5a4c;">Estamos presentes en las principales obras de ingeniería civil y refinerías realizadas en España.</p><a class="hm-btn hm-btn-g" href="/clientes"><span>Ver clientes por sector →</span></a></div>
+        <div style="flex: 1 1 340px; max-width: 440px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start;"><p style="margin: 0; font-size: 18px; line-height: 28px; color: #3f5a4c;">Estamos presentes en las principales obras de ingeniería civil y refinerías realizadas en España.</p><a class="hm-btn hm-btn-g" href="/clientes" data-track="cta_link" data-label="Ver clientes por sector"><span>Ver clientes por sector →</span></a></div>
       </div>
       <ul class="sectores" style="list-style: none; margin: 0; padding: 0 14px 24px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px;">
         {d.sectores.map((x, i_x) => (<Fragment>
-          <li class="sector"><a class="sec-a" href={`/clientes#${x.id}`} aria-label={`Clientes del sector ${x.t}`}>
+          <li class="sector"><a class="sec-a" href={`/clientes#${x.id}`} aria-label={`Clientes del sector ${x.t}`} data-track="card_sector" data-label={`${x.n} ${x.t}`}>
             <div class="sesgo" style="height: 100%; overflow: hidden; background: #ffffff; box-shadow: 0 14px 32px rgba(13, 59, 37, 0.14), 0 2px 6px rgba(13, 59, 37, 0.06); transform: skewX(-8deg);">
               <div class="sesgo-in" style="height: 100%; display: flex; flex-direction: column; margin: 0 -18%; transform: skewX(8deg);">
                 <div style="height: clamp(220px, 21vw, 300px); overflow: hidden; border-bottom: 2px solid #0d3b25;">
@@ -253,7 +253,7 @@ import d from '../data/diseno/WebNueva.json';
   </section>
 
   <!-- CONTACTO -->
-  <section id="contacto" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; min-height: calc(100vh - 88px); box-sizing: border-box; padding: clamp(28px, 5vh, 72px) 0; display: flex; align-items: center; scroll-margin-top: 88px;">
+  <section data-section="contacto" id="contacto" style="position: relative; overflow: hidden; background: #0d3b25; color: #ffffff; min-height: calc(100vh - 88px); box-sizing: border-box; padding: clamp(28px, 5vh, 72px) 0; display: flex; align-items: center; scroll-margin-top: 88px;">
     <div aria-hidden="true" class="disp ghost-w" style="position: absolute; left: -2vw; bottom: -2.5vw; white-space: nowrap; font-size: 15vw; line-height: 0.8; font-weight: 900;">Contacto</div>
     <div class="wrap" style="position: relative; width: calc(100% - 2 * clamp(20px, 4.5vw, 64px)); display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center;">
       <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: clamp(12px, 2.2vh, 24px);">
@@ -261,9 +261,9 @@ import d from '../data/diseno/WebNueva.json';
         <p style="margin: 0; max-width: 440px; font-size: 18px; line-height: 28px; color: #c9d6cf;">Te respondemos con la mayor brevedad posible. Trabajamos desde Ciudad Real en proyectos por toda España.</p>
         <div style="display: flex; flex-direction: column; gap: 2px; padding-top: clamp(12px, 2vh, 22px); ">
           <span class="disp" style="align-self: flex-start; margin-bottom: 8px; padding: 4px 12px; background: #f47b06; color: #0d3b25; font-size: 14px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Llámanos</span></span>
-          <a href="tel:+34926252208" class="disp" style="font-size: clamp(30px, min(3.2vw, 5.6vh), 50px); line-height: 1.02; font-weight: 900; text-decoration: none;">926 252 208</a>
-          <a href="tel:+34926252212" class="disp" style="font-size: clamp(30px, min(3.2vw, 5.6vh), 50px); line-height: 1.02; font-weight: 900; text-decoration: none;">926 252 212</a>
-          <a href="mailto:trafico@gruascambronero.com" style="margin-top: 8px; font-size: 17px; color: #c9d6cf; text-underline-offset: 4px;">trafico@gruascambronero.com</a>
+          <a href="tel:+34926252208" class="disp" style="font-size: clamp(30px, min(3.2vw, 5.6vh), 50px); line-height: 1.02; font-weight: 900; text-decoration: none;" data-track="cta_telefono" data-label="+34926252208">926 252 208</a>
+          <a href="tel:+34926252212" class="disp" style="font-size: clamp(30px, min(3.2vw, 5.6vh), 50px); line-height: 1.02; font-weight: 900; text-decoration: none;" data-track="cta_telefono" data-label="+34926252212">926 252 212</a>
+          <a href="mailto:trafico@gruascambronero.com" style="margin-top: 8px; font-size: 17px; color: #c9d6cf; text-underline-offset: 4px;" data-track="cta_email" data-label="trafico@gruascambronero.com">trafico@gruascambronero.com</a>
         </div>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px 32px; padding-top: clamp(12px, 2vh, 22px); ">
           <div><p class="disp" style="margin: 0 0 6px; font-size: 20px; font-weight: 900; color: #f47b06;">Ciudad Real</p><p style="margin: 0; font-size: 16px; line-height: 24px; color: #c9d6cf;">Pol. Ind. Ctra. de Carrión, 45<br>13005 Ciudad Real</p></div>
@@ -273,7 +273,7 @@ import d from '../data/diseno/WebNueva.json';
 
       <div style="flex: 1.1 1 480px; min-width: 0; padding: 0 16px;">
         <div class="sesgo" style="background: #ffffff; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25); transform: skewX(-8deg);">
-          <form name="presupuesto" method="POST" action="/gracias" data-netlify="true" netlify-honeypot="web" class="sesgo-in light" style="transform: skewX(8deg); color: #0d3b25; padding: clamp(24px, 4vh, 48px) clamp(32px, 5vw, 64px); display: flex; flex-direction: column; gap: clamp(14px, 2.4vh, 22px);"><input type="hidden" name="form-name" value="presupuesto"><input type="hidden" name="servicio" value=""><p hidden><label>No rellenar: <input name="web"></label></p>
+          <form data-form-name="portada" name="presupuesto" method="POST" action="/gracias" data-netlify="true" netlify-honeypot="web" class="sesgo-in light" style="transform: skewX(8deg); color: #0d3b25; padding: clamp(24px, 4vh, 48px) clamp(32px, 5vw, 64px); display: flex; flex-direction: column; gap: clamp(14px, 2.4vh, 22px);"><input type="hidden" name="form-name" value="presupuesto"><input type="hidden" name="servicio" value=""><p hidden><label>No rellenar: <input name="web"></label></p>
             <h3 class="disp" style="margin: 0; font-size: clamp(28px, 2.6vw, 38px); line-height: 1; font-weight: 900;">Solicitar <span style="color: #f47b06;">presupuesto</span></h3>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: clamp(14px, 2.4vh, 22px) 28px;">
               <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Nombre<input type="text" name="nombre" required autocomplete="name" style="height: 44px; padding: 0 2px; border: 0; border-bottom: 2px solid rgba(13, 59, 37, 0.25); border-radius: 0; background: transparent; font: inherit; font-size: 17px; font-weight: 400; color: #0d3b25; outline-offset: 4px;"></label>
@@ -283,7 +283,7 @@ import d from '../data/diseno/WebNueva.json';
             </div>
             <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #5f7a6c;">Cuéntanos la maniobra<textarea name="mensaje" rows="2" placeholder="Carga, peso aproximado, altura, ubicación y fecha" style="height: 44px; padding: 0 2px; border: 0; border-bottom: 2px solid rgba(13, 59, 37, 0.25); border-radius: 0; background: transparent; font: inherit; font-size: 17px; font-weight: 400; color: #0d3b25; outline-offset: 4px; height: auto; padding: 10px 2px; resize: vertical; letter-spacing: 0; text-transform: none;"></textarea></label>
             <div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; margin-top: 6px;">
-              <label style="flex: 1 1 220px; display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 20px; color: #3f5a4c;"><input type="checkbox" name="privacidad" required style="width: 18px; height: 18px; margin: 1px 0 0; accent-color: #0d3b25;"><span>He leído y acepto la <a href="/politica-de-privacidad" target="_blank" style="color: #0d3b25;">política de privacidad</a>.</span></label>
+              <label style="flex: 1 1 220px; display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 20px; color: #3f5a4c;"><input type="checkbox" name="privacidad" required style="width: 18px; height: 18px; margin: 1px 0 0; accent-color: #0d3b25;"><span>He leído y acepto la <a href="/politica-de-privacidad" target="_blank" style="color: #0d3b25;" data-track="link_inbound" data-label="política de privacidad">política de privacidad</a>.</span></label>
               <button type="submit" class="disp" style="cursor: pointer; border: 0; display: inline-flex; align-items: center; height: 56px; padding: 0 32px; background: #f47b06; color: #0d3b25; font-size: 18px; font-weight: 900; transform: skewX(-8deg);"><span style="display: inline-block; transform: skewX(8deg);">Enviar solicitud →</span></button>
             </div>
           </form>
