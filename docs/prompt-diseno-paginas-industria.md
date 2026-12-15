@@ -12,7 +12,7 @@ Quiero diseñar páginas nuevas para la web de Grúas Cambronero. El objetivo es
 - **Reutiliza los bloques que ya existen** antes de inventar otros nuevos:
   - el bloque de **pasos numerados** de `/gruas-torre`;
   - el **acordeón de preguntas frecuentes** de `/gruas-torre`;
-  - las **tarjetas de sectores** de `/servicios` y `/sectores`;
+  - las **tarjetas de sectores** de `/servicios` y de la página «Clientes» (ahora `/sectores`);
   - las **fichas de flota** de las páginas de `/maquinaria/…`;
   - los pasos del **estudio en 3D** de `/proyectos`;
   - el bloque final «¿…? Te asesoramos» con botones «Pedir presupuesto» y «Llamar».
@@ -200,4 +200,9 @@ Texto: un solo proveedor para traer la pieza en góndola o tráiler, descargarla
 
 ## Entrega
 
-Diseña primero **la página 1** (`/gruas-para-la-industria`) en escritorio y móvil. Cuando la apruebe, haz las páginas 2, 3 y 4 con la misma plantilla de sector, y por último el rediseño de `/sectores`. Añade también «Industria» al menú principal, justo después de «Servicios»; el menú ya dice «Sectores» y enlaza a `/sectores` (antes `/clientes`) y quita «Trabajos» del menú y del pie hasta que haya trabajos reales; y en la portada pon un bloque «Grúas para la industria» como primer servicio.
+Diseña primero **la página 1** (`/gruas-para-la-industria`) en escritorio y móvil. Cuando la apruebe, haz las páginas 2, 3 y 4 con la misma plantilla de sector, y por último el rediseño de `/sectores`.
+
+Cambios en el resto de la web:
+- **Menú principal:** añade «Industria» justo después de «Servicios». La antigua «Clientes» se llama ahora «Sectores» y enlaza a `/sectores`.
+- **Menú y pie:** quita «Trabajos» hasta que haya trabajos reales.
+- **Portada:** pon un bloque «Grúas para la industria» como primer servicio de la lista.
